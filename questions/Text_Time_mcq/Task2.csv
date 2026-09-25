@@ -1,0 +1,2010 @@
+patient_id,question,options,answer
+148909,Q3. What is the average heart rate (HR) for patient 148909 during the first 48 hours of ICU admission?,"A) 90 bpm  
+B) 78 bpm  
+C) 84 bpm  
+D) 82 bpm",D) 82 bpm
+144012,Q3. What was the highest heart rate recorded for patient 144012 during the first 48 hours?,"A) 105 beats per minute
+B) 110 beats per minute
+C) 109 beats per minute
+D) 103 beats per minute",C) 109 beats per minute
+144069,Q3. What was the average heart rate (HR) for patient 144069 during the first 48 hours?,"A) 90 bpm  
+B) 100 bpm  
+C) 85.16 bpm  
+D) 95 bpm",C) 85.16 bpm
+150774,Q3. What was the average heart rate (HR) of patient 150774 during the first 48 hours in the ICU?,"A) 90 bpm  
+B) 96 bpm  
+C) 99 bpm  
+D) 102 bpm",C) 99 bpm
+149828,Q3. What was the average heart rate (HR) of patient 149828 during the first 48 hours?,"A) 81 bpm
+B) 79 bpm
+C) 83 bpm
+D) 77 bpm",A) 81 bpm
+144077,Q4. What was the minimum heart rate recorded for patient 144077 in the first 48 hours?,"A) 55 beats per minute  
+B) 59 beats per minute  
+C) 61 beats per minute  
+D) 63 beats per minute",A) 55 beats per minute
+146178,Q3. What was the average heart rate (HR) of patient 146178 during the first 48 hours?,"A) 85 bpm
+B) 92 bpm
+C) 95 bpm
+D) 100 bpm",B) 92 bpm
+146896,Q4. What was the maximum heart rate (HR) recorded for patient 146896 within the first 48 hours?,"A) 84 beats per minute
+B) 82 beats per minute
+C) 80 beats per minute
+D) 78 beats per minute",A) 84 beats per minute
+150538,"Q4. During the first 48 hours, which of the following describes the trend in patient 150538’s heart rate (HR)?","A) The HR was consistently decreasing, indicating potential deterioration
+B) The HR was consistently increasing, indicating potential improvement
+C) The HR showed slight variations but remained generally stable
+D) The HR showed significant fluctuations, indicating an unstable condition",C) The HR showed slight variations but remained generally stable
+143644,Q4. What was the highest observed HR for patient 143644 during the first 48 hours?,"A) 109 bpm  
+B) 112 bpm  
+C) 105 bpm  
+D) 107 bpm",A) 109 bpm
+146643,Q4. What was the maximum heart rate (HR) recorded for patient 146643 during the first 48 hours of ICU stay?,"A) 92 beats per minute
+B) 86 beats per minute
+C) 84 beats per minute
+D) 88 beats per minute",C) 84 beats per minute
+151923,Q4. What was the maximum heart rate (HR) recorded for patient 151923 in the first 48 hours?,"A) 76 beats per minute
+B) 80 beats per minute
+C) 86 beats per minute
+D) 91 beats per minute",D) 91 beats per minute
+151874,Q4. What was the maximum heart rate (HR) recorded for patient 151874 during the first 48 hours in the ICU?,"A) 78 bpm
+B) 86 bpm
+C) 91 bpm
+D) 82 bpm",C) 91 bpm
+146196,Q1. What is the average heart rate (HR) for patient 146196 during the first 48 hours in the ICU?,"A) 64 beats per minute
+B) 68 beats per minute
+C) 62 beats per minute
+D) 60 beats per minute",B) 68 beats per minute
+151532,Q3. What was the average heart rate (HR) for patient 151532 during the first 48 hours?,"A) 60 beats per minute
+B) 78 beats per minute
+C) 85 beats per minute
+D) 92 beats per minute",B) 78 beats per minute
+151789,Q3. What was the average heart rate (HR) of patient 151789 during the first 48 hours?,"A) 60 beats per minute
+B) 65 beats per minute
+C) 66 beats per minute
+D) 70 beats per minute",C) 66 beats per minute
+152752,Q3. What was the average heart rate (HR) for patient 152752 during the first 48 hours?,"A) 90 bpm  
+B) 85.148148 bpm  
+C) 102 bpm  
+D) 105 bpm",C) 102 bpm
+151055,Q3. What was the average heart rate of patient 151055 during the first 48 hours of ICU admission?,"A) 62 bpm
+B) 65 bpm
+C) 67 bpm
+D) 69 bpm",B) 65 bpm
+143484,"Q4. During the first 48 hours of ICU monitoring, what was the minimum heart rate observed for patient 143484?","A) 88 beats per minute
+B) 60 beats per minute
+C) 56 beats per minute
+D) 61 beats per minute",C) 56 beats per minute
+151327,Q4. What was the mean heart rate (HR) for patient 151327 during the first 48 hours?,"A) 95 BPM  
+B) 100 BPM  
+C) 97 BPM  
+D) 93 BPM",C) 97 BPM
+149854,Q4. What was the maximum heart rate (HR) observed for patient 149854 in the first 48 hours?,"A) 90 bpm
+B) 84 bpm
+C) 82 bpm
+D) 79 bpm",B) 84 bpm
+152161,Q4. What was the maximum recorded heart rate (HR) for patient 152161 during the first 48 hours in the ICU?**,"A) 99 bpm  
+B) 106 bpm  
+C) 103 bpm  
+D) 98 bpm",B) 106 bpm
+144427,Q4. What was the maximum heart rate (HR) recorded for patient 144427 in the first 48 hours?,"A) 107 beats per minute
+B) 109 beats per minute
+C) 85 beats per minute
+D) 100 beats per minute",B) 109 beats per minute
+151973,Q4. What was the maximum recorded heart rate (HR) for patient 151973 in the first 48 hours?,"A) 92 beats per minute
+B) 107 beats per minute
+C) 104 beats per minute
+D) 101 beats per minute",B) 107 beats per minute
+152632,Q3. What was the minimum heart rate (HR) recorded for patient 152632 during the first 48 hours in the ICU?,"A) 88.791667 bpm  
+B) 137.000000 bpm  
+C) 56.000000 bpm  
+D) 122.000000 bpm",C) 56.000000 bpm
+144928,"Q4. During the first 48 hours, what was the lowest recorded heart rate (HR) for patient 144928?","A) 70 bpm  
+B) 73 bpm  
+C) 75 bpm  
+D) 77 bpm",B) 73 bpm
+148266,Q3. What is the average heart rate (HR) for patient 148266 during the first 48 hours of ICU admission?,"A) 115 beats per minute  
+B) 102 beats per minute  
+C) 100 beats per minute  
+D) 120 beats per minute",B) 102 beats per minute
+152825,Q4. What was the highest recorded heart rate (HR) for patient 152825 in the first 48 hours?,"A) 104 beats per minute
+B) 113 beats per minute
+C) 112 beats per minute
+D) 110 beats per minute",B) 113 beats per minute
+143404,Q3. What is the average heart rate (HR) for patient 143404 during the first 48 hours?,"A) 79.5 bpm
+B) 81.0 bpm
+C) 83.5 bpm
+D) 78.0 bpm",B) 81.0 bpm
+145748,Q3. What was the mean heart rate for patient 145748 during the first 48 hours?,"A) 104 bpm
+B) 90 bpm
+C) 95 bpm
+D) 100 bpm",C) 95 bpm
+151579,Q3. What was the average heart rate (HR) for patient 151579 during the first 48 hours of ICU stay?,"A) 76 bpm
+B) 81 bpm
+C) 78 bpm
+D) 74 bpm",C) 78 bpm
+148989,Q3. What was the average heart rate for patient 148989 during the first 48 hours in the ICU?,"A) 88 BPM
+B) 92 BPM
+C) 96 BPM
+D) 102 BPM",C) 96 BPM
+150854,Q4. At which time point did patient 150854 experience the lowest heart rate within the first 48 hours?,"A) 02:47  
+B) 03:14  
+C) 01:32  
+D) 13:47",B) 03:14
+151532,Q4. What was the maximum recorded heart rate (HR) for patient 151532 in the first 48 hours?,"A) 70 beats per minute
+B) 90 beats per minute
+C) 84 beats per minute
+D) 80 beats per minute",C) 84 beats per minute
+147022,Q3. What was the average heart rate (HR) of patient 147022 during the first 48 hours?,"A) Approximately 80 beats per minute  
+B) Approximately 70 beats per minute  
+C) Approximately 65 beats per minute  
+D) Approximately 60 beats per minute",B) Approximately 70 beats per minute
+143348,Q3. What was the average heart rate (HR) of patient 143348 during the first 48 hours?,"A) 90.1 BPM
+B) 88.2 BPM
+C) 94.5 BPM
+D) 91.7 BPM",D) 91.7 BPM
+148442,Q4. What is the highest recorded heart rate (HR) for patient 148442 in the first 48 hours?,"A) 85 bpm
+B) 109 bpm
+C) 115 bpm
+D) 107 bpm",B) 109 bpm
+152066,Q3. What was the average heart rate (HR) of patient 152066 during the first 48 hours of ICU admission?,"A) 90 bpm
+B) 85 bpm
+C) 87 bpm
+D) 95 bpm",C) 87 bpm
+151427,Q4. What is the maximum heart rate (HR) recorded for patient 151427 within the first 48 hours?,"A) 113 bpm
+B) 112 bpm
+C) 110 bpm
+D) 115 bpm",A) 113 bpm
+147823,Q4. At what time was the maximum heart rate recorded for patient 147823 during the first 48 hours?,"A) 00:32
+B) 02:32
+C) 03:32
+D) 08:32",B) 02:32
+146984,"Q3. What is the mean heart rate (HR) for patient 146984 during the first 48 hours, and how might it relate to early warning signs of deterioration?","A) 90 bpm, indicating potential early warning signs due to tachycardia.
+B) 82 bpm, suggesting stability in the patient's condition.
+C) 60 bpm, indicating bradycardia and potential deterioration.
+D) 100 bpm, suggesting an ongoing stress response.","B) 82 bpm, suggesting stability in the patient's condition."
+151226,Q4. What was the highest heart rate recorded for patient 151226 during the first 48 hours?,"A) 110 beats per minute
+B) 107 beats per minute
+C) 108 beats per minute
+D) 109 beats per minute",D) 109 beats per minute
+144719,Q3. What was the mean heart rate (HR) for patient 144719 during the first 48 hours?,"A) 70 beats per minute
+B) 63 beats per minute
+C) 66 beats per minute
+D) 65 beats per minute",C) 66 beats per minute
+143677,Q3. What was the mean heart rate (HR) of patient 143677 during the first 48 hours?,"A) 66 bpm  
+B) 62 bpm  
+C) 68.4 bpm  
+D) 65 bpm",C) 68.4 bpm
+146742,"Q4. At approximately 10:25, what was the recorded heart rate (HR) for patient 146742?","A) 56 bpm  
+B) 73 bpm  
+C) 88 bpm  
+D) 61 bpm",B) 73 bpm
+152081,Q3. What was the average heart rate (HR) for patient 152081 during the first 48 hours of ICU stay?,"A) 100 bpm  
+B) 105 bpm  
+C) 108 bpm  
+D) 110 bpm",B) 105 bpm
+145562,Q3. What was the average heart rate (HR) for patient 145562 during the first 48 hours?,"A) 95 bpm
+B) 85 bpm
+C) 105 bpm
+D) 110 bpm",B) 85 bpm
+148607,Q4. What was the maximum heart rate (HR) recorded for patient 148607 during the initial 48 hours?,"A) 91 bpm
+B) 86 bpm
+C) 84 bpm
+D) 76 bpm",A) 91 bpm
+146674,Q2. What was the maximum recorded HR for patient 146674 in the first 48 hours of data?,"A) 93 BPM
+B) 89 BPM
+C) 86 BPM
+D) 90 BPM",A) 93 BPM
+152248,Q3. What was the average heart rate (HR) of patient 152248 during the first 48 hours in the ICU?,"A) 87 beats per minute
+B) 81 beats per minute
+C) 79 beats per minute
+D) 83 beats per minute",B) 81 beats per minute
+148549,Q4. What can be inferred about patient 148549’s maximum heart rate (HR) in the first 48 hours?,"A) The maximum HR was 73 bpm, indicating potential stress.  
+B) The maximum HR was 80 bpm, suggesting tachycardia.  
+C) The maximum HR was 75 bpm, indicating normal limits.  
+D) The maximum HR was 70 bpm, showing stability.","A) The maximum HR was 73 bpm, indicating potential stress."
+144979,Q4. What was the heart rate of patient 144979 at 02:55 in the ICU?,"A) 122 beats per minute  
+B) 56 beats per minute  
+C) 88 beats per minute  
+D) 63 beats per minute",B) 56 beats per minute
+146893,Q3. What was the average heart rate of patient 146893 during the first 48 hours of ICU admission?,"A) 88.79 bpm
+B) 78.65 bpm
+C) 66.50 bpm
+D) 91.20 bpm",A) 88.79 bpm
+149092,"Q4. Based on the first 48 hours of HR data for patient 149092, what was the minimum recorded heart rate?","A) 55 beats per minute
+B) 59 beats per minute
+C) 61 beats per minute
+D) 65 beats per minute",A) 55 beats per minute
+151116,Q4. What trends can be inferred about patient 151116's heart rate over the first 48 hours?,"A) Consistently decreasing
+B) Consistently increasing
+C) Fluctuating with no clear trend
+D) Increasing and then sharply decreasing",C) Fluctuating with no clear trend
+150280,Q4. What was the highest recorded heart rate (HR) for patient 150280 during the first 48 hours?,"A) 120 bpm
+B) 110 bpm
+C) 109 bpm
+D) 105 bpm",C) 109 bpm
+151594,Q4. At what time did patient 151594 experience the lowest recorded heart rate (HR) during the first 48 hours?,"A) At 06:43  
+B) At 09:43  
+C) At 10:43  
+D) At 11:43",B) At 09:43
+143697,Q4. What was the average heart rate for patient 143697 over the first 48 hours?,"A) 84 beats per minute  
+B) 81 beats per minute  
+C) 77 beats per minute  
+D) 79 beats per minute",D) 79 beats per minute
+149674,Q3. What was the average heart rate (HR) of patient 149674 during the first 48 hours in the ICU?,"A) 70.5 beats per minute
+B) 64.0 beats per minute
+C) 66.5 beats per minute
+D) 68.4 beats per minute",D) 68.4 beats per minute
+151928,Q4. What was the maximum recorded heart rate (HR) for patient 151928 during the first 48 hours in the ICU?,"A) 61 bpm  
+B) 64 bpm  
+C) 69 bpm  
+D) 72 bpm",C) 69 bpm
+144101,Q3. What was the average heart rate (HR) of patient 144101 during the first 48 hours?,"A) 72 beats per minute
+B) 80 beats per minute
+C) 78 beats per minute
+D) 84 beats per minute",B) 80 beats per minute
+152667,Q4. At what time did patient 152667 have the highest recorded heart rate within the first 48 hours?,"A) 03:44
+B) 01:44
+C) 00:29
+D) 10:44",C) 00:29
+147649,Q3. What was the average heart rate of patient 147649 during the first 48 hours of ICU admission?,"A) 80 beats per minute
+B) 88 beats per minute
+C) 75 beats per minute
+D) 100 beats per minute",B) 88 beats per minute
+147027,Q3.** What was the mean heart rate for patient 147027 during the first 48 hours?,"A) 80 beats per minute
+B) 77 beats per minute  
+C) 82 beats per minute
+D) 79 beats per minute",B) 77 beats per minute
+145428,Q4. At what time does patient 145428's heart rate first exceed 100 bpm within the first 48 hours?,"A) 02:56
+B) 15:39
+C) 17:56
+D) 20:56",C) 17:56
+148040,"Q4. Within the first 48 hours, what was the highest recorded heart rate (HR) for patient 148040?","A) 104 bpm
+B) 113 bpm
+C) 115 bpm
+D) 98 bpm",C) 115 bpm
+144779,Q3. What is the average heart rate (HR) for patient 144779 during the first 48 hours?,"A) 79.5 bpm  
+B) 84.1 bpm  
+C) 81.5 bpm  
+D) 83.2 bpm",C) 81.5 bpm
+148157,Q4. What was the maximum heart rate recorded for patient 148157 in the first 48 hours?,"A) 84 beats per minute
+B) 76 beats per minute
+C) 99 beats per minute
+D) 73 beats per minute",C) 99 beats per minute
+145275,Q4. What was the average heart rate (HR) for patient 145275 during the first 48 hours?,"A) 72 bpm  
+B) 88.791667 bpm  
+C) 98 bpm  
+D) 100.5 bpm",B) 88.791667 bpm
+151923,Q3. What was the average heart rate (HR) of patient 151923 during the first 48 hours of ICU admission?,"A) 80 beats per minute
+B) 82 beats per minute
+C) 84 beats per minute
+D) 86 beats per minute",B) 82 beats per minute
+148144,Q1. What was the average heart rate of patient 148144 during the first 48 hours?,"A) 79 bpm
+B) 82 bpm
+C) 84 bpm
+D) 76 bpm",B) 82 bpm
+149048,Q4. What was the maximum heart rate recorded for patient 149048 in the first 48 hours?,"A) 70 beats per minute
+B) 73 beats per minute
+C) 68 beats per minute
+D) 75 beats per minute",B) 73 beats per minute
+145803,Q4. What was the minimum heart rate (HR) recorded for patient 145803 during the first 48 hours?,"A) 55 bpm
+B) 59 bpm
+C) 61 bpm
+D) 65 bpm",A) 55 bpm
+151742,Q3. What is the average heart rate (HR) of patient 151742 during the first 48 hours?,"A) 77.5 bpm
+B) 78.0 bpm
+C) 78.5 bpm
+D) 79.0 bpm",B) 78.0 bpm
+151962,Q4. What was the maximum heart rate (HR) recorded for patient 151962 in the first 48 hours?,"A) 137 beats per minute
+B) 126 beats per minute
+C) 88 beats per minute
+D) 73 beats per minute",A) 137 beats per minute
+144828,Q4. What was the heart rate (HR) of patient 144828 at 23:56 on the first day?,"A) 98 bpm
+B) 101 bpm
+C) 93 bpm
+D) 99 bpm",D) 99 bpm
+148907,Q3. What was the mean heart rate (HR) for patient 148907 during the first 48 hours?,"A) 95.5 bpm  
+B) 91.8 bpm  
+C) 97.9 bpm  
+D) 100.2 bpm",C) 97.9 bpm
+149994,Q3. What was the average heart rate (HR) for patient 149994 during the first 48 hours?,"A) 79.5 beats per minute
+B) 82.1 beats per minute
+C) 84.3 beats per minute
+D) 75.9 beats per minute",B) 82.1 beats per minute
+148464,Q3. What was the average heart rate (HR) of patient 148464 during the first 48 hours of ICU stay?,"A) 90 beats per minute  
+B) 80 beats per minute  
+C) 83 beats per minute  
+D) 95 beats per minute",C) 83 beats per minute
+143743,Q4. What was the maximum heart rate recorded for patient 143743 during the first 48 hours?**,"A) 74 bpm  
+B) 79 bpm  
+C) 84 bpm  
+D) 82 bpm",C) 84 bpm
+147324,Q3. What was the average heart rate (HR) for patient 147324 during the first 48 hours of ICU stay?,"A) 85 beats per minute
+B) 92 beats per minute
+C) 99 beats per minute
+D) 105 beats per minute",B) 92 beats per minute
+143499,Q3. What was the average heart rate (HR) for patient 143499 during the first 48 hours?,"A) 95 beats per minute  
+B) 102 beats per minute  
+C) 110 beats per minute  
+D) 120 beats per minute",B) 102 beats per minute
+152613,Q4. What was the average heart rate for patient 152613 in the first 48 hours of ICU admission?,"A) 85 beats per minute
+B) 95 beats per minute
+C) 100 beats per minute
+D) 105 beats per minute",B) 95 beats per minute
+147027,Q4.** What was the maximum heart rate recorded for patient 147027 in the first 48 hours?,"A) 82 beats per minute
+B) 85 beats per minute
+C) 84 beats per minute  
+D) 83 beats per minute",C) 84 beats per minute
+142726,"Q4. During the first 48 hours, what was the highest recorded heart rate for patient 142726?","A) 89 BPM
+B) 106 BPM
+C) 98 BPM
+D) 103 BPM",B) 106 BPM
+150952,Q4. Which of the following best describes the trend in heart rate (HR) for patient 150952 during the first 48 hours?,"A) The HR consistently increased, indicating possible deterioration.
+B) The HR remained stable around 107 BPM.
+C) The HR showed variability, often ranging from 85 to 109 BPM.
+D) The HR decreased significantly, suggesting recovery.","C) The HR showed variability, often ranging from 85 to 109 BPM."
+145895,Q3. What was the maximum heart rate recorded for patient 145895 during the first 48 hours in the ICU?,"A) 126 beats per minute
+B) 137 beats per minute
+C) 88 beats per minute
+D) 73 beats per minute",B) 137 beats per minute
+150767,Q4. What was the maximum heart rate recorded for patient 150767 within the first 48 hours?,"A) 125 beats per minute
+B) 130 beats per minute
+C) 120 beats per minute
+D) 115 beats per minute",B) 130 beats per minute
+149832,Q3. What is the average heart rate (HR) for patient 149832 during the first 48 hours?,"A) 100 bpm
+B) 105 bpm
+C) 102 bpm
+D) 110 bpm",C) 102 bpm
+152693,Q4. What was the maximum heart rate recorded for patient 152693 in the first 48 hours?,"A) 99 BPM
+B) 100 BPM
+C) 103 BPM
+D) 101 BPM",C) 103 BPM
+145659,Q4. What was the minimum recorded heart rate (HR) for patient 145659 during the first 48 hours?,"A) 74 beats per minute
+B) 49 beats per minute
+C) 59 beats per minute
+D) 79 beats per minute",B) 49 beats per minute
+145632,Q4. What was the maximum recorded heart rate (HR) for patient 145632 during the initial 48 hours in the ICU?,"A) 73 bpm
+B) 70 bpm
+C) 68.4 bpm
+D) 75 bpm",A) 73 bpm
+145184,Q4. What was the maximum recorded heart rate (HR) for patient 145184 in the first 48 hours?,"A) 89 bpm
+B) 99 bpm
+C) 95 bpm
+D) 84 bpm",B) 99 bpm
+144415,Q1. What was the average heart rate for patient 144415 during the first 48 hours?,"A) 95 bpm  
+B) 103 bpm  
+C) 105 bpm  
+D) 110 bpm",B) 103 bpm
+151190,Q4. What was the maximum recorded heart rate (HR) for patient 151190 during the first 48 hours?,"A) 80 beats per minute
+B) 84 beats per minute
+C) 82 beats per minute
+D) 81 beats per minute",B) 84 beats per minute
+151579,Q4. What was the heart rate (HR) trend for patient 151579 during the first 48 hours of ICU stay?,"A) Steadily decreasing to below 70 bpm
+B) Constantly above 90 bpm
+C) Fluctuating around an average of 78 bpm
+D) Increasing steadily without significant drops",C) Fluctuating around an average of 78 bpm
+148163,Q3. What was the average heart rate of patient 148163 during the first 48 hours of ICU stay?,"A) 85 bpm
+B) 79 bpm
+C) 83 bpm
+D) 90 bpm",C) 83 bpm
+152047,Q3. What is the average heart rate (HR) during the first 48 hours for patient 152047?,"A) 85 beats per minute
+B) 81 beats per minute
+C) 79 beats per minute
+D) 83 beats per minute",B) 81 beats per minute
+151513,"Q4. During the first 48 hours, what was the minimum recorded heart rate (HR) for patient 151513?","A) 62 beats per minute
+B) 70 beats per minute
+C) 69 beats per minute
+D) 75 beats per minute",A) 62 beats per minute
+148348,Q3. What was the average heart rate of patient 148348 during the first 48 hours?,"A) 105 bpm
+B) 92 bpm
+C) 88 bpm
+D) 85 bpm",D) 85 bpm
+150966,Q4. What was the maximum heart rate (HR) recorded for patient 150966 during the first 48 hours in the ICU?,"A) 113 beats per minute
+B) 110 beats per minute
+C) 114 beats per minute
+D) 108 beats per minute",C) 114 beats per minute
+152226,"Q4. At 03:22, what is the recorded heart rate (HR) for patient 152226?","A) 70 bpm
+B) 66 bpm
+C) 68 bpm
+D) 62 bpm",A) 70 bpm
+147018,Q3. What was the highest recorded heart rate (HR) for patient 147018 during the first 48 hours in the ICU?,"A) 56 beats per minute  
+B) 73 beats per minute  
+C) 137 beats per minute  
+D) 88.79 beats per minute",C) 137 beats per minute
+145862,Q4. What was the maximum recorded heart rate (HR) for patient 145862 during the first 48 hours in the ICU?,"A) 126 bpm
+B) 137 bpm
+C) 73 bpm
+D) 88 bpm",B) 137 bpm
+151464,"Q4. At 02:32 hours, what was the recorded heart rate (HR) for patient 151464?","A) 85 bpm
+B) 95 bpm
+C) 106 bpm
+D) 110 bpm",C) 106 bpm
+144606,Q3. What was the mean heart rate (HR) of patient 144606 during the first 48 hours of ICU admission?,"A) Approximately 74 bpm  
+B) Approximately 80 bpm  
+C) Approximately 82 bpm  
+D) Approximately 78 bpm",D) Approximately 78 bpm
+150602,Q3. What was the average heart rate (HR) for patient 150602 during the first 48 hours?,"A) 96 bpm  
+B) 92 bpm  
+C) 85 bpm  
+D) 98 bpm",A) 96 bpm
+150799,Q4. What was the maximum heart rate (HR) recorded for patient 150799 within the first 48 hours?,"A) 82 bpm
+B) 85 bpm
+C) 84 bpm
+D) 90 bpm",C) 84 bpm
+147425,Q4. At what approximate time did patient 147425 experience the highest recorded heart rate within the first 48 hours?,"A) 00:24
+B) 01:39
+C) 02:09
+D) 03:09",B) 01:39
+149041,"Q4. During the first 48 hours, what was the maximum heart rate (HR) recorded for patient 149041?","A) 75 beats per minute
+B) 82 beats per minute
+C) 79 beats per minute
+D) 84 beats per minute",D) 84 beats per minute
+145428,Q3. What is the average heart rate (HR) for patient 145428 during the first 48 hours of ICU admission?,"A) 92 bpm
+B) 101 bpm
+C) 95 bpm
+D) 88 bpm",C) 95 bpm
+149970,"Q4. At 10:04, what is the recorded heart rate for patient 149970, and what might this indicate?","A) 76.0 beats per minute, indicating tachycardia  
+B) 74.993694 beats per minute, indicating normal rhythm  
+C) 85.0 beats per minute, indicating possible stress  
+D) 80.0 beats per minute, indicating bradycardia","B) 74.993694 beats per minute, indicating normal rhythm"
+145488,Q4. What was the average heart rate (HR) for patient 145488 during the first 48 hours?,"A) 97 bpm
+B) 112 bpm
+C) 105 bpm
+D) 101 bpm",D) 101 bpm
+146638,"Q4. During the first 48 hours, what was the highest recorded heart rate of patient 146638?","A) 85 bpm  
+B) 90 bpm  
+C) 84 bpm  
+D) 78 bpm",C) 84 bpm
+143938,Q3. What was the average HR for patient 143938 during the first 48 hours?,"A) 80 bpm
+B) 72 bpm
+C) 82 bpm
+D) 75 bpm",D) 75 bpm
+150952,Q3. What was the approximate average heart rate (HR) for patient 150952 during the first 48 hours?,"A) 92 BPM
+B) 85 BPM
+C) 95 BPM
+D) 100 BPM",C) 95 BPM
+144190,"Q4. During the first 48 hours, what was the maximum heart rate recorded for patient 144190?","A) 89 beats per minute
+B) 92 beats per minute
+C) 84 beats per minute
+D) 80 beats per minute",C) 84 beats per minute
+145691,Q1. What was the average heart rate of patient 145691 during the first 48 hours of ICU stay?,"A) 85 bpm
+B) 107 bpm
+C) 91 bpm
+D) 95 bpm",C) 91 bpm
+146729,Q4. Identify the highest heart rate (HR) recorded for patient 146729 within the first 48 hours of ICU admission.,"A) 65 beats per minute  
+B) 73 beats per minute  
+C) 68 beats per minute  
+D) 61 beats per minute",B) 73 beats per minute
+148165,Q3. What was the average heart rate (HR) for patient 148165 during the first 48 hours?,"A) 75 bpm
+B) 70 bpm
+C) 82 bpm
+D) 69 bpm",C) 82 bpm
+142688,Q3. What is the average heart rate of patient 142688 during the first 48 hours?,"A) 95.5 bpm
+B) 92.3 bpm
+C) 97.8 bpm
+D) 89.0 bpm",B) 92.3 bpm
+145039,Q3. What was the average heart rate (HR) for patient 145039 during the first 48 hours?,"A) 95 bpm
+B) 93 bpm
+C) 90 bpm
+D) 88 bpm",B) 93 bpm
+148776,Q3. What is the average heart rate of patient 148776 during the first 48 hours?,"A) 92 bpm
+B) 95 bpm
+C) 99 bpm
+D) 102 bpm",B) 95 bpm
+151675,Q4. What was the maximum heart rate recorded for patient 151675 in the first 48 hours?,"A) 61 bpm
+B) 68 bpm
+C) 73 bpm
+D) 75 bpm",C) 73 bpm
+151427,Q3. What is the average heart rate (HR) of patient 151427 during the first 48 hours of ICU admission?,"A) 108 bpm
+B) 95 bpm
+C) 99 bpm
+D) 102 bpm",C) 99 bpm
+147162,"Q2. At 06:47 of the first ICU day for patient 147162, what was the recorded heart rate?","A) 76 bpm
+B) 83 bpm
+C) 78 bpm
+D) 82 bpm",B) 83 bpm
+152739,Q3. What was the average heart rate (HR) for patient 152739 during the first 48 hours in the ICU?,"A) 70 bpm
+B) 74 bpm
+C) 82 bpm
+D) 76 bpm",B) 74 bpm
+143372,Q4. What was the maximum heart rate recorded for patient 143372 during the first 48 hours?,"A) 89 beats per minute
+B) 107 beats per minute
+C) 118 beats per minute
+D) 92 beats per minute",B) 107 beats per minute
+151296,"Q4. During the first 48 hours, what was the maximum heart rate recorded for patient 151296?","A) 109 bpm
+B) 120 bpm
+C) 95 bpm
+D) 100 bpm",A) 109 bpm
+146199,Q3. What was the average heart rate of patient 146199 during the first 48 hours?,"A) 100 beats per minute  
+B) 85.148148 beats per minute  
+C) 105 beats per minute  
+D) 95 beats per minute",A) 100 beats per minute
+150724,Q4. What was the maximum recorded heart rate (HR) for patient 150724 within the first 48 hours?,"A) 90 beats per minute
+B) 83 beats per minute
+C) 91 beats per minute
+D) 86 beats per minute",C) 91 beats per minute
+150799,Q3. What was the average heart rate (HR) of patient 150799 during the first 48 hours?,"A) 70 bpm
+B) 75 bpm
+C) 77 bpm
+D) 80 bpm",C) 77 bpm
+152020,"Q2. At the 24-hour mark, what was the recorded HR for patient 152020?","A) 55 beats per minute
+B) 62 beats per minute
+C) 68.404255 beats per minute
+D) 70 beats per minute",C) 68.404255 beats per minute
+146632,Q3. What was the average heart rate (HR) of patient 146632 during the first 48 hours?,"A) 78 beats per minute
+B) 81 beats per minute
+C) 85 beats per minute
+D) 89 beats per minute",B) 81 beats per minute
+145326,"Q4. During the first 48 hours, what was the mean heart rate for patient 145326?","A) 92 bpm  
+B) 89 bpm  
+C) 85 bpm  
+D) 95 bpm",B) 89 bpm
+143298,Q3. What was the average heart rate (HR) of patient 143298 during the first 48 hours in the ICU?,"A) 60 BPM
+B) 73 BPM
+C) 78 BPM
+D) 85 BPM",C) 78 BPM
+149061,Q4. What was the highest recorded heart rate (HR) for patient 149061 during the first 48 hours in the ICU?,"A) 74 BPM
+B) 79 BPM
+C) 85 BPM
+D) 82 BPM",D (82 BPM)
+145774,Q4. What is the trend observed in the heart rate (HR) data of patient 145774 within the first 48 hours?,"A) Consistently increasing
+B) Consistently decreasing
+C) Fluctuating around a stable mean
+D) Stabilizing at a high level",C) Fluctuating around a stable mean
+144385,Q3. What is the average heart rate (HR) of patient 144385 during the first 48 hours?,"A) 110 bpm
+B) 102 bpm
+C) 105 bpm
+D) 95 bpm",C) 105 bpm
+149757,Q3. What was the average heart rate (HR) of patient 149757 during the first 48 hours?,"A) 95 beats per minute
+B) 105 beats per minute
+C) 89.5 beats per minute
+D) 85.16 beats per minute",C) 89.5 beats per minute
+149958,Q4. At approximately what time did patient 149958's heart rate (HR) drop to its lowest value during the first 48 hours?,"A) 00:00
+B) 09:43
+C) 03:43
+D) 11:43",B (09:43)
+152066,"Q4. During the first 48 hours, what was the maximum recorded heart rate (HR) for patient 152066?","A) 85 bpm
+B) 109 bpm
+C) 100 bpm
+D) 110 bpm",B) 109 bpm
+145456,"Q4. During the first 48 hours, what was the heart rate of patient 145456 at 10:29?","A) 97 bpm
+B) 101 bpm
+C) 95 bpm
+D) 98 bpm",C) 95 bpm
+149917,Q4. What was the maximum heart rate (HR) recorded for patient 149917 during the first 48 hours?,"A) 82 beats per minute  
+B) 84 beats per minute  
+C) 80 beats per minute  
+D) 79 beats per minute",B) 84 beats per minute
+146289,Q3. What is the average heart rate for patient 146289 during the first 48 hours?,"A) 92 beats per minute
+B) 95 beats per minute
+C) 97 beats per minute
+D) 94 beats per minute",B) 95 beats per minute
+149048,Q3. What was the average heart rate (HR) for patient 149048 during the first 48 hours?,"A) 70 beats per minute
+B) 62 beats per minute
+C) 65 beats per minute
+D) 68 beats per minute",D) 68 beats per minute
+148807,Q4. What was the lowest recorded heart rate (HR) for patient 148807 within the first 48 hours in the ICU?,"A) 85 beats per minute
+B) 67 beats per minute
+C) 60 beats per minute
+D) 74 beats per minute",C) 60 beats per minute
+150052,Q3. What was the average heart rate of patient 150052 during the first 48 hours of ICU admission?,"A) 79 beats per minute
+B) 82 beats per minute
+C) 74 beats per minute
+D) 85 beats per minute",A) 79 beats per minute
+151681,Q4. What was the maximum recorded heart rate (HR) for patient 151681 during the first 48 hours?,"A) 84 beats per minute
+B) 90 beats per minute
+C) 82 beats per minute
+D) 88 beats per minute",A) 84 beats per minute
+152554,Q3. What was the approximate average heart rate (HR) of patient 152554 during the first 48 hours?,"A) 72 beats per minute
+B) 65 beats per minute
+C) 68 beats per minute
+D) 70 beats per minute",C) 68 beats per minute
+144908,Q3. What is the average heart rate (HR) for patient 144908 during the first 48 hours?,"A) 96 bpm
+B) 104 bpm
+C) 100 bpm
+D) 108 bpm",B (104 bpm)
+151742,"Q4. During the first 48 hours, what is the maximum recorded heart rate (HR) for patient 151742?","A) 79 bpm
+B) 81 bpm
+C) 84 bpm
+D) 86 bpm",C) 84 bpm
+148129,Q4. What is the maximum heart rate (HR) recorded for patient 148129 in the first 48 hours?,"A) 68.4 beats per minute
+B) 73.0 beats per minute
+C) 70.0 beats per minute
+D) 75.0 beats per minute",B) 73.0 beats per minute
+148646,Q3. What was the average heart rate (HR) for patient 148646 during the first 48 hours of ICU stay?,"A) 80 beats per minute
+B) 77 beats per minute
+C) 79 beats per minute
+D) 75 beats per minute",B) 77 beats per minute
+148097,Q4. What was the maximum heart rate (HR) observed for patient 148097 during the first 48 hours?,"A) 113 beats per minute
+B) 110 beats per minute
+C) 114 beats per minute
+D) 108 beats per minute",C) 114 beats per minute
+147458,Q3. What was the average heart rate (HR) of patient 147458 during the first 48 hours in the ICU?,"A) 61 beats per minute
+B) 65 beats per minute
+C) 68 beats per minute
+D) 70 beats per minute",C) 68 beats per minute
+151400,Q4. What was the heart rate (HR) of patient 151400 at the 24-hour mark?,"A) 70 bpm
+B) 74 bpm
+C) 82 bpm
+D) 69 bpm",A) 70 bpm
+148124,Q4. What was the maximum recorded heart rate (HR) for patient 148124 within the first 48 hours?,"A) 101 beats per minute
+B) 90 beats per minute
+C) 99 beats per minute
+D) 103 beats per minute",D) 103 beats per minute
+150318,Q3. What was the highest recorded heart rate (HR) within the first 48 hours for patient 150318?,"A) 73 beats per minute
+B) 137 beats per minute
+C) 61 beats per minute
+D) 88 beats per minute",B) 137 beats per minute
+150182,Q3. What was the maximum heart rate (HR) observed for patient 150182 in the first 48 hours?,"A) 100 bpm  
+B) 113 bpm  
+C) 120 bpm  
+D) 108 bpm",B) 113 bpm
+147950,"Q4. During the first 48 hours, what was the maximum recorded heart rate (HR) for patient 147950?","A) 61 bpm  
+B) 67 bpm  
+C) 69 bpm  
+D) 70 bpm",D) 70 bpm
+150803,Q3. What was the average heart rate for patient 150803 during the first 48 hours?,"A) 105 beats per minute
+B) 99 beats per minute
+C) 102 beats per minute
+D) 110 beats per minute",C) 102 beats per minute
+149796,Q4. What was the minimum heart rate (HR) recorded for patient 149796 in the first 48 hours?,"A) 92 bpm  
+B) 100 bpm  
+C) 96 bpm  
+D) 105 bpm",A) 92 bpm
+152573,Q4. At which hour did patient 152573 experience the highest recorded heart rate during the first 48 hours?,"A) Hour 8
+B) Hour 11
+C) Hour 12
+D) Hour 13",B) Hour 11
+146033,"Q4. During the first 48 hours, what was the maximum recorded heart rate for patient 146033?","A) 115 beats per minute
+B) 125 beats per minute
+C) 120 beats per minute
+D) 113 beats per minute",A) 115 beats per minute
+145755,Q3. What is the average heart rate (HR) of patient 145755 during the first 48 hours?,"A) 87.5 bpm
+B) 91.8 bpm
+C) 85.2 bpm
+D) 95.0 bpm",B) 91.8 bpm
+145039,Q4. What was the maximum recorded heart rate (HR) for patient 145039 within the first 48 hours?,"A) 98 bpm
+B) 101 bpm
+C) 103 bpm
+D) 99 bpm",C) 103 bpm
+148315,Q4. What was the minimum heart rate recorded for patient 148315 during the first 48 hours?,"A) 62 bpm
+B) 61 bpm
+C) 64 bpm
+D) 65 bpm",B) 61 bpm
+147582,Q1. What was the average heart rate (HR) of patient 147582 in the first 48 hours of admission?,"A) 65 BPM  
+B) 80 BPM  
+C) 77 BPM  
+D) 70 BPM",C) 77 BPM
+149674,Q4. What was the maximum heart rate (HR) recorded for patient 149674 during the first 48 hours in the ICU?,"A) 55 beats per minute
+B) 73 beats per minute
+C) 68 beats per minute
+D) 61 beats per minute",B) 73 beats per minute
+144979,Q3. What is the maximum heart rate recorded for patient 144979 in the first 48 hours?,"A) 61 beats per minute  
+B) 126 beats per minute  
+C) 137 beats per minute  
+D) 73 beats per minute",C) 137 beats per minute
+151374,Q4. What was the lowest recorded heart rate for patient 151374 in the first 48 hours?,"A) 76 beats per minute
+B) 79 beats per minute
+C) 30 beats per minute
+D) 67 beats per minute",C) 30 beats per minute
+146048,Q1. What was the average heart rate (HR) for patient 146048 during the first 48 hours of their ICU stay?,"A) 75 beats per minute
+B) 78 beats per minute
+C) 80 beats per minute
+D) 82 beats per minute",B) 78 beats per minute
+151006,Q4. Calculate the average heart rate for patient 151006 during the first 48 hours. Which of the following values is closest to the calculated average?,"A) 88.79 beats per minute
+B) 73.00 beats per minute
+C) 96.00 beats per minute
+D) 71.00 beats per minute",D) 71.00 beats per minute
+145435,Q3. What was the average heart rate (HR) for patient 145435 during the first 48 hours?,"A) 65 bpm
+B) 64 bpm
+C) 66 bpm
+D) 67 bpm",B) 64 bpm
+147053,"Q4. During the first 48 hours, what was the lowest recorded heart rate (HR) for patient 147053?","A) 30 bpm
+B) 67 bpm
+C) 70 bpm
+D) 76 bpm",A) 30 bpm
+152635,"Q4. During the first 48 hours, what was the maximum heart rate (HR) recorded for patient 152635?","A) 113 bpm  
+B) 107 bpm  
+C) 115 bpm  
+D) 112 bpm",D) 112 bpm
+150053,Q3. What was the mean heart rate (HR) of patient 150053 during the first 48 hours of ICU admission?,"A) 64 beats per minute
+B) 65.5 beats per minute
+C) 66 beats per minute
+D) 67.5 beats per minute",B) 65.5 beats per minute
+152173,Q3. What was the average heart rate of patient 152173 during the first 48 hours of ICU stay?,"A) 95 beats per minute
+B) 87 beats per minute
+C) 85 beats per minute
+D) 92 beats per minute",B) 87 beats per minute
+150511,Q4. What was the minimum recorded heart rate (HR) for patient 150511 within the first 48 hours?,"A) 60 bpm
+B) 68 bpm
+C) 71 bpm
+D) 69 bpm",A) 60 bpm
+148107,Q1. What was the average heart rate (HR) of patient 148107 during the first 48 hours in the ICU?,"A) 81 beats per minute  
+B) 85 beats per minute  
+C) 82 beats per minute  
+D) 88 beats per minute",C) 82 beats per minute
+144214,Q4. What was the maximum recorded heart rate (HR) for patient 144214 during the first 48 hours in the ICU?,"A) 75 beats per minute
+B) 79 beats per minute
+C) 84 beats per minute
+D) 77 beats per minute",C) 84 beats per minute
+148143,Q4. What was the maximum heart rate (HR) recorded for patient 148143 within the first 48 hours?,"A) 70.0 bpm  
+B) 73.0 bpm  
+C) 68.4 bpm  
+D) 75.0 bpm",B) 73.0 bpm
+151093,Q3. What is the average heart rate (HR) of patient 151093 in the first 48 hours of ICU admission?,"A) 85 beats per minute
+B) 77 beats per minute
+C) 79 beats per minute
+D) 82 beats per minute",B) 77 beats per minute
+151072,Q3. What is the maximum heart rate recorded for patient 151072 during the first 48 hours?,"A) 126 bpm  
+B) 137 bpm  
+C) 88 bpm  
+D) 73 bpm",B) 137 bpm
+145820,Q3. What was the average heart rate of patient 145820 during the first 48 hours?,"A) 74 bpm
+B) 79 bpm
+C) 82 bpm
+D) 88 bpm",B) 79 bpm
+151665,Q4. At which time point did patient 151665 have the highest recorded heart rate (HR) within the first 48 hours?,"A) 00:04
+B) 06:04
+C) 07:19
+D) 02:04",B) 06:04
+152046,"Q3. Within the first 48 hours, what was the highest recorded heart rate (HR) for patient 152046?","A) 91.000000
+B) 101.000000
+C) 103.000000
+D) 92.000000",C) 103.000000
+152007,Q3. What was the approximate average heart rate (HR) of patient 152007 during the first 48 hours?,"A) 70 bpm
+B) 82 bpm
+C) 75 bpm
+D) 65 bpm",C) 75 bpm
+143127,Q4. What is the maximum heart rate recorded for patient 143127 in the first 48 hours?,"A) 110 bpm
+B) 106 bpm
+C) 103 bpm
+D) 98 bpm",B) 106 bpm
+150648,Q4. What was the maximum heart rate (HR) recorded for patient 150648 during the first 48 hours?,"A) 65 beats per minute
+B) 70 beats per minute
+C) 66 beats per minute
+D) 69 beats per minute",D) 69 beats per minute
+146968,Q3. What was the maximum heart rate (HR) recorded for patient 146968 during the first 48 hours?,"A) 91  
+B) 86  
+C) 84  
+D) 82",A) 91
+148472,Q3. What was the average heart rate (HR) for patient 148472 within the first 48 hours?,"A) 110 beats per minute
+B) 115 beats per minute
+C) 108 beats per minute
+D) 120 beats per minute",C) 108 beats per minute
+149482,Q3. What was the average heart rate (HR) of patient 149482 during the first 48 hours in the ICU?,"A) 100 beats per minute
+B) 105 beats per minute
+C) 102 beats per minute
+D) 98 beats per minute",C) 102 beats per minute
+152635,Q3. What is the mean heart rate (HR) of patient 152635 during the first 48 hours?,"A) 100 bpm  
+B) 95 bpm  
+C) 102 bpm  
+D) 110 bpm",C) 102 bpm
+148793,Q3. What is the average heart rate for patient 148793 during the first 48 hours?,"A) 78 bpm
+B) 76 bpm
+C) 77 bpm
+D) 79 bpm",C) 77 bpm
+145632,Q3. What is the average heart rate (HR) for patient 145632 during the first 48 hours in the ICU?,"A) 60.5 bpm
+B) 67.0 bpm
+C) 63.5 bpm
+D) 70.0 bpm",B) 67.0 bpm
+149828,Q4. What was the maximum heart rate recorded for patient 149828 in the first 48 hours?,"A) 91 bpm
+B) 86 bpm
+C) 85 bpm
+D) 83 bpm",A) 91 bpm
+147875,Q3. What was the average heart rate (HR) of patient 147875 during the first 48 hours?,"A) 85 bpm
+B) 105 bpm
+C) 95 bpm
+D) 115 bpm",B) 105 bpm
+150741,Q4. What was the maximum heart rate recorded during the first 48 hours for patient 150741?,"A) 93 beats per minute
+B) 91 beats per minute
+C) 89 beats per minute
+D) 87 beats per minute",B) 91 beats per minute
+146674,Q1. What is the average heart rate (HR) for patient 146674 during the first 48 hours of ICU stay?,"A) 85 BPM
+B) 78 BPM
+C) 81 BPM
+D) 83 BPM",C) 81 BPM
+142732,Q3. What was the average heart rate (HR) for patient 142732 during the first 48 hours?,"A) 72 beats per minute
+B) 78 beats per minute
+C) 76 beats per minute
+D) 80 beats per minute",B) 78 beats per minute
+152692,Q3. What was the average heart rate (HR) of patient 152692 during the first 48 hours?,"A) 85.0
+B) 92.5
+C) 105.0
+D) 110.0",B) 92.5
+147767,Q3. What was the average heart rate of patient 147767 during the first 48 hours of ICU admission?,"A) 95 bpm  
+B) 85 bpm  
+C) 90 bpm  
+D) 100 bpm",C) 90 bpm
+149750,Q4. At which time was the highest heart rate recorded for patient 149750 during the first 48 hours?,"A) 06:44
+B) 11:44
+C) 12:59
+D) 13:29",B) 11:44
+147101,Q3. What was the average heart rate (HR) of patient 147101 during the first 48 hours?,"A) 105 bpm
+B) 115 bpm
+C) 88 bpm
+D) 92 bpm",C) 88 bpm
+147602,Q4. What was the minimum heart rate (HR) observed in the first 48 hours for patient 147602?,"A) 30 bpm
+B) 67 bpm
+C) 76 bpm
+D) 97 bpm",A) 30 bpm
+145366,Q2. At what time did the highest heart rate (HR) occur within the first 48 hours for patient 145366?,"A) 02:56
+B) 07:56
+C) 17:56
+D) 20:56",C (17:56 with HR of 101.0)
+148063,Q3. What was the average heart rate of patient 148063 during the first 48 hours in the ICU?,"A) 85 bpm  
+B) 80 bpm  
+C) 78 bpm  
+D) 82 bpm",D) 82 bpm
+143224,Q4. What was the minimum heart rate recorded for patient 143224 during the first 48 hours?,"A) 115 beats per minute  
+B) 92 beats per minute  
+C) 100 beats per minute  
+D) 108 beats per minute",B) 92 beats per minute
+150280,Q3. What was the average heart rate (HR) of patient 150280 during the first 48 hours?,"A) 95 bpm
+B) 85 bpm
+C) 92 bpm
+D) 88 bpm",D) 88 bpm
+150169,Q3. What was the average heart rate (HR) of patient 150169 during the first 48 hours of ICU stay?,"A) 78 bpm
+B) 84 bpm
+C) 81 bpm
+D) 89 bpm",C) 81 bpm
+147169,Q3. What is the average heart rate (HR) of patient 147169 during the first 48 hours of ICU admission?,"A) 85 bpm
+B) 80 bpm
+C) 82 bpm
+D) 78 bpm",C) 82 bpm
+151227,Q3. What is the average heart rate (HR) of patient 151227 during the first 48 hours?,"A) 72 beats per minute
+B) 65 beats per minute
+C) 68 beats per minute
+D) 70 beats per minute",C) 68 beats per minute
+146490,Q3. What is the average heart rate (HR) of patient 146490 during the first 48 hours of ICU admission?,"A) 90 bpm
+B) 95 bpm
+C) 92 bpm
+D) 98 bpm",C (92 bpm)
+142938,Q3. What was the average heart rate for patient 142938 during the first 48 hours of ICU stay?,"A) 92 bpm
+B) 88 bpm
+C) 85 bpm
+D) 90 bpm",B) 88 bpm
+144075,Q4. At which time point within the first 48 hours did patient 144075 have the lowest recorded heart rate?,"A) 06:43
+B) 11:43
+C) 09:43
+D) 08:43",B) 11:43
+147298,Q3. What was the average heart rate (HR) for patient 147298 during the first 48 hours?,"A) 85 beats per minute
+B) 77 beats per minute
+C) 79 beats per minute
+D) 90 beats per minute",C) 79 beats per minute
+151271,"Q4. During the first 48 hours of ICU stay, what was the minimum recorded heart rate for patient 151271?","A) 72 beats per minute
+B) 75 beats per minute
+C) 74 beats per minute
+D) 73 beats per minute",D) 73 beats per minute
+143896,Q3. What was the average heart rate (HR) for patient 143896 during the first 48 hours?,"A) 65 beats per minute  
+B) 68 beats per minute  
+C) 70 beats per minute  
+D) 72 beats per minute",B) 68 beats per minute
+146573,"Q4. During the first 48 hours, what was the maximum heart rate recorded for patient 146573?","A) 82 bpm
+B) 84 bpm
+C) 80 bpm
+D) 79 bpm",B) 84 bpm
+146353,Q4.** What was the maximum heart rate (HR) recorded for patient 146353 in the first 48 hours?,"A) 110 BPM  
+B) 107 BPM  
+C) 109 BPM  
+D) 105 BPM",C) 109 BPM
+148771,"Q4. During the first 48 hours of ICU monitoring, what was the maximum heart rate recorded for patient 148771?","A) 67 beats per minute  
+B) 69 beats per minute  
+C) 70 beats per minute  
+D) 68 beats per minute",C) 70 beats per minute
+152020,Q1. What was the average heart rate (HR) of patient 152020 during the first 48 hours?,"A) 59 beats per minute
+B) 68 beats per minute
+C) 64 beats per minute
+D) 72 beats per minute",B) 68 beats per minute
+147952,Q3. What is the mean heart rate of patient 147952 during the first 48 hours of ICU stay?,"A) 78.5 bpm
+B) 83.0 bpm
+C) 80.25 bpm
+D) 82.0 bpm",C) 80.25 bpm
+145267,"Q4. During the first 48 hours, at which time did patient 145267 experience the highest recorded heart rate?","A) 16:56
+B) 20:56
+C) 18:56
+D) 17:56",C) 18:56
+145839,Q4. What was the maximum recorded heart rate (HR) for patient 145839 in the first 48 hours?,"A) 73 bpm  
+B) 70 bpm  
+C) 68 bpm  
+D) 75 bpm",A) 73 bpm
+151981,Q4. What is the maximum heart rate recorded for patient 151981 during the first 48 hours?,"A) 106 bpm
+B) 103 bpm
+C) 99 bpm
+D) 98 bpm",A) 106 bpm
+144928,Q3. What was the average heart rate (HR) of patient 144928 in the first 48 hours?,"A) 76 bpm  
+B) 78 bpm  
+C) 80 bpm  
+D) 82 bpm",B) 78 bpm
+152752,Q4. At which time point during the first 48 hours did patient 152752 have the highest recorded heart rate (HR)?,"A) 00:19  
+B) 01:19  
+C) 03:19  
+D) 06:19",A) 00:19
+144077,Q3. What is the average heart rate (HR) of patient 144077 during the first 48 hours?,"A) 68 beats per minute  
+B) 64 beats per minute  
+C) 66 beats per minute  
+D) 70 beats per minute",A) 68 beats per minute
+146705,Q4. What was the maximum heart rate observed for patient 146705 in the first 48 hours?,"A) 95 beats per minute
+B) 100 beats per minute
+C) 90 beats per minute
+D) 98 beats per minute",A) 95 beats per minute
+143133,Q4. At what point during the first 48 hours did patient 143133 experience the highest recorded heart rate?,"A) At 00:00 with a heart rate of 75
+B) At 01:39 with a heart rate of 84
+C) At 02:09 with a heart rate of 75
+D) At 03:09 with a heart rate of 82",B) At 01:39 with a heart rate of 84
+144275,Q4. What was the heart rate (HR) of patient 144275 at the 10-hour mark?,"A) 68.404255 beats per minute
+B) 56 beats per minute
+C) 59 beats per minute
+D) 61 beats per minute",A) 68.404255 beats per minute
+148388,Q4. What was the maximum heart rate (HR) recorded for patient 148388 during the first 48 hours?,"A) 84 bpm
+B) 82 bpm
+C) 80 bpm
+D) 79 bpm",A) 84 bpm
+145774,Q3. What is the average heart rate (HR) of patient 145774 during the first 48 hours?,"A) 60 beats per minute
+B) 65 beats per minute
+C) 68 beats per minute
+D) 70 beats per minute",C) 68 beats per minute
+149380,Q4. At what time within the first 48 hours did patient 149380 experience the highest recorded heart rate?,"A) 02:32
+B) 00:32
+C) 01:32
+D) 07:32",B) 00:32
+144858,Q3. What is the average heart rate of patient 144858 during the first 48 hours of ICU admission?,"A) 80 beats per minute
+B) 84 beats per minute
+C) 81 beats per minute
+D) 76 beats per minute",C) 81 beats per minute
+152380,Q3. What was the average heart rate (HR) for patient 152380 during the first 48 hours in the ICU?,"A) 56 bpm
+B) 62 bpm
+C) 65 bpm
+D) 68 bpm",D) 68 bpm
+152281,"Q4. During the first 48 hours, what was the highest recorded heart rate (HR) for patient 152281?","A) 91 bpm
+B) 86 bpm
+C) 83 bpm
+D) 85 bpm",A) 91 bpm
+148951,Q3. What was the average heart rate (HR) of patient 148951 during the first 48 hours?,"A) 64.5 bpm  
+B) 68.4 bpm  
+C) 60.0 bpm  
+D) 70.0 bpm",B) 68.4 bpm
+146833,"Q4. During the first 48 hours, what was the highest recorded heart rate (HR) for patient 146833?","A) 110 BPM
+B) 107 BPM
+C) 109 BPM
+D) 108 BPM",C) 109 BPM
+145583,Q3. What was the average heart rate of patient 145583 during the first 48 hours of ICU admission?,"A) 70 beats per minute
+B) 76 beats per minute
+C) 79 beats per minute
+D) 83 beats per minute",B) 76 beats per minute
+151006,Q3. What is the minimum heart rate recorded for patient 151006 during the first 48 hours?,"A) 88.79 beats per minute
+B) 57.00 beats per minute
+C) 56.00 beats per minute
+D) 73.00 beats per minute",C) 56.00 beats per minute
+149626,Q4. What was the maximum heart rate recorded for patient 149626 within the first 48 hours?,"A) 75 beats per minute
+B) 67 beats per minute
+C) 69 beats per minute
+D) 71 beats per minute",C) 69 beats per minute
+149602,Q4. What was the maximum recorded heart rate (HR) for patient 149602 within the first 48 hours?,"A) 88 bpm
+B) 99 bpm
+C) 106 bpm
+D) 84 bpm",C) 106 bpm
+145755,Q4. At what time during the first 48 hours did patient 145755 have their peak heart rate?,"A) 01:32
+B) 00:32
+C) 02:32
+D) 03:32",B) 00:32
+152380,Q4. At what point during the first 48 hours did patient 152380 experience the lowest recorded heart rate?,"A) 00:43
+B) 09:43
+C) 07:43
+D) 11:43",B) 09:43
+150391,Q3. What was the average heart rate (HR) of patient 150391 during the first 48 hours in the ICU?,"A) 92 bpm
+B) 85 bpm
+C) 100 bpm
+D) 110 bpm",B) 85 bpm
+142872,Q1. What was the average heart rate (HR) of patient 142872 during the first 48 hours based on the provided data?,"A) 70 beats per minute
+
+B) 65 beats per minute
+
+C) 63 beats per minute
+
+D) 68 beats per minute",B) 65 beats per minute
+144101,Q4. What is the maximum heart rate recorded for patient 144101 in the first 48 hours?,"A) 91 beats per minute
+B) 86 beats per minute
+C) 85 beats per minute
+D) 83 beats per minute",A) 91 beats per minute
+146068,Q3. What was the average heart rate of patient 146068 during the first 48 hours?,"A) 88 beats per minute
+B) 104 beats per minute
+C) 96 beats per minute
+D) 112 beats per minute",C) 96 beats per minute
+150697,"Q4. During the first 48 hours, at what time was the heart rate of patient 150697 recorded to be the lowest?**","A) 07:43  
+B) 05:43  
+C) 09:43  
+D) 11:43",C) 09:43
+152435,Q4. What was the minimum heart rate recorded for patient 152435 in the first 48 hours?,"A) 56 beats per minute
+B) 59 beats per minute
+C) 55 beats per minute
+D) 61 beats per minute",C) 55 beats per minute
+149832,Q4. What was the maximum heart rate (HR) recorded in the first 48 hours for patient 149832?,"A) 113 bpm
+B) 110 bpm
+C) 108 bpm
+D) 114 bpm",D) 114 bpm
+143262,Q3. What was the average heart rate (HR) of patient 143262 during the first 48 hours of ICU admission?,"A) 82 bpm  
+B) 76 bpm  
+C) 79 bpm  
+D) 74 bpm",B) 76 bpm
+149597,"Q4. During the first 48 hours of ICU stay, what was the maximum recorded heart rate (HR) for patient 149597?","A) 103 bpm  
+B) 101 bpm  
+C) 99 bpm  
+D) 98 bpm",A) 103 bpm
+147844,"Q4. At 18:56, what was the heart rate (HR) value for patient 147844?","A) 89 bpm
+B) 93 bpm
+C) 101 bpm
+D) 103 bpm",D) 103 bpm
+149958,Q3. What was the average heart rate (HR) of patient 149958 during the first 48 hours in the ICU?,"A) 70 bpm
+B) 65 bpm
+C) 68 bpm
+D) 75 bpm",C (68 bpm)
+151796,Q3. What was the average heart rate (HR) of patient 151796 during the first 48 hours of ICU admission?,"A) 100 bpm
+B) 90 bpm
+C) 85 bpm
+D) 110 bpm",B) 90 bpm
+145803,Q3. What was the mean heart rate (HR) for patient 145803 during the first 48 hours based on the provided data?,"A) 68 bpm
+B) 68.4 bpm
+C) 67 bpm
+D) 70 bpm",B) 68.4 bpm
+150924,"Q4. During the first 48 hours, what was the minimum heart rate (HR) recorded for patient 150924?","A) 74 bpm
+B) 78 bpm
+C) 80 bpm
+D) 83 bpm",A) 74 bpm
+148143,Q3. What was the average heart rate (HR) for patient 148143 during the first 48 hours?,"A) 62.0 bpm  
+B) 64.5 bpm  
+C) 68.4 bpm  
+D) 66.0 bpm",C) 68.4 bpm
+148047,Q3. What was the average heart rate of patient 148047 during the first 48 hours?,"A) 75 bpm
+B) 81 bpm 
+C) 85 bpm
+D) 90 bpm",B) 81 bpm
+151969,Q3.** What was the average heart rate (HR) for patient 151969 during the first 48 hours?,"A) 82 bpm  
+B) 86 bpm  
+C) 88 bpm  
+D) 84 bpm",A) 82 bpm
+145267,Q3. What was the mean heart rate of patient 145267 during the first 48 hours in the ICU?,"A) 93 bpm
+B) 97 bpm
+C) 95 bpm
+D) 100 bpm",B) 97 bpm
+149278,Q3. What was the average heart rate of patient 149278 during the first 48 hours?,"A) 79 beats per minute
+B) 84 beats per minute
+C) 76 beats per minute
+D) 82 beats per minute",A) 79 beats per minute
+144069,"Q4. During the first 48 hours, which heart rate (HR) value was most frequently recorded for patient 144069?","A) 107 bpm  
+B) 85.16 bpm  
+C) 90 bpm  
+D) 95 bpm",B) 85.16 bpm
+148456,Q3. What was the average heart rate of patient 148456 during the first 48 hours?,"A) 100 beats per minute
+B) 95 beats per minute
+C) 85 beats per minute
+D) 110 beats per minute",A (100 beats per minute)
+143484,Q3. What was the maximum heart rate recorded for patient 143484 during the first 48 hours in the ICU?,"A) 137 beats per minute
+B) 122 beats per minute
+C) 66 beats per minute
+D) 73 beats per minute",A) 137 beats per minute
+146667,Q3. What is the mean heart rate (HR) for patient 146667 during the first 48 hours?,"A) 82 beats per minute
+B) 89 beats per minute
+C) 79 beats per minute
+D) 85 beats per minute",A) 82 beats per minute
+149778,Q4. At what time did patient 149778's heart rate first reach 112 bpm during the first 48 hours?,"A) 00:29  
+B) 01:10  
+C) 04:26  
+D) 05:14",A) 00:29
+144860,Q4. What was the minimum heart rate observed for patient 144860 during the first 48 hours?,"A) 55 bpm  
+B) 60 bpm  
+C) 50 bpm  
+D) 57 bpm",A) 55 bpm
+152621,"Q4. During the initial 48 hours, what was the maximum heart rate recorded for patient 152621?","A) 96 bpm
+B) 101 bpm
+C) 110 bpm
+D) 98 bpm",B) 101 bpm
+151660,"Q4. During the first 48 hours, what is the maximum heart rate recorded for patient 151660?","A) 85 bpm
+B) 91 bpm
+C) 86 bpm
+D) 83 bpm",B) 91 bpm
+150803,Q4. At what time did patient 150803 experience the highest heart rate during the first 48 hours?,"A) 00:08
+B) 11:53
+C) 05:53
+D) 03:23",B) 11:53
+145663,Q4. What was the heart rate of patient 145663 at 05:44 during the initial 48-hour ICU stay?,"A) 100 beats per minute
+B) 106 beats per minute
+C) 95 beats per minute
+D) 112 beats per minute",B) 106 beats per minute
+148023,Q3. What was the average heart rate of patient 148023 during the first 48 hours of ICU admission?,"A) 100.5 beats per minute
+B) 95.8 beats per minute
+C) 89.3 beats per minute
+D) 85.0 beats per minute",C) 89.3 beats per minute
+144895,Q3. What was the average heart rate (HR) of patient 144895 during the first 48 hours in the ICU?,"A) 76 bpm  
+B) 79 bpm  
+C) 77 bpm  
+D) 80 bpm",B) 79 bpm
+143404,Q4. What was the maximum heart rate (HR) recorded for patient 143404 in the first 48 hours?,"A) 91 bpm
+B) 86 bpm
+C) 83 bpm
+D) 85 bpm",A) 91 bpm
+144989,Q4. What was the average heart rate of patient 144989 over the first 48 hours?,"A) 88.8 beats per minute
+B) 76.3 beats per minute
+C) 92.1 beats per minute
+D) 101.4 beats per minute",A) 88.8 beats per minute
+143078,"Q4. During the first 48 hours, what was the minimum recorded heart rate (HR) for patient 143078?","A) 55 beats per minute
+B) 59 beats per minute
+C) 68 beats per minute
+D) 61 beats per minute",A) 55 beats per minute
+152187,Q4. What was the highest recorded heart rate (HR) for patient 152187 in the first 48 hours?,"A) 108 beats per minute
+B) 113 beats per minute
+C) 120 beats per minute
+D) 112 beats per minute",B) 113 beats per minute
+151990,Q4. What was the highest recorded heart rate for patient 151990 in the first 48 hours?,"A) 85 bpm
+B) 90 bpm
+C) 84 bpm
+D) 82 bpm",C) 84 bpm
+147599,Q3. What was the maximum heart rate (HR) observed in the first 48 hours for patient 147599?,"A) 84 beats per minute
+B) 82 beats per minute
+C) 81 beats per minute
+D) 80 beats per minute",A) 84 beats per minute
+151327,Q3. What was the maximum heart rate (HR) recorded for patient 151327 during the first 48 hours?,"A) 88 BPM  
+B) 92 BPM  
+C) 103 BPM  
+D) 101 BPM",C) 103 BPM
+144257,Q1. What was the average heart rate (HR) of patient 144257 during the first 6 hours in the ICU?,"A) 68 bpm  
+B) 66 bpm  
+C) 70 bpm  
+D) 72 bpm",A) 68 bpm
+143371,Q3. What was the minimum heart rate (HR) observed for patient 143371 during the first 48 hours?,"A) 60.000000
+B) 67.000000
+C) 68.000000
+D) 76.000000",A) 60.000000
+146269,Q4. What was the maximum heart rate (HR) recorded for patient 146269 in the first 48 hours?,"A) 120 bpm
+B) 115 bpm
+C) 130 bpm
+D) 110 bpm",B) 115 bpm
+150146,"Q2. At 10:04 on the first day, what was the heart rate (HR) of patient 150146?","A) 86 bpm  
+B) 74.993694 bpm  
+C) 90 bpm  
+D) 83 bpm",B) 74.993694 bpm
+146391,Q3. What was the average heart rate of patient 146391 during the first 48 hours of ICU admission?,"A) 95 beats per minute
+B) 105 beats per minute
+C) 100 beats per minute
+D) 110 beats per minute",B) 105 beats per minute
+152048,Q3. What was the average heart rate (HR) of patient 152048 during the first 48 hours of ICU admission?,"A) 85 bpm
+B) 76 bpm
+C) 78 bpm
+D) 74 bpm",C) 78 bpm
+148409,Q4. What was the maximum heart rate (HR) recorded for patient 148409 in the first 48 hours?,"A) 99 beats per minute  
+B) 95 beats per minute  
+C) 84 beats per minute  
+D) 77 beats per minute",A) 99 beats per minute
+152587,Q3. What is the mean heart rate (HR) of patient 152587 during the first 48 hours?,"A) 89 bpm  
+B) 92 bpm  
+C) 95 bpm  
+D) 87 bpm",B) 92 bpm
+144453,"Q4. Within the first 48 hours, at which time point did patient 144453's heart rate (HR) reach its minimum recorded value?","A) 02:43  
+B) 13:43  
+C) 07:43  
+D) 11:43",D) 11:43
+143403,Q3. What was the average heart rate (HR) of patient 143403 during the first 48 hours?,"A) 90 bpm
+B) 81 bpm
+C) 84 bpm
+D) 77 bpm",B) 81 bpm
+152825,Q3. What was the average heart rate (HR) for patient 152825 during the first 48 hours?,"A) 95 beats per minute
+B) 100 beats per minute
+C) 104 beats per minute
+D) 110 beats per minute",B) 100 beats per minute
+143896,"Q4. During the first 48 hours, what was the minimum recorded heart rate (HR) for patient 143896?","A) 55 beats per minute  
+B) 59 beats per minute  
+C) 56 beats per minute  
+D) 61 beats per minute",A) 55 beats per minute
+149616,Q3. What was the average heart rate for patient 149616 during the first 48 hours of ICU admission?,"A) 95 beats per minute
+B) 92 beats per minute
+C) 89 beats per minute
+D) 99 beats per minute",B) 92 beats per minute
+148583,Q4. What was the heart rate (HR) of patient 148583 approximately 6 hours into the ICU stay?,"A) 85 BPM
+B) 92 BPM
+C) 89 BPM
+D) 87 BPM",D) 87 BPM
+150758,Q3. What is the approximate average heart rate (HR) of patient 150758 during the first 48 hours?,"A) 72 bpm
+B) 82 bpm
+C) 75 bpm
+D) 68 bpm",C) 75 bpm
+145435,Q4. At approximately what time did patient 145435's heart rate (HR) reach its minimum value during the first 48 hours?,"A) 00:52
+B) 05:32
+C) 02:52
+D) 04:42",B) 05:32
+151660,Q3. What was the average heart rate (HR) for patient 151660 during the first 48 hours in the ICU?,"A) 82 bpm
+B) 79 bpm
+C) 80 bpm
+D) 77 bpm",C) 80 bpm
+152587,Q4. At what time did patient 152587 have the highest recorded heart rate within the first 48 hours?,"A) 04:04  
+B) 06:04  
+C) 03:04  
+D) 10:19",B) 06:04 (HR = 106 bpm)
+148646,Q4. What was the highest recorded heart rate (HR) for patient 148646 in the first 48 hours?,"A) 85 beats per minute
+B) 82 beats per minute
+C) 84 beats per minute
+D) 90 beats per minute",C) 84 beats per minute
+146477,Q3. What was the average heart rate of patient 146477 during the first 48 hours?,"A) 85 bpm  
+B) 78 bpm  
+C) 80 bpm  
+D) 82 bpm",C) 80 bpm
+151271,Q3. What was the average heart rate for patient 151271 during the first 48 hours in the ICU?,"A) 85 beats per minute
+B) 78 beats per minute
+C) 77 beats per minute
+D) 80 beats per minute",B) 78 beats per minute
+148584,Q3. What was the maximum heart rate (HR) recorded for patient 148584 in the first 48 hours?,"A) 74 bpm  
+B) 77 bpm  
+C) 84 bpm  
+D) 73 bpm",C) 84 bpm
+143626,Q2. What was the maximum recorded heart rate (HR) for patient 143626 during the first 48 hours?,"A) 91 bpm
+B) 86 bpm
+C) 83 bpm
+D) 79 bpm",A) 91 bpm
+150924,Q3. What was the average heart rate (HR) for patient 150924 during the first 48 hours?,"A) 85 bpm
+B) 82 bpm
+C) 88 bpm
+D) 90 bpm",B) 82 bpm
+148952,Q3. What was the average heart rate (HR) of patient 148952 during the first 48 hours?,"A) 95 BPM
+B) 92 BPM
+C) 85 BPM
+D) 100 BPM",B) 92 BPM
+150966,Q3. What was the average heart rate (HR) of patient 150966 during the first 48 hours in the ICU?,"A) 105 beats per minute
+B) 100 beats per minute
+C) 109 beats per minute
+D) 103 beats per minute",A) 105 beats per minute
+148042,Q4. What was the maximum recorded heart rate (HR) for patient 148042 within the first 48 hours?,"A) 115 BPM
+B) 90 BPM
+C) 107 BPM
+D) 125 BPM",A) 115 BPM
+143335,Q4. What was the highest recorded heart rate (HR) for patient 143335 during the first 48 hours?,"A) 101 BPM  
+B) 105 BPM  
+C) 103 BPM  
+D) 99 BPM",C) 103 BPM
+144482,Q3. What is the average heart rate (HR) for patient 144482 during the first 48 hours of ICU admission?,"A) 85 beats per minute
+B) 102 beats per minute
+C) 105 beats per minute
+D) 95 beats per minute",B) 102 beats per minute
+144871,Q3. What was the average heart rate of patient 144871 during the first 48 hours of ICU stay?,"A) 105.5 bpm
+B) 97.8 bpm
+C) 100.3 bpm
+D) 89.0 bpm",C) 100.3 bpm
+143560,Q4. Identify the maximum recorded heart rate (HR) for patient 143560 within the first 48 hours.,"A) 113 beats per minute
+B) 108 beats per minute
+C) 114 beats per minute
+D) 110 beats per minute",C) 114 beats per minute
+143096,"Q4. During the first 48 hours, what was the maximum recorded heart rate (HR) for patient 143096?","A) 105 beats per minute
+B) 113 beats per minute
+C) 108 beats per minute
+D) 110 beats per minute",B) 113 beats per minute
+148663,"Q4. During the first 48 hours in the ICU, what was the minimum heart rate (HR) recorded for patient 148663?","A) 69 bpm  
+B) 70 bpm  
+C) 62 bpm  
+D) 75 bpm",C) 62 bpm
+144891,Q3. What was the average heart rate of patient 144891 during the first 48 hours in the ICU?,"A) 90 bpm
+B) 79 bpm
+C) 82 bpm
+D) 88 bpm",B) 79 bpm
+145677,Q3. What was the average heart rate of patient 145677 during the first 48 hours?,"A) 75 beats per minute
+B) 78 beats per minute
+C) 80 beats per minute
+D) 82 beats per minute",B) 78 beats per minute
+150050,Q4. What was the average heart rate (HR) for patient 150050 during the first 12 hours in the ICU?,"A) 87 bpm
+B) 79 bpm
+C) 82 bpm
+D) 84 bpm",C) 82 bpm
+144275,Q3. What was the lowest recorded heart rate (HR) for patient 144275 within the first 48 hours?,"A) 56 beats per minute
+B) 59 beats per minute
+C) 61 beats per minute
+D) 63 beats per minute",A) 56 beats per minute
+150146,Q1. What was the average heart rate (HR) of patient 150146 during the first 48 hours?,"A) 82 bpm  
+B) 78 bpm  
+C) 80 bpm  
+D) 74 bpm",C) 80 bpm
+146196,Q2. What was the maximum observed heart rate (HR) for patient 146196 during the first 48 hours of ICU monitoring?,"A) 75 beats per minute
+B) 73 beats per minute
+C) 70 beats per minute
+D) 68 beats per minute",B) 73 beats per minute
+147324,"Q4. During the initial 48 hours of monitoring, what was the maximum recorded heart rate (HR) for patient 147324?","A) 93 beats per minute
+B) 98 beats per minute
+C) 103 beats per minute
+D) 107 beats per minute",C) 103 beats per minute
+151190,Q3. What was the average heart rate (HR) for patient 151190 during the first 48 hours?,"A) 79.5 beats per minute
+B) 77.5 beats per minute
+C) 78.2 beats per minute
+D) 80.1 beats per minute",C) 78.2 beats per minute
+148165,Q4. What was the minimum heart rate (HR) value recorded for patient 148165 in the first 48 hours?,"A) 60 bpm
+B) 68 bpm
+C) 76 bpm
+D) 71 bpm",A) 60 bpm
+149482,"Q4. During the first 48 hours, what was the maximum recorded heart rate for patient 149482?","A) 130 beats per minute
+B) 110 beats per minute
+C) 125 beats per minute
+D) 120 beats per minute",A) 130 beats per minute
+145259,Q2. Which of the following values represents the maximum heart rate recorded for patient 145259 during the first 12 hours?,"A) 91 bpm  
+B) 85 bpm  
+C) 83 bpm  
+D) 76 bpm",A) 91 bpm
+142814,Q4. What was the heart rate of patient 142814 at 02:09 during the first 48 hours?,"A) 75 BPM
+B) 77 BPM
+C) 79 BPM
+D) 81 BPM",A) 75 BPM
+144653,Q3. What is the average heart rate (HR) for patient 144653 during the first 48 hours?,"A) 92 beats per minute
+B) 70 beats per minute
+C) 81 beats per minute
+D) 100 beats per minute",C) 81 beats per minute
+150506,Q1.** What was the average heart rate (HR) during the first 48 hours for patient 150506?,"A) 68 beats per minute  
+B) 66 beats per minute  
+C) 65 beats per minute  
+D) 64 beats per minute",C) 65 beats per minute
+143908,Q4. What was the heart rate (HR) of patient 143908 at the 24th hour?,"A) 85 bpm
+B) 90 bpm
+C) 87 bpm
+D) 92 bpm",A) 85 bpm
+150053,"Q4. During the first 48 hours of ICU admission, what was the highest recorded heart rate (HR) for patient 150053?","A) 70 beats per minute
+B) 75 beats per minute
+C) 69 beats per minute
+D) 72 beats per minute",A) 70 beats per minute
+152679,Q4. Identify the maximum heart rate recorded for patient 152679 during the first 48 hours in the ICU.,"A) 106 bpm
+B) 103 bpm
+C) 99 bpm
+D) 110 bpm",A) 106 bpm
+148535,Q4. Identify the maximum heart rate (HR) recorded for patient 148535 within the first 48 hours.,"A) 107 bpm
+B) 110 bpm
+C) 125 bpm
+D) 95 bpm",A) 107 bpm
+148064,"Q4. During the first 48 hours, what trend is most evident in the heart rate data for patient 148064?","A) Consistent increase in heart rate
+B) Gradual decrease in heart rate
+C) Fluctuating heart rate with an overall stable trend
+D) Dramatic drops in heart rate",C) Fluctuating heart rate with an overall stable trend
+146178,"Q4. During the first 48 hours, what was the highest recorded heart rate (HR) for patient 146178?","A) 88 bpm
+B) 95 bpm
+C) 103 bpm
+D) 99 bpm",C) 103 bpm
+146400,Q4. What was the maximum recorded heart rate (HR) for patient 146400 in the first 48 hours?,"A) 92 beats per minute
+B) 109 beats per minute
+C) 105 beats per minute
+D) 108 beats per minute",B) 109 beats per minute
+152222,Q3. What is the average heart rate (HR) for patient 152222 during the first 48 hours?,"A) 60 bpm
+B) 64 bpm
+C) 68 bpm
+D) 72 bpm",C) 68 bpm
+147868,Q1. What is the average heart rate (HR) for patient 147868 during the first 48 hours of the ICU stay?,"A) 82 beats per minute
+B) 70 beats per minute
+C) 75 beats per minute
+D) 68 beats per minute",C) 75 beats per minute
+148633,"Q4. During the first 48 hours, what was the maximum heart rate recorded for patient 148633?","A) 90 bpm  
+B) 82 bpm  
+C) 84 bpm  
+D) 79 bpm",C) 84 bpm
+150230,Q3. What was the mean heart rate (HR) for patient 150230 during the first 48 hours in the ICU based on the available data?,"A) 72.5 bpm  
+B) 75.3 bpm  
+C) 76.0 bpm  
+D) 82.3 bpm",A) 72.5 bpm
+152600,Q3. What was the average heart rate (HR) for patient 152600 within the first 48 hours?,"A) 74 beats per minute
+B) 81 beats per minute
+C) 79 beats per minute
+D) 85 beats per minute",C) 79 beats per minute
+145326,Q3. What was the maximum heart rate recorded within the first 48 hours for patient 145326?,"A) 85 bpm  
+B) 110 bpm  
+C) 109 bpm  
+D) 95 bpm",C) 109 bpm
+150792,Q3. What was the mean heart rate (HR) of patient 150792 during the first 48 hours?,"A) 60 bpm
+B) 90 bpm
+C) 88 bpm
+D) 75 bpm",C) 88 bpm
+146615,"Q2. At what time did patient 146615 have the lowest recorded heart rate within the first 48 hours, and what was the value?","A) 07:43, 61 bpm  
+B) 09:43, 56 bpm  
+C) 05:43, 65 bpm  
+D) 13:43, 62 bpm","B) 09:43, 56 bpm"
+147565,Q3. What is the average heart rate (HR) of patient 147565 during the first 48 hours?,"A) 63 bpm  
+B) 68 bpm  
+C) 65 bpm  
+D) 70 bpm",B) 68 bpm
+151218,Q3. What was the average heart rate (HR) of patient 151218 during the first 48 hours?,"A) 115 bpm  
+B) 100 bpm  
+C) 102 bpm  
+D) 97 bpm",C) 102 bpm
+147022,Q4. What was the minimum heart rate (HR) recorded for patient 147022 during the first 48 hours?,"A) 63 beats per minute  
+B) 61 beats per minute  
+C) 65 beats per minute  
+D) 64 beats per minute",B) 61 beats per minute
+150381,Q3. What was the average heart rate (HR) of patient 150381 during the first 48 hours in the ICU?,"A) 90 bpm  
+B) 85 bpm  
+C) 95 bpm  
+D) 100 bpm",A) 90 bpm
+151874,Q3. What was the average heart rate (HR) of patient 151874 during the first 48 hours in the ICU?,"A) 75 bpm
+B) 80 bpm
+C) 82 bpm
+D) 85 bpm",C) 82 bpm
+149123,"Q4. At hour 24, what was the recorded heart rate (HR) of patient 149123?","A) 98 bpm
+B) 80 bpm
+C) 85 bpm
+D) 88 bpm",A) 98 bpm
+146984,"Q4. What was the lowest recorded heart rate (HR) for patient 146984 within the first 48 hours, and what could it imply?","A) 90 bpm, indicating possible instability.
+B) 68 bpm, suggesting potential improvement in cardiovascular function.
+C) 60 bpm, which may indicate a brief period of bradycardia.
+D) 75 bpm, reflecting consistent cardiovascular status.","C) 60 bpm, which may indicate a brief period of bradycardia."
+151681,Q3. What was the average heart rate (HR) for patient 151681 during the first 48 hours?,"A) 72 beats per minute
+B) 80 beats per minute
+C) 78 beats per minute
+D) 85 beats per minute",C) 78 beats per minute
+145957,"Q4. At what time did patient 145957 have the highest recorded heart rate in the first 48 hours, and what was the value?","A) 00:23, 114 beats per minute
+B) 11:53, 113 beats per minute
+C) 07:53, 108 beats per minute
+D) 10:23, 110 beats per minute","A) 00:23, 114 beats per minute"
+144891,"Q4. During the first 48 hours, what was the highest recorded heart rate for patient 144891?","A) 86 bpm
+B) 83 bpm
+C) 91 bpm
+D) 84 bpm",C) 91 bpm
+152554,Q4. What is the maximum heart rate recorded for patient 152554 in the first 48 hours?,"A) 73 beats per minute
+B) 70 beats per minute
+C) 75 beats per minute
+D) 68 beats per minute",A) 73 beats per minute
+148009,Q3. What was the average heart rate (HR) for patient 148009 during the first 48 hours?,"A) 78 bpm
+B) 85 bpm
+C) 82 bpm
+D) 90 bpm",C) 82 bpm
+146485,Q3. What was the average heart rate of patient 146485 during the first 48 hours?,"A) 80 bpm
+B) 74 bpm
+C) 82 bpm
+D) 78 bpm",A) 80 bpm
+148951,Q4. What was the minimum heart rate (HR) observed in patient 148951 during the first 48 hours?,"A) 56 bpm  
+B) 61 bpm  
+C) 55 bpm  
+D) 59 bpm",C) 55 bpm
+147871,Q4. What was the highest recorded heart rate (HR) for patient 147871 during the first 48 hours in the ICU?,"A) 88 beats per minute
+B) 98 beats per minute
+C) 103 beats per minute
+D) 107 beats per minute",C) 103 beats per minute
+150854,Q3. What was the average heart rate for patient 150854 during the first 48 hours in the ICU?,"A) 80 bpm  
+B) 85 bpm  
+C) 78 bpm  
+D) 90 bpm",A) 80 bpm
+145621,Q3. What was the average heart rate for patient 145621 during the first 48 hours of ICU admission?,"A) 100 bpm  
+B) 75 bpm  
+C) 82 bpm  
+D) 90 bpm",C) 82 bpm
+148279,Q3. What was the mean heart rate (HR) of patient 148279 during the first 48 hours?,"A) 72 bpm
+B) 88.791667 bpm
+C) 94 bpm
+D) 60 bpm",B) 88.791667 bpm
+144757,Q4. What was the maximum heart rate (HR) recorded for patient 144757 in the first 48 hours?,"A) 97 bpm
+B) 82 bpm
+C) 85 bpm
+D) 100 bpm",A) 97 bpm
+145488,Q3. What was the maximum heart rate (HR) observed for patient 145488 during the first 48 hours?,"A) 90 bpm
+B) 130 bpm
+C) 125 bpm
+D) 102 bpm",B) 130 bpm
+151991,Q2. What was the highest recorded heart rate for patient 151991 within the first 48 hours?,"A) 99 bpm
+B) 103 bpm
+C) 106 bpm
+D) 110 bpm",C) 106 bpm
+151171,Q3. What was the average heart rate (HR) for patient 151171 during the first 48 hours in the ICU?,"A) 95 beats per minute
+B) 89 beats per minute
+C) 98 beats per minute
+D) 92 beats per minute",D) 92 beats per minute
+152719,"Q4. During the first 48 hours of ICU stay, which heart rate (HR) value was most frequently observed for patient 152719?","A) 107 bpm  
+B) 89 bpm  
+C) 85.160978 bpm  
+D) 92 bpm",C) 85.160978 bpm
+149273,Q4. What was the maximum heart rate (HR) observed for patient 149273 within the first 48 hours?,"A) 101 beats per minute
+B) 110 beats per minute
+C) 103 beats per minute
+D) 99 beats per minute",C) 103 beats per minute
+151335,Q4. What was the highest recorded heart rate (HR) for patient 151335 in the first 48 hours?,"A) 93 beats per minute
+B) 89 beats per minute
+C) 86 beats per minute
+D) 84 beats per minute",A) 93 beats per minute
+145466,"Q4. During the first 48 hours, what was the maximum heart rate (HR) recorded for patient 145466?","A) 90 bpm  
+B) 95 bpm  
+C) 98 bpm  
+D) 92 bpm",B) 95 bpm
+149647,Q4. What was the highest recorded heart rate (HR) for patient 149647 in the first 48 hours?,"A) 86 bpm
+B) 83 bpm
+C) 95 bpm
+D) 81 bpm",C) 95 bpm
+149408,Q4. What was the minimum heart rate (HR) recorded for patient 149408 during the first 48 hours?,"A) 70 bpm
+B) 74 bpm
+C) 80 bpm
+D) 77 bpm",A) 70 bpm
+144012,Q4. What was the average heart rate of patient 144012 during the first 48 hours?,"A) 92 beats per minute
+B) 85 beats per minute
+C) 100 beats per minute
+D) 95 beats per minute",D) 95 beats per minute (approximate average)
+143649,Q3. What was the average heart rate (HR) of patient 143649 during the first 48 hours?,"A) 110 bpm
+B) 89 bpm
+C) 85 bpm
+D) 95 bpm",B) 89 bpm
+149512,Q4. What was the minimum heart rate (HR) recorded for patient 149512 in the first 48 hours?,"A) 55 bpm
+B) 59 bpm
+C) 61 bpm
+D) 68 bpm",A) 55 bpm
+143127,Q3. What was the average heart rate of patient 143127 during the first 48 hours in the ICU?,"A) 100 bpm
+B) 91 bpm
+C) 96 bpm
+D) 88 bpm",B) 91 bpm
+151093,"Q4. Within the first 48 hours of ICU monitoring, what was the maximum recorded heart rate (HR) for patient 151093?","A) 90 beats per minute
+B) 84 beats per minute
+C) 79 beats per minute
+D) 80 beats per minute",B) 84 beats per minute
+152193,Q3.** What was the average heart rate (HR) for patient 152193 during the first 48 hours of ICU admission?,"A) 72.5 bpm
+B) 78.5 bpm
+C) 79.5 bpm
+D) 80.5 bpm",B) 78.5 bpm
+144427,Q3. What is the mean heart rate (HR) of patient 144427 during the first 48 hours?,"A) 102 beats per minute
+B) 95 beats per minute
+C) 92 beats per minute
+D) 85 beats per minute",C) 92 beats per minute
+148973,Q4. Which of the following best describes the trend in heart rate (HR) for patient 148973 during the first 48 hours?,"A) The heart rate decreased significantly, indicating organ failure.
+B) The heart rate remained stable with minor fluctuations.
+C) The heart rate showed a sharp increase, indicating stress.
+D) The heart rate was irregular and unpredictable.",B) The heart rate remained stable with minor fluctuations.
+151990,Q3. What is the average heart rate of patient 151990 during the first 48 hours of ICU admission?,"A) 76 bpm
+B) 78 bpm
+C) 79 bpm
+D) 81 bpm",B) 78 bpm
+143805,Q4. What was the maximum recorded heart rate (HR) for patient 143805 within the first 48 hours?,"A) 96 bpm
+B) 102 bpm
+C) 114 bpm
+D) 108 bpm",C) 114 bpm
+144214,Q3. What is the average heart rate (HR) for patient 144214 during the first 48 hours of ICU admission?,"A) 80 beats per minute
+B) 77 beats per minute
+C) 79 beats per minute
+D) 82 beats per minute",B) 77 beats per minute
+144989,Q3. What was the maximum heart rate recorded for patient 144989 during the first 48 hours?,"A) 126 beats per minute
+B) 137 beats per minute
+C) 122 beats per minute
+D) 73 beats per minute",B) 137 beats per minute
+152393,Q2. What is the highest recorded heart rate (HR) for patient 152393 in the first 48 hours?,"A) 95 bpm
+B) 120 bpm
+C) 130 bpm
+D) 125 bpm",C) 130 bpm
+149994,Q4. What was the maximum heart rate (HR) recorded for patient 149994 within the first 48 hours?,"A) 76 beats per minute
+B) 85 beats per minute
+C) 91 beats per minute
+D) 80 beats per minute",C) 91 beats per minute
+146205,Q3. What was the average heart rate (HR) for patient 146205 within the first 48 hours?,"A) 82 beats per minute
+
+B) 79 beats per minute
+
+C) 80 beats per minute
+
+D) 77 beats per minute",C) 80 beats per minute
+151695,Q4. What was the heart rate of patient 151695 at 12:32?,"A) 110 bpm
+B) 95 bpm
+C) 85 bpm
+D) 87 bpm",C) 85 bpm
+146667,Q4. What was the heart rate (HR) of patient 146667 at the 10-hour mark?,"A) 76 beats per minute
+B) 74.99 beats per minute
+C) 80 beats per minute
+D) 82 beats per minute",D) 82 beats per minute
+144490,Q2. What was the maximum recorded heart rate (HR) for patient 144490 in the first 48 hours?,"A) 95 beats per minute
+B) 90 beats per minute
+C) 87 beats per minute
+D) 93 beats per minute",A) 95 beats per minute
+143644,Q3. What was the average heart rate (HR) for patient 143644 in the first 48 hours?,"A) 95 bpm  
+B) 85 bpm  
+C) 90 bpm  
+D) 100 bpm",C) 90 bpm
+151108,Q3. What was the average heart rate (HR) for patient 151108 during the first 48 hours?,"A) 65 bpm  
+B) 68 bpm  
+C) 63 bpm  
+D) 59 bpm",B) 68 bpm
+149450,Q2. What is the maximum heart rate (HR) observed for patient 149450 within the first 48 hours?,"A) 105 beats per minute
+B) 99 beats per minute
+C) 93 beats per minute
+D) 103 beats per minute",D) 103 beats per minute
+152393,Q1. What is the average heart rate (HR) of patient 152393 during the first 48 hours?,"A) 110 bpm
+B) 100 bpm
+C) 102 bpm
+D) 95 bpm",C) 102 bpm
+147458,Q4. Which of the following values best represents the minimum heart rate observed for patient 147458 within the first 48 hours?,"A) 55 beats per minute
+B) 59 beats per minute
+C) 61 beats per minute
+D) 63 beats per minute",A) 55 beats per minute
+146060,Q3. What was the average heart rate (HR) of patient 146060 during the first 48 hours of ICU stay?,"A) 70 bpm
+B) 75 bpm
+C) 78 bpm
+D) 83 bpm",C) 78 bpm
+150214,Q3. What was the average heart rate (HR) of patient 150214 during the first 48 hours?,"A) 85 bpm  
+B) 72 bpm  
+C) 82.3 bpm  
+D) 78 bpm",C) 82.3 bpm
+151171,Q4. What was the maximum heart rate (HR) observed for patient 151171 in the first 48 hours?,"A) 103 beats per minute
+B) 99 beats per minute
+C) 101 beats per minute
+D) 95 beats per minute",A) 103 beats per minute
+149123,Q3. What was the average heart rate (HR) for patient 149123 during the first 48 hours of ICU admission?,"A) 88 bpm
+B) 95 bpm
+C) 92 bpm
+D) 85 bpm",C) 92 bpm
+148597,Q4. What was the minimum recorded heart rate (HR) for patient 148597 in the initial 48 hours of ICU admission?,"A) 55 beats per minute  
+B) 59 beats per minute  
+C) 61 beats per minute  
+D) 68 beats per minute",A) 55 beats per minute
+148973,Q3. What was the average heart rate (HR) of patient 148973 during the first 48 hours in the ICU?,"A) 70 bpm
+B) 75 bpm
+C) 78 bpm
+D) 82 bpm",C) 78 bpm
+151675,Q3. What was the average heart rate for patient 151675 during the first 48 hours?,"A) 68 bpm
+B) 65 bpm
+C) 62 bpm
+D) 70 bpm",B) 65 bpm
+150921,"Q4. During the first 48 hours, what was the minimum heart rate recorded for patient 150921?","A) 88 beats per minute
+B) 73 beats per minute
+C) 56 beats per minute
+D) 66 beats per minute",C) 56 beats per minute
+144792,"Q3. Within the first 48 hours, what was the minimum recorded heart rate (HR) for patient 144792?","A) 60 bpm  
+B) 61 bpm  
+C) 62 bpm  
+D) 63 bpm",B) 61 bpm
+146199,"Q4. During the first 48 hours, what was the highest recorded heart rate for patient 146199?","A) 115 beats per minute  
+B) 113 beats per minute  
+C) 107 beats per minute  
+D) 120 beats per minute",B) 113 beats per minute
+148756,Q3. What is the average heart rate (HR) of patient 148756 during the first 48 hours of monitoring?,"A) 92 bpm  
+B) 85 bpm  
+C) 99 bpm  
+D) 102 bpm",A) 92 bpm
+143540,Q3. What was the maximum heart rate observed for patient 143540 during the first 48 hours of ICU admission?,"A) 137 beats per minute
+B) 126 beats per minute
+C) 88 beats per minute
+D) 73 beats per minute",A) 137 beats per minute
+148583,Q3. What is the average heart rate (HR) of patient 148583 during the first 48 hours?,"A) 90 BPM
+B) 85 BPM
+C) 100 BPM
+D) 95 BPM",B) 85 BPM
+151631,Q4. What was the minimum heart rate (HR) recorded for patient 151631 during the first 48 hours in the ICU?,"A) 88 bpm  
+B) 90 bpm  
+C) 92 bpm  
+D) 99 bpm",A) 88 bpm
+143666,"Q4. During the first 48 hours, what was the lowest recorded heart rate (HR) for patient 143666?","A) 68 beats per minute
+B) 61 beats per minute
+C) 63 beats per minute
+D) 55 beats per minute",D) 55 beats per minute
+147475,"Q4. During the first 12 hours, what was the maximum recorded heart rate for patient 147475?","A) 84 bpm
+B) 97 bpm
+C) 82 bpm
+D) 76 bpm",B (97 bpm)
+144689,Q4. What is the maximum heart rate (HR) recorded for patient 144689 during the initial 48-hour ICU stay?,"A) 113.0  
+B) 111.0  
+C) 115.0  
+D) 107.0",C) 115.0
+150538,Q3. What was the average heart rate (HR) of patient 150538 during the first 48 hours?,"A) 72 bpm
+B) 78 bpm
+C) 81 bpm
+D) 83 bpm",C) 81 bpm
+150050,Q3. What was the maximum heart rate (HR) recorded for patient 150050 during the first 48 hours of ICU admission?,"A) 76 beats per minute (bpm)
+B) 97 beats per minute (bpm)
+C) 84 beats per minute (bpm)
+D) 67 beats per minute (bpm)",B) 97 beats per minute (bpm)
+150826,Q3. What was the average heart rate (HR) for patient 150826 during the first 48 hours in the ICU?,"A) 81.5 beats per minute
+
+B) 83.0 beats per minute
+
+C) 79.8 beats per minute
+
+D) 85.2 beats per minute",B) 83.0 beats per minute
+148535,Q3. What is the average heart rate (HR) for patient 148535 during the first 48 hours?,"A) 100 bpm
+B) 85 bpm
+C) 92 bpm
+D) 110 bpm",C) 92 bpm
+145220,Q3. What is the average heart rate (HR) of patient 145220 during the first 48 hours?,"A) 95 bpm
+B) 92 bpm
+C) 97 bpm
+D) 99 bpm",C) 97 bpm
+147649,"Q4. During the first 48 hours in the ICU, what was the maximum recorded heart rate for patient 147649?","A) 73 beats per minute
+B) 126 beats per minute
+C) 137 beats per minute
+D) 88 beats per minute",C) 137 beats per minute
+152325,Q4. What was the maximum heart rate (HR) value recorded for patient 152325 during the first 48 hours?,"A) 75 beats per minute
+B) 73 beats per minute
+C) 70 beats per minute
+D) 68 beats per minute",B) 73 beats per minute
+152640,Q3. What was the mean heart rate (HR) for patient 152640 during the first 48 hours of ICU admission?,"A) 85.1 bpm  
+B) 105.5 bpm  
+C) 98.5 bpm  
+D) 110.0 bpm",B) 105.5 bpm
+152161,Q3. What is the average heart rate (HR) of patient 152161 during the first 48 hours in the ICU?**,"A) 95 bpm  
+B) 89 bpm  
+C) 92 bpm  
+D) 85 bpm",C) 92 bpm
+145663,Q3. What is the average heart rate of patient 145663 during the first 48 hours in the ICU?,"A) 120 beats per minute
+B) 105 beats per minute
+C) 98 beats per minute
+D) 110 beats per minute",C) 98 beats per minute
+149041,Q3. What was the average heart rate (HR) of patient 149041 during the first 48 hours of ICU admission?,"A) 79 beats per minute
+B) 77 beats per minute
+C) 75 beats per minute
+D) 82 beats per minute",A) 79 beats per minute
+149587,Q4. What was the maximum heart rate (HR) recorded for patient 149587 during the first 48 hours?,"A) 84 bpm
+B) 82 bpm
+C) 81 bpm
+D) 85 bpm",A) 84 bpm
+150214,Q4. What was the lowest recorded heart rate (HR) for patient 150214 in the first 48 hours?,"A) 67 bpm  
+B) 60 bpm  
+C) 69 bpm  
+D) 72 bpm",B) 60 bpm
+152193,Q4.** What was the highest recorded heart rate (HR) for patient 152193 within the first 48 hours of ICU admission?,"A) 79 bpm
+B) 80 bpm
+C) 81 bpm
+D) 84 bpm",D) 84 bpm
+150182,"Q4. During the first 48 hours, what was the average heart rate (HR) for patient 150182?","A) 110 bpm  
+B) 105 bpm  
+C) 102 bpm  
+D) 107 bpm",A) 110 bpm
+147877,"Q4. During the initial 48 hours, which of the following describes a notable heart rate pattern for patient 147877?","A) Consistently low heart rate below 60 BPM
+B) An average heart rate of 90 BPM
+C) Heart rate consistently above 100 BPM
+D) Heart rate fluctuating between 60 and 85 BPM",D) Heart rate fluctuating between 60 and 85 BPM
+147823,Q3. What was the average heart rate (HR) of patient 147823 during the first 48 hours in the ICU?,"A) 85 beats per minute
+B) 92 beats per minute
+C) 95 beats per minute
+D) 100 beats per minute",C) 95 beats per minute
+149061,Q3. What was the average heart rate (HR) for patient 149061 during the first 48 hours in the ICU?,"A) 75 BPM
+B) 78 BPM
+C) 83 BPM
+D) 88 BPM",B (78 BPM)
+147819,Q3. What was the average heart rate (HR) of patient 147819 during the first 48 hours in the ICU?,"A) 79 beats per minute
+B) 82 beats per minute
+C) 85 beats per minute
+D) 88 beats per minute",B) 82 beats per minute
+144785,Q4. What was the maximum heart rate (HR) recorded for patient 144785 within the first 48 hours?,"A) 100 bpm
+B) 95 bpm
+C) 90 bpm
+D) 85 bpm",B) 95 bpm
+151751,Q3. What is the average heart rate for patient 151751 during the first 48 hours?,"A) 85 beats per minute
+B) 78 beats per minute
+C) 80 beats per minute
+D) 82 beats per minute",D) 82 beats per minute
+152789,Q4. At what time did the patient 152789 experience the lowest recorded heart rate (HR) during the first 48 hours?,"A) 04:28
+B) 06:58
+C) 15:28
+D) 00:28",A) 04:28
+144860,Q3. What is the average heart rate of patient 144860 during the first 48 hours?,"A) 72 bpm  
+B) 68.4 bpm  
+C) 65 bpm  
+D) 70 bpm",B) 68.4 bpm
+143262,"Q4. During the first 48 hours, what was the maximum heart rate recorded for patient 143262?","A) 84 bpm  
+B) 80 bpm  
+C) 77 bpm  
+D) 83 bpm",A) 84 bpm
+149134,Q3. What was the average heart rate for patient 149134 during the first 48 hours in the ICU?,"A) 80.5 beats per minute  
+B) 85.3 beats per minute  
+C) 82.7 beats per minute  
+D) 88.1 beats per minute",C) 82.7 beats per minute
+143805,Q3. What was the average heart rate (HR) for patient 143805 during the first 48 hours?,"A) 115 bpm
+B) 103 bpm
+C) 100 bpm
+D) 95 bpm",B) 103 bpm
+150767,Q3. What was the average heart rate (HR) for patient 150767 during the first 48 hours?,"A) 105 beats per minute
+B) 110 beats per minute
+C) 100 beats per minute
+D) 95 beats per minute",C) 100 beats per minute
+146415,Q1. What is the average heart rate (HR) of patient 146415 during the first 48 hours of ICU admission?,"A) 92.4 bpm
+B) 95.7 bpm
+C) 99.1 bpm
+D) 100.5 bpm",B) 95.7 bpm
+149862,"Q4. During the first 48 hours, what was the maximum heart rate recorded for patient 149862?","A) 94 bpm
+B) 96 bpm
+C) 92 bpm
+D) 88 bpm",B) 96 bpm
+150517,Q4. What was the highest recorded heart rate (HR) for patient 150517 in the first 48 hours?,"A) 91 bpm  
+B) 86 bpm  
+C) 84 bpm  
+D) 82 bpm",A) 91 bpm
+143371,Q4. What was the average heart rate (HR) for patient 143371 during the first 48 hours?,"A) 70.5
+B) 72.0
+C) 74.3
+D) 82.2",B) 72.0
+150792,Q4. What was the minimum heart rate (HR) recorded for patient 150792 during the first 48 hours?,"A) 56 bpm
+B) 65 bpm
+C) 72 bpm
+D) 88 bpm",A) 56 bpm
+149602,Q3. What was the average heart rate (HR) of patient 149602 during the first 48 hours?,"A) Approximately 90 bpm
+B) Approximately 86 bpm
+C) Approximately 82 bpm
+D) Approximately 78 bpm",A) Approximately 90 bpm
+151335,Q3. What is the average heart rate (HR) for patient 151335 during the first 48 hours?,"A) 80 beats per minute
+B) 84 beats per minute
+C) 78 beats per minute
+D) 82 beats per minute",D) 82 beats per minute
+152640,Q4. At what approximate time did patient 152640's heart rate (HR) peak during the first 48 hours in the ICU?,"A) 00:19  
+B) 03:19  
+C) 09:19  
+D) 05:19",A) 00:19
+150741,Q3. What is the average heart rate (HR) for patient 150741 during the first 48 hours?,"A) 78 beats per minute
+B) 70 beats per minute
+C) 82 beats per minute
+D) 85 beats per minute",C) 82 beats per minute
+150169,Q4. What was the maximum recorded heart rate (HR) for patient 150169 within the first 48 hours?,"A) 84 bpm
+B) 93 bpm
+C) 86 bpm
+D) 89 bpm",B) 93 bpm
+150381,Q4. What is the heart rate (HR) recorded at 00:32 for patient 150381?,"A) 100 bpm  
+B) 85 bpm  
+C) 109 bpm  
+D) 95 bpm",C) 109 bpm
+142964,Q3. What is the average heart rate (HR) of patient 142964 during the first 48 hours?,"A) 85 beats per minute
+B) 80 beats per minute
+C) 78 beats per minute
+D) 82 beats per minute",D) 82 beats per minute
+144375,Q3. What is the average heart rate (HR) of patient 144375 during the first 48 hours?,"A) 95 bpm
+B) 85 bpm
+C) 105 bpm
+D) 100 bpm",D) 100 bpm
+148042,Q3. What was the average heart rate (HR) of patient 148042 during the first 48 hours in the ICU?,"A) 110 BPM
+B) 85 BPM
+C) 102 BPM
+D) 95 BPM",C) 102 BPM
+148315,Q3. What is the mean heart rate of patient 148315 within the first 48 hours?,"A) 65 bpm
+B) 67 bpm
+C) 66 bpm
+D) 70 bpm",C) 66 bpm
+146638,Q3. What was the approximate average heart rate for patient 146638 during the first 48 hours?,"A) 100 bpm  
+B) 76 bpm  
+C) 50 bpm  
+D) 90 bpm",B) 76 bpm
+145895,Q4. What is the average heart rate for patient 145895 within the first 48 hours of ICU admission?,"A) 88.79 beats per minute
+B) 63.00 beats per minute
+C) 102.50 beats per minute
+D) 70.00 beats per minute",A) 88.79 beats per minute
+152325,Q3. What is the average heart rate (HR) of patient 152325 during the first 48 hours?,"A) 72 beats per minute
+B) 68 beats per minute
+C) 64 beats per minute
+D) 60 beats per minute",B) 68 beats per minute
+148943,Q2. What was the maximum heart rate recorded for patient 148943 during the first 48 hours?,"A) 85 bpm  
+B) 97 bpm  
+C) 90 bpm  
+D) 84 bpm",B) 97 bpm
+146353,Q3.** What was the average heart rate (HR) for patient 146353 during the first 48 hours?,"A) 85 BPM  
+B) 102 BPM  
+C) 92 BPM  
+D) 100 BPM",C) 92 BPM
+144750,Q3. What was the average heart rate (HR) for patient 144750 during the first 48 hours in the ICU?,"A) 95 bpm
+B) 102 bpm
+C) 108 bpm
+D) 110 bpm",B) 102 bpm
+143468,Q1. What was the average heart rate (HR) of patient 143468 during the first 48 hours in the ICU?,"A) 64 bpm
+B) 68 bpm
+C) 66 bpm
+D) 70 bpm",C) 66 bpm
+146664,Q3. What was the average heart rate (HR) for patient 146664 during the first 48 hours?,"A) 100.5 bpm
+B) 92.3 bpm
+C) 85.1 bpm
+D) 108.7 bpm",B) 92.3 bpm
+144753,Q3. What is the average heart rate (HR) for patient 144753 during the first 48 hours?,"A) 82 bpm
+B) 80 bpm
+C) 85 bpm
+D) 78 bpm",A) 82 bpm
+146628,Q1. What is the average heart rate (HR) of patient 146628 during the first 48 hours?,"A) 110 beats per minute
+B) 102 beats per minute
+C) 97 beats per minute
+D) 100 beats per minute",D) 100 beats per minute
+147465,Q3. What is the average heart rate (HR) for patient 147465 during the first 48 hours?,"A) Approximately 95 bpm
+B) Approximately 85 bpm
+C) Approximately 100 bpm
+D) Approximately 90 bpm",A) Approximately 95 bpm
+147700,Q3. What is the average heart rate (HR) for patient 147700 during the first 48 hours?,"A) 104 bpm  
+B) 96 bpm  
+C) 100 bpm  
+D) 108 bpm",C) 100 bpm
+143988,"Q4. Based on the heart rate data of patient 143988 in the first 48 hours, what was the maximum recorded heart rate?","A) 99 beats per minute
+B) 84 beats per minute
+C) 76 beats per minute
+D) 93 beats per minute",A) 99 beats per minute
+143261,"Q4. During the first 48 hours, what was the maximum recorded heart rate (HR) for patient 143261?","A) 91 bpm
+B) 86 bpm
+C) 84 bpm
+D) 88 bpm",A) 91 bpm
+143988,Q3. What was the average heart rate (HR) for patient 143988 during the first 48 hours?,"A) 88 beats per minute
+B) 78 beats per minute
+C) 82 beats per minute
+D) 95 beats per minute",C) 82 beats per minute
+143372,Q3. What was the average heart rate (HR) for patient 143372 within the first 48 hours?,"A) 100 beats per minute
+B) 85 beats per minute
+C) 92 beats per minute
+D) 105 beats per minute",C) 92 beats per minute
+147179,Q3. What is the average heart rate (HR) for patient 147179 during the first 48 hours?,"A) 80 bpm
+B) 85 bpm
+C) 91 bpm
+D) 95 bpm",C) 91 bpm
+146531,Q4. What was the maximum recorded heart rate (HR) for patient 146531 in the first 48 hours?,"A) 98 beats per minute
+B) 99 beats per minute
+C) 103 beats per minute
+D) 101 beats per minute",C) 103 beats per minute
+143696,Q3. What is the average heart rate of patient 143696 during the first 48 hours?,"A) 70 beats per minute
+B) 65 beats per minute
+C) 68 beats per minute
+D) 75 beats per minute",C) 68 beats per minute
+152822,Q3. What is the average heart rate of patient 152822 during the first 48 hours?,"A) 105 bpm
+B) 95 bpm
+C) 85 bpm
+D) 100 bpm",B) 95 bpm (Correct since the calculated average HR from the data provided is approximately 95 bpm)
+149160,Q4. What was the maximum recorded heart rate (HR) for patient 149160 in the first 48 hours?,"A) 98 beats per minute  
+B) 92 beats per minute  
+C) 101 beats per minute  
+D) 105 beats per minute",C) 101 beats per minute
+152133,Q3. What was the maximum recorded heart rate (HR) of patient 152133 within the first 48 hours?,"A) 84 beats per minute
+B) 90 beats per minute
+C) 80 beats per minute
+D) 82 beats per minute",A) 84 beats per minute
+148129,Q3. What is the average heart rate (HR) of patient 148129 during the first 48 hours?,"A) 65.5 beats per minute
+B) 68.4 beats per minute
+C) 61.7 beats per minute
+D) 70.0 beats per minute",B) 68.4 beats per minute
+147565,Q4. Identify the heart rate (HR) trend for patient 147565 during the initial 48 hours.,"A) Consistent increase in HR  
+B) Fluctuating HR with a downward trend  
+C) Stable HR around 65 bpm  
+D) HR drops significantly after the first 12 hours",B) Fluctuating HR with a downward trend
+144375,Q4. At what time did patient 144375 have the highest recorded heart rate within the first 48 hours?,"A) 00:19
+B) 03:19
+C) 02:19
+D) 09:19",A) 00:19
+147844,Q3. What was the average heart rate (HR) of patient 147844 during the first 48 hours in the ICU?,"A) 88 bpm
+B) 95 bpm
+C) 92 bpm
+D) 99 bpm",C) 92 bpm
+148266,Q4. Identify the maximum heart rate (HR) recorded for patient 148266 during the first 48 hours in the ICU.,"A) 130 beats per minute  
+B) 123 beats per minute  
+C) 125 beats per minute  
+D) 128 beats per minute",C) 125 beats per minute
+151255,Q3. What was the average heart rate (HR) for patient 151255 during the first 48 hours?,"A) 95 beats per minute
+B) 105 beats per minute
+C) 101 beats per minute
+D) 110 beats per minute",C) 101 beats per minute
+149437,Q3. What was the average heart rate (HR) of patient 149437 during the first 48 hours in the ICU?,"A) 95.5 bpm
+B) 94.2 bpm
+C) 93.7 bpm
+D) 96.1 bpm",C) 93.7 bpm
+151116,Q3. What was the average heart rate (HR) of patient 151116 during the first 48 hours?,"A) 95 bpm
+B) 102 bpm
+C) 108 bpm
+D) 115 bpm",B) 102 bpm
+151969,"Q4.** During the first 48 hours, what was the highest recorded heart rate (HR) for patient 151969?","A) 95 bpm  
+B) 99 bpm  
+C) 100 bpm  
+D) 102 bpm",B) 99 bpm
+150880,Q1. What was the average heart rate (HR) of patient 150880 during the first 48 hours?,"A) 100 bpm  
+B) 105 bpm  
+C) 103 bpm  
+D) 110 bpm",C) 103 bpm
+146574,Q3. What is the highest recorded heart rate (HR) for patient 146574 within the first 48 hours?,"A) 88 BPM
+B) 137 BPM
+C) 126 BPM
+D) 63 BPM",B) 137 BPM
+150272,Q3. What was the maximum heart rate recorded for patient 150272 during the first 48 hours of ICU monitoring?,"A) 88.791667  
+B) 126.000000  
+C) 137.000000  
+D) 73.000000",C) 137.000000
+144895,Q4. What was the highest recorded heart rate (HR) of patient 144895 within the first 48 hours?,"A) 82 bpm  
+B) 81 bpm  
+C) 84 bpm  
+D) 80 bpm",C) 84 bpm
+152132,Q2. What was the average heart rate of patient 152132 during the first 48 hours?,"A) 65 bpm
+B) 72 bpm
+C) 88 bpm
+D) 90 bpm",C) 88 bpm
+150483,Q4. At what time did patient 150483 have the highest recorded heart rate in the first 48 hours?,"A) 00:17  
+B) 01:55  
+C) 05:25  
+D) 09:25",B) 01:55
+142814,Q3. What was the average heart rate (HR) for patient 142814 during the first 48 hours of ICU admission?,"A) 82 BPM
+B) 78 BPM
+C) 77 BPM
+D) 75 BPM",B) 78 BPM
+146893,Q4. What is the minimum recorded heart rate for patient 146893 in the first 48 hours?,"A) 56 bpm
+B) 61 bpm
+C) 73 bpm
+D) 88 bpm",A) 56 bpm
+145933,Q3. What is the average heart rate (HR) for patient 145933 during the first 48 hours?,"A) 74 BPM
+B) 80 BPM
+C) 82 BPM
+D) 78 BPM",B) 80 BPM
+149835,Q4. What was the highest recorded heart rate (HR) for patient 149835 in the first 48 hours?,"A) 85 beats per minute
+B) 82 beats per minute
+C) 90 beats per minute
+D) 80 beats per minute",A) 85 beats per minute
+147328,Q4. At what time did patient 147328 experience the lowest recorded heart rate during the first 48 hours?,"A) 00:00
+B) 03:37
+C) 03:07
+D) 04:42",B) 03:37

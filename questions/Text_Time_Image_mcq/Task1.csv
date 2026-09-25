@@ -1,0 +1,2067 @@
+patient_id,question,options,answer
+144918,"Q2. Based on the early physiological data of patient 144918, what can be inferred about their in-hospital death outcome?","A) The patient had high glucose levels, leading to death
+
+B) The patient survived, as indicated by their stable vital signs
+
+C) The patient died due to a high heart rate
+
+D) The patient had low respiratory rates, leading to death","B) The patient survived, as indicated by their stable vital signs"
+145952,"Q2. Considering the patient's stable heart rate and blood pressure readings in the first 6 hours, what does the in-hospital death outcome suggest for patient 145952?","A) The patient died in-hospital  
+B) The patient was discharged against medical advice  
+C) The patient survived the hospital stay  
+D) The patient was transferred to a long-term care facility",C) The patient survived the hospital stay
+145093,"Q2. Considering the outcomes and the physiological data of patient 145093, what can be inferred about their in-hospital mortality risk?","A) High risk of in-hospital death due to unstable glucose levels.
+B) Moderate risk of in-hospital death due to fluctuating heart rates.
+C) Low risk of in-hospital death as indicated by stable initial physiological parameters.
+D) High risk of in-hospital death due to persistent hypotension.",C) Low risk of in-hospital death as indicated by stable initial physiological parameters.
+147380,"Q1. Based on the available data for patient 147380, what is the in-hospital death outcome?","A) The patient died in-hospital.
+B) The patient was readmitted.
+C) The patient survived and was discharged.
+D) The patient was transferred to another facility.",C) The patient survived and was discharged.
+145368,"Q1. Based on the first 12 hours of data for patient 145368, what is the in-hospital death outcome?","A) 1: Died in-hospital, due to high systolic blood pressure
+B) 1: Died in-hospital, due to low heart rate
+C) 0: Survivor, with stable glucose levels
+D) 0: Survivor, despite fluctuating respiratory rate","C) 0: Survivor, with stable glucose levels"
+146246,"Q1. Based on the initial physiological data, what was the in-hospital death outcome for patient 146246?","A) The patient died during hospitalization.
+B) The patient survived the hospital stay.
+C) The patient was transferred to another facility.
+D) The patient was discharged against medical advice.",B) The patient survived the hospital stay.
+152294,"Q1. Considering the physiological data from patient 152294, what was the in-hospital death outcome for this patient based on the early ICU records?","A) 0: Survivor  
+B) 1: Died in-hospital  
+C) 2: Transferred to another facility  
+D) 3: Discharged with improvement",B) 1: Died in-hospital
+151823,"Q1. Based on the ICU time series data for patient 151823, what is the in-hospital death outcome?","A) 1: died in-hospital  
+B) No data available  
+C) 1: discharged alive  
+D) 0: survivor",D) 0: survivor
+151303,"Q1.** Based on the initial 12 hours of data for patient 151303, what is the in-hospital death outcome?","A) 1: Died in-hospital  
+B) 2: Transferred to another facility  
+C) 3: Discharged alive  
+D) 0: Survivor",D) 0: Survivor
+148067,"Q2. Considering the early physiological data trends for patient 148067, what is the likely outcome regarding in-hospital death?","A) 0: The patient survived their hospital stay.
+B) The patient was discharged against medical advice.
+C) 1: The patient died in-hospital.
+D) The patient was transferred to a rehabilitation center.",C) 1: The patient died in-hospital.
+143525,"Q2. Considering the trends in the first few hours of patient 143525's ICU data, what is the likely in-hospital death outcome for this patient?","A) 0: Survivor, as vital signs are stable
+B) 1: Died in-hospital, due to irregular vital signs
+C) 0: Survivor, because glucose levels are normal
+D) 1: Died in-hospital, as temperature is critically low","B) 1: Died in-hospital, due to irregular vital signs"
+152344,"Q1. Based on the physiological parameters observed during the first few hours of ICU stay, what was the in-hospital outcome for patient 152344?","A) The patient died in the hospital.
+B) The patient was discharged against medical advice.
+C) The patient survived the hospital stay.
+D) The patient was transferred to another facility.",C) The patient survived the hospital stay.
+150504,Q2. What is the in-hospital death outcome for patient 150504 based on the outcomes data?,"A) 1: Died in-hospital
+B) 0: Survivor
+C) 1: Transferred to another facility
+D) 0: Discharged against medical advice",B) 0: Survivor
+145437,"Q2. Given the physiological data within the first 6 hours for patient 145437, which outcome was recorded for in-hospital death?","A) The patient was discharged
+B) In-hospital death was recorded
+C) The patient survived
+D) The patient was transferred",C) The patient survived
+146839,Q1. What is the in-hospital death outcome for patient 146839 based on the ICU data provided?,"A) 1: Died in-hospital  
+B) 2: Unknown outcome  
+C) 0: Survivor  
+D) 3: Transferred to another facility",C) 0: Survivor
+144288,"Q2. Considering the initial physiological parameters for patient 144288, what can be inferred about the in-hospital mortality outcome?","A) The patient has a high risk of in-hospital death.
+B) The patient survived the hospitalization.
+C) The patient exhibited signs of organ failure.
+D) The patient was at risk of readmission.",B) The patient survived the hospitalization.
+150639,"Q1. Based on the early physiological data recorded for patient 150639, what was the outcome regarding in-hospital death?","A) The patient survived (In-hospital_death = 0).
+B) The patient was discharged early.
+C) The patient died in-hospital (In-hospital_death = 1).
+D) The patient was transferred to another facility.",C) The patient died in-hospital (In-hospital_death = 1).
+151823,"Q2. Considering the initial physiological parameters (HR, DiasABP, SysABP, RespRate, Temp, Glucose) for patient 151823, what was the in-hospital outcome?","A) The patient was transferred to another facility  
+B) 1: died in-hospital  
+C) 0: survivor  
+D) No significant data for prediction",C) 0: survivor
+147110,"Q2. Based on the initial 6 hours of ICU data for patient 147110, was the patient more likely to survive or die in-hospital?","A) More likely to die in-hospital  
+B) Survival was uncertain  
+C) More likely to survive  
+D) Data insufficient to determine",C) More likely to survive
+146119,"Q1. Based on the early physiological data from patient 146119, what is the in-hospital death outcome?","A) 1: died in-hospital  
+B) 0: survivor  
+C) Cannot be determined  
+D) 1: survivor",B) 0: survivor
+144049,"Q1. Based on the early physiological data of patient 144049, what is the in-hospital death outcome for this patient?","A) 0: Survivor  
+B) 2: Unknown  
+C) 1: Died in-hospital  
+D) 3: Not applicable",C) 1: Died in-hospital
+149841,"Q2. Considering the initial hours' parameters for patient 149841, which of the following best describes their in-hospital death outcome?","A) The patient showed signs of critical deterioration  
+B) The patient had stable vital signs and survived  
+C) The patient experienced a sudden cardiac arrest  
+D) The patient had persistent hypotension",B) The patient had stable vital signs and survived
+149614,"Q2. Considering the parameters recorded for patient 149614 during the first 12 hours, what can be inferred about their in-hospital death outcome?","A) The patient had severe complications and died in-hospital.
+B) The patient showed signs of recovery and survived the hospital stay.
+C) The patient developed multi-organ failure and died.
+D) The patient was discharged early due to lack of improvement.",B) The patient showed signs of recovery and survived the hospital stay.
+147003,Q1. What is the in-hospital death outcome for patient 147003 based on the initial ICU data?,"A) The patient survived the hospital stay.  
+B) The patient was discharged to a rehabilitation facility.  
+C) The patient died in the hospital.  
+D) The patient was transferred to another hospital.",C) The patient died in the hospital.
+144733,"Q1. Based on the early physiological data for patient 144733, what was the in-hospital death outcome?","A) 1: Died in-hospital  
+B) Unable to determine from the data  
+C) 2: Extended ICU stay  
+D) 0: Survivor",D) 0: Survivor
+144243,"Q2. Given the early ICU parameters, what can be inferred about the in-hospital death outcome for patient 144243?","A) The patient is likely to survive due to stable vital signs  
+B) The patient passed away in the hospital  
+C) The patient survived, but required extended ICU care  
+D) The patient was discharged alive",B) The patient passed away in the hospital
+149841,"Q1. Based on the early physiological data of patient 149841, what is the in-hospital death outcome?","A) 1: Died in-hospital  
+B) 2: Unknown outcome  
+C) 3: Transferred to another facility  
+D) 0: Survivor",D) 0: Survivor
+147199,"Q1. Based on the initial 6 hours of ICU time-series data for patient 147199, what is the predicted in-hospital death outcome?","A) 1: Died in-hospital
+B) 1: High risk of mortality
+C) 0: Survivor
+D) 0: Moderate risk but survived",C) 0: Survivor
+142952,Q1. What was the in-hospital death outcome for patient 142952 based on their ICU stay?,"A) 1: The patient died in-hospital  
+B) 2: The patient was discharged before death  
+C) 3: The patient was transferred to another facility  
+D) 0: The patient survived",D) 0: The patient survived
+152809,"Q2. Given the patient data and the in-hospital death outcome, which characteristic is associated with patient 152809's survival?","A) Extremely high glucose levels throughout the stay  
+B) Consistent respiratory rate above 30 breaths/min  
+C) Normal temperature range maintained  
+D) Drastic fluctuations in systolic blood pressure",C) Normal temperature range maintained
+144099,"Q2. Considering the trends in heart rate and blood pressure parameters during the initial hours for patient 144099, what can be inferred about their in-hospital death outcome?","A) The patient had a high risk of in-hospital death.
+B) The patient had moderate blood pressure but succumbed to other complications.
+C) The patient survived the hospital stay.
+D) The patient experienced a significant drop in vital signs leading to in-hospital death.",C) The patient survived the hospital stay.
+149373,"Q2. Based on the trends observed in the first 12 hours, what can be inferred about patient 149373's outcome?","A) The patient likely died in-hospital due to high glucose levels  
+B) The patient likely survived, showing stable heart rate and blood pressure  
+C) The patient likely died in-hospital due to low respiratory rate  
+D) The patient likely survived due to erratic vital signs","B) The patient likely survived, showing stable heart rate and blood pressure"
+143149,"Q2. Considering the early physiological data for patient 143149, what does the 'In-hospital_death' outcome indicate?","A) The patient experienced a prolonged ICU stay
+B) The patient died within the first 24 hours
+C) The patient survived their hospital stay
+D) The patient was transferred to palliative care",C) The patient survived their hospital stay
+151303,"Q2.** Considering the first 6 hours of ICU data for patient 151303, what does the in-hospital death outcome indicate?","A) Patient experienced cardiac arrest  
+B) Patient was discharged to home care  
+C) Patient survived the hospital stay  
+D) Patient required organ transplantation",C) Patient survived the hospital stay
+145256,"Q1. Based on the physiological data from patient 145256, what was the in-hospital death outcome?","A) The patient died in-hospital (1).
+B) The patient survived but was readmitted (0).
+C) The patient survived and was discharged (0).
+D) The patient died after discharge (1).",C) The patient survived and was discharged (0).
+146687,"Q2. Based on the initial 6 hours of data for patient 146687, which parameter's irregularity might correlate with the patient's in-hospital death?","A) Consistently low Temp
+B) Stable SysABP
+C) Fluctuating RespRate
+D) Consistently high Glucose",C) Fluctuating RespRate
+143658,"Q2. Considering the early ICU data for patient 143658, what was the in-hospital death outcome?","A) The patient died in-hospital due to high heart rate variability.
+B) The patient survived, as indicated by stable temperature readings.
+C) The patient died in-hospital due to severe acidosis.
+D) The patient survived, as indicated by the in-hospital death outcome being 0.","D) The patient survived, as indicated by the in-hospital death outcome being 0."
+149639,"Q2. Considering the early physiological parameters of patient 149639, what is the in-hospital death outcome listed for this patient?","A) 0: Survivor  
+B) 1: Died in-hospital  
+C) Unknown  
+D) 2: Transferred",B) 1: Died in-hospital
+146227,"Q2. Considering the initial 6 hours of ICU data for patient 146227, which of the following outcomes is correct based on in-hospital death?","A) 1: Died in-hospital, most likely from cardiac arrest  
+B) 0: Survivor  
+C) 1: Died in-hospital, indicating severe hyperthermia  
+D) 1: Died in-hospital, likely due to respiratory failure",B) 0: Survivor
+144991,"Q1. Based on patient 144991's physiological data during the first 12 hours, what is the in-hospital death outcome?","A) 1: died in-hospital
+B) 2: transferred to another facility
+C) 3: discharged
+D) 0: survivor",D) 0: survivor
+152459,"Q1. Based on the initial physiological parameters recorded for patient 152459, what is the outcome regarding in-hospital death?","A) The patient survived with stable vital signs.
+B) The patient survived with minor complications.
+C) The patient died in-hospital.
+D) The patient's outcome is not recorded.",C) The patient died in-hospital.
+149738,"Q1. Based on the physiological data from patient 149738 in the early hours of ICU admission, what was the in-hospital death outcome?","A) 1: The patient died in-hospital
+
+B) 0: The patient survived in-hospital
+
+C) 1: The patient was transferred to another facility
+
+D) 0: The patient was discharged in good health",B) 0: The patient survived in-hospital
+146785,"Q1. Based on the physiological data recorded in the first few hours for patient 146785, what is the in-hospital death outcome for this patient?","A) 1: died in-hospital
+B) 0: survivor
+C) 1: died in-hospital due to cardiac arrest
+D) 0: survivor with minor complications",B) 0: survivor
+152351,"Q2. Given the initial vitals of patient 152351, what was the outcome regarding in-hospital death?","A) The patient died in-hospital due to extreme respiratory rates.
+B) The patient had stable vitals and survived the hospital stay.
+C) The patient survived, as indicated by stable temperature readings.
+D) The patient died due to critical hypotension.",B) The patient had stable vitals and survived the hospital stay.
+149065,"Q2. Given the first 6 hours of ICU data for patient 149065, what is their in-hospital death status?","A) 1: Died due to elevated glucose levels  
+B) 0: Survived, with stable vital signs  
+C) 1: Died due to low diastolic blood pressure  
+D) 0: Survived, with fluctuating temperature","B) 0: Survived, with stable vital signs"
+144786,"Q2. Considering the initial 12-hour physiological data for patient 144786, what was their in-hospital death status?","A) 1: The patient died in-hospital.
+B) 0: The patient was discharged against medical advice.
+C) 1: The patient was transferred to a higher level of care.
+D) 0: The patient survived the hospital stay.",D) 0: The patient survived the hospital stay.
+146466,Q1.** What was the in-hospital death outcome for patient 146466?,"A) 0: Survivor  
+B) Unknown  
+C) 1: Died in-hospital  
+D) Not applicable",C) 1: Died in-hospital
+146767,"Q1. Based on the initial hours of data for patient 146767, what is the likely in-hospital outcome?","A) 1: died in-hospital  
+B) 0: survivor  
+C) Cannot be determined from the data  
+D) 1: died in-hospital due to high glucose levels",B) 0: survivor
+145141,"Q1. Based on the physiological data from the first few hours, what is the in-hospital death outcome for patient 145141?","A) 1 (Died in-hospital)
+B) 2 (Not applicable)
+C) 3 (Unknown)
+D) 0 (Survivor)",D) 0 (Survivor)
+144158,"Q2. Considering the in-hospital death outcome for patient 144158, what can be inferred about their hospital stay?","A) They experienced severe organ failure resulting in death.
+B) They were transferred to a hospice for end-of-life care.
+C) They survived their hospital stay and did not die in the hospital.
+D) They required emergency interventions but ultimately succumbed.",C) They survived their hospital stay and did not die in the hospital.
+151128,Q2. What is the recorded in-hospital death outcome for patient 151128?,"A) 0: The patient survived.
+B) 1: The patient died in-hospital.
+C) 0: The patient was transferred to another hospital.
+D) 1: The patient was discharged home.",B) 1: The patient died in-hospital.
+144631,"Q2. Considering the first 12 hours of physiological data, what is the in-hospital death outcome for patient 144631?","A) Patient survived with no complications  
+B) Patient died in-hospital  
+C) Patient was readmitted after discharge  
+D) Patient's outcome is unknown",B) Patient died in-hospital
+151809,"Q2. Considering the in-hospital death outcome and the first 12 hours of data for patient 151809, what was the likely outcome of their hospital stay?","A) The patient had a consistent high heart rate, indicating a likelihood of in-hospital death.
+B) The patient had episodes of severe bradycardia and hypotension, leading to death.
+C) Despite fluctuations, the patient survived since their outcome was marked as 0.
+D) The patient experienced severe hyperglycemia and did not survive.","C) Despite fluctuations, the patient survived since their outcome was marked as 0."
+144156,"Q2. Considering the first 12 hours of ICU data for patient 144156, what is the in-hospital death status?","A) 0: survivor - early normalization of respiratory rate and blood pressure  
+B) 1: died in-hospital - persistent hypotension and fluctuating heart rate  
+C) 0: survivor - stable temperature and glucose levels throughout  
+D) 1: died in-hospital - elevated temperature and heart rate fluctuations",B) 1: died in-hospital - persistent hypotension and fluctuating heart rate
+148816,"Q2. Considering the parameters of patient 148816, which of the following is most likely true about their in-hospital outcome?","A) The patient's stable heart rate and blood pressure suggest they died in-hospital.  
+B) The patient's fluctuating glucose levels indicate a high risk of in-hospital death.  
+C) The patient's moderate respiratory rate and temperature stability suggest they survived.  
+D) The patient had frequent episodes of hypotension, indicating in-hospital death.",C) The patient's moderate respiratory rate and temperature stability suggest they survived.
+151308,"Q1. Based on the first 12 hours of ICU parameters for patient 151308, what can be inferred about the patient's in-hospital death outcome?","A) Patient 151308 died in-hospital due to unstable blood pressure.
+B) Patient 151308 survived, indicated by stable glucose levels.
+C) Patient 151308 survived, as indicated by a stable heart rate and temperature.
+D) Patient 151308 died in-hospital due to a high respiratory rate.","C) Patient 151308 survived, as indicated by a stable heart rate and temperature."
+151905,"Q2. Considering the first 12 hours of data for patient 151905, which of the following statements aligns with the in-hospital death outcome?","A) The patient exhibited persistent tachycardia, indicating a high risk of in-hospital death  
+B) The patient's vital signs were within normal ranges, correlating with survival  
+C) The patient had no temperature data, making the outcome unclear  
+D) The glucose levels were critically high, suggesting imminent death","B) The patient's vital signs were within normal ranges, correlating with survival"
+146701,"Q1. Based on the initial hours of patient 146701's ICU stay and the 'In-hospital_death' outcome, what can be inferred about this patient's in-hospital survival?","A) The patient died in-hospital due to low heart rate.
+B) The patient survived, as indicated by stable glucose levels.
+C) The patient survived, as indicated by an 'In-hospital_death' outcome of 0.
+D) The patient died in-hospital, as indicated by high respiratory rate.","C) The patient survived, as indicated by an 'In-hospital_death' outcome of 0."
+144910,"Q1. Based on the early physiological data of patient 144910, what is the in-hospital death outcome?","A) 1: The patient died in-hospital due to consistently high heart rate.  
+B) 0: The patient survived, as indicated by stable glucose levels.  
+C) 1: The patient died in-hospital due to low blood pressure.  
+D) 0: The patient survived, with a stable respiratory rate.","B) 0: The patient survived, as indicated by stable glucose levels."
+150207,Q1. What is the in-hospital death outcome for patient 150207 based on the data provided?,"A) The patient died in-hospital (1).
+B) The patient survived (0).
+C) The patient was discharged but later died (2).
+D) The patient had an unknown outcome (3).",B) The patient survived (0).
+145238,"Q1. Based on the physiological data within the first 12 hours of admission for patient 145238, what is the likely outcome regarding their in-hospital mortality?","A) The patient likely experienced in-hospital death due to elevated glucose levels.
+B) The patient likely survived, as their heart rate was consistently stable within the normal range.
+C) The patient likely survived, as indicated by the 'In-hospital_death' outcome being 0.
+D) The patient likely experienced in-hospital death due to fluctuating systolic blood pressure.","C) The patient likely survived, as indicated by the 'In-hospital_death' outcome being 0."
+149770,"Q2. Based on the early physiological data trends for patient 149770, which outcome is correct regarding their survival status?","A) The patient died within the first 24 hours.
+B) The patient was discharged and survived.
+C) The patient survived the hospital stay.
+D) The patient was readmitted shortly after discharge.",C) The patient survived the hospital stay.
+150763,"Q2. Considering the initial trends in the vital signs of patient 150763, which of the following best describes the outcome of his hospital stay?","A) The patient experienced a cardiac arrest  
+B) The patient required mechanical ventilation  
+C) The patient survived the hospital stay  
+D) The patient died due to septic shock",C) The patient survived the hospital stay
+151153,"Q2. Given the early physiological data for patient 151153, what can be inferred about the patient's likelihood of in-hospital death?**","A) The patient has a high likelihood of dying in-hospital based on initial vital signs.  
+B) The patient is predicted to survive the hospital stay based on early data trends.  
+C) The patient will require immediate surgical intervention to survive.  
+D) The patient has a moderate likelihood of survival with current treatment.",B) The patient is predicted to survive the hospital stay based on early data trends. (In-hospital death outcome: 0)
+150513,Q1. Did patient 150513 survive the hospital stay based on the in-hospital death outcome?,"A) Yes, the patient died in-hospital  
+B) No, the patient was discharged alive  
+C) The patient was transferred to another facility  
+D) The patient's outcome is unknown","B) No, the patient was discharged alive (In-hospital death outcome: 0)"
+151210,"Q1. Based on the initial assessment of patient 151210's physiological parameters within the first 6 hours, what is the in-hospital death outcome for this patient?","A) 1 (died in-hospital)
+B) 0 (survivor)
+C) Unknown
+D) Not applicable",B) 0 (survivor)
+151549,"Q1. Based on the initial 6 hours of recorded data for patient 151549, what is the in-hospital death outcome?","A) 1: The patient died in-hospital  
+B) 0: The patient survived, showing stable vital signs  
+C) 0: The patient survived, with critical fluctuations in vitals  
+D) 1: The patient had severe vital sign abnormalities","B) 0: The patient survived, showing stable vital signs"
+143861,Q1. What was the in-hospital death outcome for patient 143861?,"A) The patient survived and was discharged.
+B) The patient was transferred to another facility.
+C) The patient died in-hospital.
+D) The patient was discharged against medical advice.",C) The patient died in-hospital.
+152837,"Q2. Considering the early physiological parameters, what was the in-hospital death status of patient 152837?","A) 0: The patient was discharged alive.
+B) 0: The patient had a full recovery.
+C) 1: The patient died in-hospital.
+D) 1: The patient required readmission but survived.",C) 1: The patient died in-hospital.
+148558,"Q2. Given the initial physiological data for patient 148558, what can be inferred about their in-hospital death outcome?","A) The patient had a high risk of in-hospital death  
+B) The patient survived the hospital stay  
+C) The data indicates a moderate risk of mortality  
+D) The patient had a critical condition leading to death",B) The patient survived the hospital stay
+143062,"Q1. Based on the first 12 hours of ICU data for patient 143062, what was the outcome regarding in-hospital death?","A) The patient was discharged and survived.
+B) The patient was transferred to another hospital.
+C) The patient died in-hospital.
+D) The patient survived in-hospital.",D) The patient survived in-hospital (In-hospital_death outcome is 0).
+150804,"Q1. Based on the first 12 hours of ICU data for patient 150804, which outcome is most likely regarding their in-hospital death status?","A) The patient is likely to survive due to stable vital signs.
+B) The patient died in-hospital, as indicated by unstable vital signs.
+C) The patient's survival is uncertain based on the provided data.
+D) The patient is likely to survive due to improving vital signs.","B) The patient died in-hospital, as indicated by unstable vital signs."
+147326,"Q2. Considering the early physiological data for patient 147326, what is the in-hospital death status?","A) Likely deteriorated and died  
+B) Stable and survived  
+C) Unknown outcome  
+D) Likely transferred to another unit",B) Stable and survived
+143642,"Q1. Based on the initial physiological data for patient 143642, what is the most likely outcome regarding their in-hospital survival status?","A) The patient survived with stable vital signs.
+B) The patient had fluctuating glucose levels but survived.
+C) The patient died in-hospital.
+D) The patient was discharged early due to recovery.",C) The patient died in-hospital.
+148175,"Q2. Considering the early physiological data trends, what can be inferred about the in-hospital death outcome for patient 148175?","A) The patient had critical HR values, leading to in-hospital death (1)  
+B) The patient exhibited stable physiological parameters, resulting in survival (0)  
+C) The patient had unstable glucose levels, resulting in in-hospital death (1)  
+D) The patient had high respiratory rates, leading to in-hospital death (1)","B) The patient exhibited stable physiological parameters, resulting in survival (0)"
+144308,"Q1. Based on the physiological data and outcomes recorded for patient 144308 in the ICU, what was the in-hospital death outcome?","A) 1: died in-hospital  
+B) Unknown  
+C) Discharged against medical advice  
+D) 0: survivor",D) 0: survivor
+152515,"Q2. Considering the first 6 hours of ICU data for patient 152515, which factor most strongly suggests the in-hospital death outcome?","A) Fluctuating systolic blood pressure values.
+B) Consistently low diastolic blood pressure.
+C) The outcome data confirms the patient survived.
+D) High variability in temperature readings.",C) The outcome data confirms the patient survived.
+150962,"Q2. Based on the early time series data for patient 150962, what might be inferred about their in-hospital death outcome?","A) 0: survivor; the temperature remains steady around normal.  
+B) 1: died in-hospital; irregular heart rate readings suggest cardiac stress.  
+C) 0: survivor; diastolic blood pressure is consistently within normal range.  
+D) 1: died in-hospital; glucose levels are elevated, indicating metabolic issues.",B) 1: died in-hospital; irregular heart rate readings suggest cardiac stress.
+144786,"Q1. Based on the data from the first 6 hours, what is the in-hospital death outcome for patient 144786?","A) 1: The patient died in-hospital.
+B) 0: The patient was discharged but readmitted within 30 days.
+C) 0: The patient survived the hospital stay.
+D) 1: The patient was transferred to hospice care.",C) 0: The patient survived the hospital stay.
+143423,"Q2. Considering the first 12 hours of ICU data for patient 143423, what can be inferred about the in-hospital death outcome?","A) Patient 143423 had a high risk of in-hospital death.
+B) Patient 143423 had a stable condition and survived.
+C) Patient 143423's condition was critical leading to death.
+D) Patient 143423 was transferred to another facility.",B) Patient 143423 had a stable condition and survived.
+152370,"Q2. Considering the trend of vital signs within the first 12 hours for patient 152370, what is the predicted 'In-hospital_death' outcome?","A) 0: Survivor
+B) 1: Died in-hospital
+C) 1: Died post-discharge
+D) High risk of mortality",A) 0: Survivor
+149065,Q1. What is the in-hospital death outcome for patient 149065 based on their ICU data?,"A) 1: The patient died in-hospital  
+B) 0: The patient survived, but was readmitted  
+C) 1: The patient experienced complications and died  
+D) 0: The patient survived and was discharged",D) 0: The patient survived and was discharged
+145726,Q1. What is the in-hospital death outcome for patient 145726 based on early ICU data?,"A) 1: Died in-hospital  
+B) Unknown  
+C) 0: Survivor  
+D) Patient transferred to another facility",C) 0: Survivor
+143610,"Q2. Considering patient 143610's physiological data from the first 6 hours, which of the following is most consistent with their in-hospital death outcome?","A) High variability in blood pressure suggesting instability
+B) Consistently elevated glucose levels indicating uncontrolled diabetes
+C) Normal temperature and controlled heart rate indicating stability
+D) Persistent bradycardia leading to potential cardiac arrest",C) Normal temperature and controlled heart rate indicating stability
+146771,"Q2. Considering the physiological parameters recorded for patient 146771 in the ICU, which description best matches their in-hospital outcome?","A) Patient experienced cardiac arrest and died.
+B) Patient survived the hospital stay.
+C) Patient was discharged to hospice care.
+D) Patient required organ transplant.",B) Patient survived the hospital stay.
+146559,"Q1. Based on the early physiological data of patient 146559, what is the in-hospital death outcome?","A) 1 (died in-hospital)
+B) 2 (unknown)
+C) 0 (survivor)
+D) 3 (data missing)",C) 0 (survivor)
+143490,"Q2. Considering the initial 6 hours of ICU data for patient 143490, what was the in-hospital death outcome for this patient?","A) The patient was discharged alive (0)
+B) The patient was in a critical but stable condition (0)
+C) The patient died in-hospital (1)
+D) The patient was discharged against medical advice (0)",C) The patient died in-hospital (1)
+152657,"Q1. Based on the data from patient 152657, what is the in-hospital death outcome?","A) The patient survived and was discharged.
+B) The patient experienced a cardiac arrest but survived.
+C) The patient died in-hospital.
+D) The patient was transferred to another facility.",C) The patient died in-hospital.
+149354,"Q1. Based on the early physiological data of patient 149354, what is the outcome regarding in-hospital death?","A) The patient died within the first 24 hours.
+B) The patient was discharged but later readmitted.
+C) The patient survived and was discharged.
+D) The patient died after 48 hours.",C) The patient survived and was discharged. (In-hospital death outcome is 0)
+149454,"Q2. Considering the first few hours of ICU data for patient 149454, which of the following best describes the outcome for their hospital stay?","A) The patient was transferred to another facility  
+B) The patient survived the in-hospital stay  
+C) The patient required emergency intervention that was unsuccessful  
+D) The patient died in-hospital",B) The patient survived the in-hospital stay
+143320,Q1. What is the in-hospital death outcome for patient 143320 based on the outcome data?**,"A) The patient died in-hospital  
+B) The patient was transferred to another facility  
+C) The patient survived and was discharged  
+D) The patient was lost to follow-up",C) The patient survived and was discharged
+144043,"Q2. Based on the initial hours of patient 144043's physiological data, what is the most likely in-hospital death outcome?","A) 1: The patient died in-hospital due to a high heart rate.
+B) 1: The patient died in-hospital due to low respiratory rate.
+C) 0: The patient survived the hospital stay.
+D) 0: The patient was transferred to another facility.",C) 0: The patient survived the hospital stay.
+145812,"Q1. Based on the early data trends of patient 145812, what was the in-hospital death outcome?","A) 1: Patient died in-hospital  
+B) 0: Patient survived the hospital stay  
+C) 1: Patient died post-discharge  
+D) 0: Patient was transferred to another facility",B) 0: Patient survived the hospital stay
+148930,"Q2. Considering the first 12 hours of ICU monitoring for patient 148930, which of the following statements about their in-hospital death outcome is correct?","A) The patient passed away due to complications.
+B) The patient was transferred to another facility for further treatment.
+C) The patient survived without in-hospital death.
+D) The patient was readmitted shortly after discharge.",C) The patient survived without in-hospital death.
+142911,"Q2. Based on the initial ICU parameters, what is the most likely outcome regarding in-hospital death for patient 142911?","A) The patient is likely to have died in-hospital due to high glucose levels.
+B) The patient survived due to stable vital signs.
+C) The patient died in-hospital due to respiratory complications.
+D) The patient survived, but required long-term care.",B) The patient survived due to stable vital signs.
+150938,"Q1. Based on the initial ICU time-series data for patient 150938, what was the in-hospital death outcome?","A) Died in-hospital
+B) Data insufficient to determine
+C) Survivor
+D) Transferred to another facility",C) Survivor
+146822,"Q1. Based on the early physiological data of patient 146822, what is the in-hospital mortality outcome?","A) Survivor (0)
+B) Died in-hospital (0)
+C) Survivor (1)
+D) Died in-hospital (1)",D) Died in-hospital (1)
+151549,"Q2. Considering patient 151549's early physiological parameters, which statement best predicts their in-hospital outcome?","A) The patient died in-hospital due to unstable blood pressure readings  
+B) The patient survived, with consistent heart rate and temperature levels  
+C) The patient survived despite irregular respiratory rates  
+D) The patient died in-hospital because of fluctuating glucose levels","B) The patient survived, with consistent heart rate and temperature levels"
+145484,"Q2. Considering the first few hours of data for patient 145484, what is the likely in-hospital outcome given the consistent vital signs and stable glucose levels?","A) Patient was transferred to another facility  
+B) Patient experienced severe complications  
+C) Patient survived the hospital stay  
+D) Patient left against medical advice",C) Patient survived the hospital stay
+149043,"Q1. Based on the initial physiological data, what was the in-hospital death outcome for patient 149043?","A) 1: died in-hospital  
+B) 1: died in-hospital  
+C) 0: survivor  
+D) 1: died in-hospital",C) 0: survivor
+143676,"Q1. Based on the initial hours of physiological data for patient 143676, what is the likely outcome regarding their in-hospital death status?","A) 1, indicating the patient died in-hospital
+B) 0, indicating the patient survived the hospital stay
+C) 1, based on high initial glucose levels
+D) 0, inferred from stable vital signs","B) 0, indicating the patient survived the hospital stay"
+147129,Q2. How does the early recorded glucose level relate to the in-hospital death outcome for patient 147129?,"A) High glucose levels indicate the patient likely died in-hospital.
+
+B) The consistently high glucose level suggests a high risk of mortality.
+
+C) The glucose level indicates the patient survived in-hospital.
+
+D) Fluctuating glucose levels correlate with in-hospital death.",C) The glucose level indicates the patient survived in-hospital.
+143832,"Q2. Considering the in-hospital death outcome for patient 143832, what conclusion can be drawn from the data?","A) The patient had a high risk of mortality due to unstable vital signs.
+B) The patient showed stable vital signs and survived the hospital stay.
+C) The patient was transferred to another facility.
+D) The patient had a cardiac arrest within the first 12 hours.",B) The patient showed stable vital signs and survived the hospital stay.
+151286,"Q2. Given the first 6 hours of data for patient 151286, what can be inferred about the patient's in-hospital mortality outcome?","A) 1: Likely to have died due to high glucose  
+B) 1: Likely to have died due to low respiratory rate  
+C) 0: Likely survived despite variations in heart rate  
+D) 0: Likely transferred to another facility",C) 0: Likely survived despite variations in heart rate
+150920,"Q1. Based on the early physiological data of patient 150920, what was the in-hospital death outcome for this patient?","A) 0: Survivor  
+B) 1: Died in-hospital  
+C) Unknown  
+D) Not applicable",B) 1: Died in-hospital
+152463,"Q1. What was the in-hospital death outcome for patient 152463, based on their physiological data and outcome record?","A) 1: died in-hospital  
+B) 2: discharged alive and well  
+C) 0: survivor  
+D) 3: unknown outcome",C) 0: survivor
+142691,"Q2. Considering the in-hospital death outcome for patient 142691, what is the most likely outcome recorded in the hospital data?","A) 1: died in-hospital
+B) 2: transferred to another facility
+C) 0: survivor
+D) 3: discharged against medical advice",C) 0: survivor
+142952,Q2. Which of the following best describes the survival outcome for patient 142952 during their ICU stay?,"A) The patient experienced cardiac arrest  
+B) The patient did not survive the ICU stay  
+C) The patient was discharged alive from the hospital  
+D) The patient was placed in hospice care",C) The patient was discharged alive from the hospital
+148203,Q1. What is the in-hospital death outcome for patient 148203?,"A) 1: died in-hospital  
+B) 2: missing data  
+C) 1: uncertain outcome  
+D) 0: survivor",D) 0: survivor
+145289,"Q1. Based on the initial 12 hours of ICU data for patient 145289, what was the in-hospital death outcome?","A) 1: died in-hospital  
+B) No data available  
+C) 0: survivor  
+D) Discharged within 24 hours",C) 0: survivor
+145930,"Q1. Based on the early ICU data for patient 145930, what is the in-hospital death outcome?","A) The patient died in-hospital.
+B) The patient survived but was readmitted within 30 days.
+C) The patient experienced complications but survived.
+D) The patient was discharged and survived the hospital stay.",D) The patient was discharged and survived the hospital stay.
+151308,"Q2. Considering the trends in the physiological parameters recorded for patient 151308, what is the in-hospital death outcome for this patient?","A) The patient died in-hospital, likely due to high variability in glucose levels.
+B) The patient survived, with consistent respiratory and temperature readings.
+C) The patient died in-hospital, possibly due to inconsistent heart rates.
+D) The patient survived, as indicated by regular blood pressure levels.","B) The patient survived, with consistent respiratory and temperature readings."
+146881,"Q1. Based on the early physiological data of patient 146881, what can be inferred about their in-hospital mortality risk?","A) The patient had a high risk of in-hospital death due to fluctuating glucose levels.
+B) The patient had a high risk of in-hospital death due to elevated heart rate.
+C) The patient survived the hospital stay with stable blood pressure readings.
+D) The patient did not survive due to persistent high respiratory rates.",C) The patient survived the hospital stay with stable blood pressure readings.
+144043,"Q1. Given the physiological data for patient 144043, what is the outcome of the in-hospital death prediction?","A) The patient died in-hospital due to low blood pressure.
+B) The patient survived the hospital stay.
+C) The patient died in-hospital due to high glucose levels.
+D) The patient survived with severe complications.",B) The patient survived the hospital stay.
+148290,Q2. Which of the following best describes the in-hospital death outcome of patient 148290?,"A) The patient had a greater than 50% chance of in-hospital death due to tachycardia.
+B) The patient died in-hospital due to hypotension.
+C) The patient survived despite having occasional high respiratory rates.
+D) The patient survived as indicated by the 'In-hospital_death' outcome being 0.",D) The patient survived as indicated by the 'In-hospital_death' outcome being 0.
+149814,"Q1. Based on the physiological data from patient 149814 during the first few hours, what was the in-hospital death outcome for this patient?","A) 0: Survivor
+B) 2: Unknown
+C) 1: Died in-hospital
+D) 3: Data Not Available",C) 1: Died in-hospital
+148179,"Q2. Given the ICU data for patient 148179, which of the following best describes the patient's outcome in terms of in-hospital death?","A) The patient experienced a cardiac arrest and died.  
+B) The patient survived and was discharged.  
+C) The patient was moved to palliative care and later died.  
+D) The patient was transferred to a rehabilitation center.",B) The patient survived and was discharged.
+146026,"Q1. Based on patient 146026's ICU data, what was the outcome regarding in-hospital death?","A) Patient died within 24 hours.
+B) Patient was discharged alive.
+C) Patient survived the hospital stay.
+D) Patient died after 48 hours.",C) Patient survived the hospital stay.
+146922,"Q2. Considering the outcome of patient 146922, what can be inferred about their survival in the ICU?","A) The patient did not survive their ICU stay.
+B) The patient survived their ICU stay.
+C) The patient's outcome is uncertain.
+D) The patient was transferred to another facility.",B (The patient survived their ICU stay.)
+148758,"Q2. Considering the early physiological data of patient 148758, which outcome is indicated regarding in-hospital death?","A) The patient was discharged in stable condition.
+B) The patient experienced a rapid recovery.
+C) The patient died in-hospital.
+D) The patient was readmitted shortly after discharge.",C) The patient died in-hospital.
+147859,"Q2. Considering the physiological parameters recorded in the first few hours, what can we infer about the in-hospital death status of patient 147859?","A) The patient was discharged against medical advice.  
+B) 1: The patient did not survive the in-hospital stay.  
+C) The patient was placed in hospice care.  
+D) 0: The patient survived and was discharged from the hospital.",D) 0: The patient survived and was discharged from the hospital.
+146593,"Q1. Based on the early physiological data of patient 146593, what is the most likely in-hospital death outcome?","A) 1: Likely died due to consistently high glucose levels  
+B) 1: Likely died due to elevated heart rate fluctuations  
+C) 0: Survived  
+D) 1: Likely died due to low diastolic blood pressure",C) 0: Survived
+150126,"Q2. Based on patient 150126's data, which factor below is least likely to contribute to an in-hospital death outcome?","A) Consistently high diastolic blood pressure readings.
+
+B) Stable body temperature without significant fluctuations.
+
+C) Frequent episodes of bradycardia.
+
+D) Elevated glucose levels throughout the recording period.",B) Stable body temperature without significant fluctuations.
+150303,"Q2. Considering the first 6 hours of data for patient 150303, which of the following is true regarding their in-hospital outcome?","A) The patient had a stable condition and survived.
+B) The patient had fluctuating glucose levels and survived.
+C) The patient exhibited signs of instability and died in-hospital.
+D) The patient had low blood pressure readings and survived.",C) The patient exhibited signs of instability and died in-hospital.
+144869,"Q2.** Considering the patient's heart rate and blood pressure trends during the initial 12 hours, what can be inferred about their in-hospital death outcome?","A) The patient likely experienced severe complications leading to death (1)  
+B) Stable vitals suggest the patient survived in-hospital (0)  
+C) The patient had a cardiac arrest but survived (0)  
+D) The patient was at low risk but eventually died (1)",B) Stable vitals suggest the patient survived in-hospital (0)
+145439,"Q1. Based on the initial 6–12 hours of physiological data for patient 145439, what is the likely in-hospital death outcome?","A) 1: The patient died in-hospital  
+B) 1: The patient was at high risk due to low blood pressure  
+C) 0: The patient survived the hospital stay  
+D) 1: The patient showed signs of significant organ failure",C) 0: The patient survived the hospital stay
+147218,"Q1. Based on the first 6 hours of ICU data for patient 147218, what is the most likely in-hospital death outcome?","A) 1: died in-hospital due to high variability in heart rate
+B) 0: survivor due to stable glucose levels
+C) 0: survivor due to stable temperature and blood pressure
+D) 1: died in-hospital due to inconsistent respiratory rate",C) 0: survivor due to stable temperature and blood pressure
+147235,"Q2. Given the first 6 hours of data for patient 147235, what does the in-hospital death outcome indicate about the patient's condition?","A) The patient recovered quickly
+B) The patient remained stable
+C) The patient showed signs of deterioration and died in-hospital
+D) The patient was discharged to home care",C) The patient showed signs of deterioration and died in-hospital
+144995,"Q2. Considering the initial 6 hours of ICU data for patient 144995, which outcome best describes their in-hospital prognosis?","A) Died in-hospital due to elevated respiratory rate  
+B) Died in-hospital due to hypotension  
+C) Survivor with stable glucose levels  
+D) Survivor with frequent hypotension episodes",C) Survivor with stable glucose levels
+144673,"Q1. Based on the first few hours of data for patient 144673, what was the in-hospital death outcome?","A) 1: Died in-hospital  
+B) Undetermined  
+C) 0: Survivor  
+D) Not recorded",C) 0: Survivor
+147256,"Q1. Based on patient 147256's early ICU data, what was the in-hospital death outcome for this patient?","A) 1: Died in-hospital
+B) 2: Unknown
+C) 0: Survivor
+D) 3: Data Not Available",C) 0: Survivor
+149716,"Q1. Based on the first 6 hours of physiological data for patient 149716, what is the in-hospital death outcome for this patient?","A) 1: Died in-hospital  
+B) 1: Died in-hospital  
+C) 0: Survivor  
+D) 1: Died in-hospital",C) 0: Survivor
+149070,"Q2. Considering the initial recorded values of ICU parameters, what can be inferred about the in-hospital death outcome for patient 149070?","A) The patient had a critical condition and died in-hospital.
+B) The patient survived the hospital stay.
+C) The patient was discharged and readmitted shortly after.
+D) The patient left against medical advice.",B) The patient survived the hospital stay.
+151921,"Q2. Considering the first 6 hours of physiological data for patient 151921, which of the following best describes their in-hospital death outcome?","A) Patient experienced early critical deterioration  
+B) Patient survived the hospital stay  
+C) Patient was transferred to ICU  
+D) Patient died within 24 hours",B) Patient survived the hospital stay
+148203,"Q2. Based on the initial values of DiasABP and SysABP, what can be inferred about the in-hospital death status of patient 148203?","A) The patient had a high risk of death due to low blood pressure  
+B) The patient had stable blood pressure and survived the hospital stay  
+C) The patient had fluctuating blood pressure leading to in-hospital death  
+D) The patient had severe hypertension and died in-hospital",B) The patient had stable blood pressure and survived the hospital stay
+144485,"Q1. Based on the initial observations from patient 144485, which of the following is the most likely in-hospital death outcome?","A) 1: died in-hospital
+B) 0: survivor
+C) 1: died in-hospital due to cardiac arrest
+D) 1: died in-hospital due to respiratory failure",B) 0: survivor
+147077,"Q1. Based on the early physiological data of patient 147077, what was the in-hospital death outcome for this patient?","A) 1: The patient died in-hospital
+B) 1: The patient required intensive care for more than a month
+C) 0: The patient was discharged within a week
+D) 0: The patient survived the hospital stay",D) 0: The patient survived the hospital stay
+147333,"Q1. Based on the initial 12-hour ICU time-series data of patient 147333, what was the in-hospital death outcome?","A) 1: died in-hospital  
+B) Patient data is missing  
+C) 0: survivor  
+D) The outcome cannot be determined",C) 0: survivor
+148736,"Q1. Based on the physiological data from the first 6 hours, what is the likely in-hospital death outcome for patient 148736?","A) 0, the patient likely survived due to stable vital signs
+B) 0, the patient was discharged early
+C) 1, the patient died in-hospital due to critical vital sign fluctuations
+D) 1, the patient had a stable condition but succumbed to an unforeseen complication","C, 1, the patient died in-hospital due to critical vital sign fluctuations"
+143063,"Q1. Based on the ICU data and the in-hospital death outcome for patient 143063, what is the in-hospital survival status of this patient?","A) The patient died in-hospital
+B) The patient survived but was readmitted
+C) The patient survived in-hospital
+D) The patient was transferred to another facility",C) The patient survived in-hospital
+146816,"Q2. Considering the first 6 hours of ICU data for patient 146816, which of the following is the correct in-hospital death outcome for this patient?","A) 1: expired
+B) 0: survivor
+C) 2: unknown status
+D) 3: transferred to another hospital",B) 0: survivor
+146767,"Q2. Given the physiological parameters recorded for patient 146767 in the first 12 hours, which outcome is most consistent with the data?","A) 1: died in-hospital  
+B) 0: survivor due to stable heart rate  
+C) 1: died in-hospital due to low diastolic blood pressure  
+D) 0: survivor due to normal respiratory rate",D) 0: survivor due to normal respiratory rate
+150900,"Q1. Based on the data from the first 12 hours of ICU stay, what is the in-hospital death outcome for patient 150900?","A) The patient died in-hospital (1).
+B) The patient was transferred to another facility.
+C) The patient survived (0).
+D) The patient left against medical advice.",C) The patient survived (0).
+149619,Q2. What does the parameter data within the first 6 hours suggest about patient 149619's in-hospital outcome?,"A) The patient died in-hospital due to high glucose levels.
+B) The patient survived as the heart rate remained stable.
+C) The patient died in-hospital due to unstable vital signs.
+D) The patient survived due to consistently normal body temperature.",B) The patient survived as the heart rate remained stable.
+150284,Q2. Which of the following statements best reflects the in-hospital death outcome for patient 150284 based on the early time series data?,"A) The patient died in-hospital due to consistent hypotension and hyperglycemia
+B) The patient survived, as indicated by the outcome of stable glucose values and controlled heart rate
+C) The patient died in-hospital, as suggested by severe fluctuations in temperature and heart rate
+D) The patient survived, as shown by the consistent high respiratory rate and blood pressure stability","B) The patient survived, as indicated by the outcome of stable glucose values and controlled heart rate"
+143916,Q1. What is the in-hospital death outcome for patient 143916 based on the available data?,"A) 1: Died in-hospital  
+B) 2: Transferred to another facility  
+C) 0: Survivor  
+D) 3: Discharged against medical advice",C) 0: Survivor
+149847,"Q1. Based on the initial 6 hours of ICU parameter readings for patient 149847, what can be inferred about the patient's in-hospital death outcome?","A) The patient had a high risk of in-hospital death due to fluctuating blood pressure.
+B) The patient survived as indicated by stable glucose levels.
+C) The patient did not die in-hospital, as the outcome is 0.
+D) The patient likely died in-hospital due to elevated heart rate.","C) The patient did not die in-hospital, as the outcome is 0."
+144308,"Q2. Considering patient 144308's initial physiological data in the ICU, which of the following outcomes best describes their in-hospital status?","A) 1: did not survive  
+B) 0: survivor  
+C) Transferred to another hospital  
+D) Outcome not recorded",B) 0: survivor
+144139,"Q2. Considering the physiological parameters recorded in the first 12 hours, what can be inferred about the in-hospital death outcome for patient 144139?","A) The patient showed stable physiological parameters and survived.
+B) The patient exhibited fluctuating vital signs indicating potential deterioration and died in-hospital.
+C) The patient had consistently normal vital signs and was discharged.
+D) The data is insufficient to determine the outcome.",B) The patient exhibited fluctuating vital signs indicating potential deterioration and died in-hospital.
+142727,Q1. What is the in-hospital death outcome for patient 142727 based on the available data?,"A) 0: survivor  
+B) 1: died in-hospital  
+C) Inconclusive  
+D) Unknown",B) 1: died in-hospital
+149762,"Q1. Based on the initial hours of ICU data for patient 149762, what is the likely in-hospital death outcome?","A) The patient was discharged.
+B) The patient died within 24 hours.
+C) The patient survived the hospital stay.
+D) The patient was transferred to another facility.",C) The patient survived the hospital stay.
+150239,"Q2. Based on the initial 12-hour data for patient 150239, which of the following statements is true about the in-hospital death outcome?","A) The patient died after 24 hours.
+B) The patient was transferred to another facility.
+C) The patient survived the hospitalization.
+D) The patient experienced cardiac arrest.",C) The patient survived the hospitalization.
+150491,"Q1. Based on the early physiological data of patient 150491, what is the in-hospital death outcome?","A) 0: survivor  
+B) 1: died in-hospital  
+C) Data inconclusive  
+D) Outcome not recorded",B) 1: died in-hospital
+146227,"Q1. Based on the early physiological data of patient 146227, what is the in-hospital death outcome for this patient?","A) 1: Died in-hospital  
+B) 1: Died in-hospital due to severe hypotension  
+C) 0: Survivor  
+D) 1: Died in-hospital due to high glucose levels",C) 0: Survivor
+143313,"Q2. Considering the initial 6 hours of physiological data, what can be inferred about the in-hospital death outcome for patient 143313?","A) The patient was discharged  
+B) The patient survived  
+C) The patient died in-hospital  
+D) The patient was transferred to another facility",C) The patient died in-hospital
+149063,"Q1. Based on the initial physiological data for patient 149063, what is the in-hospital death outcome for this patient?","A) The patient died in-hospital.
+B) The patient was transferred to another facility.
+C) The patient survived (in-hospital death = 0).
+D) The patient was discharged early.",C) The patient survived (in-hospital death = 0).
+148467,"Q2. Considering the early physiological data of patient 148467, which characteristic is most likely associated with the in-hospital death outcome?","A) Consistently high glucose levels.
+B) Stable heart rate with minor fluctuations.
+C) Normal temperature with occasional spikes.
+D) Low blood pressure throughout the stay.",A) Consistently high glucose levels.
+143471,"Q1. Based on the initial 12 hours of data for patient 143471, what is the likelihood of their in-hospital death outcome?","A) 1: died in-hospital  
+B) 0: survivor  
+C) Unknown  
+D) 2: transferred",B) 0: survivor
+145115,"Q1. Based on the initial physiological data and patient outcome, what is the in-hospital death status of patient 145115?","A) The patient died in the hospital due to cardiovascular instability.
+B) The patient survived the hospital stay with stable vital signs.
+C) The patient survived the hospital stay but had critical glucose levels.
+D) The patient died in the hospital due to respiratory failure.",B) The patient survived the hospital stay with stable vital signs.
+146026,"Q2. Considering the first 6 hours of data for patient 146026, which of the following is true about the in-hospital death outcome?","A) The patient had a high risk of death.
+B) The patient was stable, leading to survival.
+C) The patient had fluctuating vitals, resulting in death.
+D) The patient's condition deteriorated rapidly.","B) The patient was stable, leading to survival."
+148665,"Q2. Considering the first six hours of ICU data for patient 148665, which statement best describes their in-hospital death outcome?","A) The patient likely died due to elevated respiratory rates
+B) The patient likely died due to persistent hypotension
+C) The patient survived the hospital stay
+D) The patient likely died due to hyperthermia",C) The patient survived the hospital stay
+143849,"Q1. Based on the initial ICU time series data for patient 143849, what was the in-hospital death outcome?","A) 0: survivor
+B) 1: died in-hospital
+C) 0: survivor but with complications
+D) Not determinable from the data",B) 1: died in-hospital
+150145,"Q2. Considering the trends in patient 150145's physiological data within the first 6 hours, what does the in-hospital death outcome suggest?","A) The patient exhibited stable vital signs leading to survival.
+B) The patient showed signs of potential organ dysfunction resulting in death.
+C) The patient was discharged without complications.
+D) The patient's outcome was undecided based on early data.",B) The patient showed signs of potential organ dysfunction resulting in death.
+146467,Q1. What is the in-hospital death outcome for patient 146467 based on their ICU stay?,"A) 2
+B) 1
+C) 0
+D) Unknown",C) 0
+148665,"Q1. Based on the early physiological data of patient 148665, what is the most likely in-hospital death outcome?","A) Likely died due to unstable blood pressure
+B) Likely died due to high heart rate
+C) Survived the hospitalization
+D) Likely died due to fluctuating glucose levels",C) Survived the hospitalization
+151418,"Q2. Considering the parameters recorded in the first few hours for patient 151418, what does the in-hospital death outcome suggest?","A) The patient had high risk and died in-hospital  
+B) The patient survived due to stable vital signs  
+C) The patient had a rapid deterioration leading to death  
+D) The patient showed signs of multi-organ failure but survived",B) The patient survived due to stable vital signs
+152000,"Q1. Based on the time series data of patient 152000, what is the in-hospital death outcome for this patient?","A) The patient died in-hospital  
+B) The patient survived but had major complications  
+C) The patient was transferred to another facility  
+D) The patient survived without major complications",D) The patient survived without major complications (In-hospital death outcome: 0)
+145135,"Q2. Considering the first 6 hours of patient 145135's ICU data, what outcome can be inferred?","A) The patient survived since the temperature was stable.
+B) The patient died in-hospital possibly due to high glucose levels.
+C) The patient survived as the respiratory rate was normal.
+D) The patient died in-hospital because of high systolic blood pressure.",D) The patient died in-hospital because of high systolic blood pressure.
+148843,"Q1. Based on the early ICU time-series data for patient 148843, what is the in-hospital death outcome?","A) The patient died within the first 24 hours.
+B) The patient survived the ICU stay but died within 30 days.
+C) The patient survived the hospital stay.  
+D) The patient was discharged but readmitted within 48 hours.",C) The patient survived the hospital stay.
+149738,"Q2. Reviewing the first few hours of patient 149738's ICU data, which of the following is the most likely outcome for this patient?","A) The patient was transferred to a specialized care unit
+
+B) The patient experienced critical deterioration
+
+C) The patient survived in-hospital
+
+D) The patient was discharged earlier than expected",C) The patient survived in-hospital
+148358,"Q1. Based on the first 12 hours of physiological data, what was the in-hospital death outcome for patient 148358?","A) 1: Patient died in-hospital
+
+B) 0: Patient survived without complications
+
+C) 1: Patient required transfer to another facility
+
+D) 0: Patient survived in-hospital",D) 0: Patient survived in-hospital
+144991,Q2. What does the in-hospital death outcome suggest about patient 144991's condition during their ICU stay?,"A) The patient experienced multiple organ failures.
+B) The patient was stable enough to survive the ICU stay.
+C) The patient required a ventilator for survival.
+D) The patient's condition was deteriorating rapidly.",B) The patient was stable enough to survive the ICU stay.
+149630,"Q2. From the initial hours of monitoring the physiological parameters of patient 149630, what can be inferred about their in-hospital outcome?","A) The patient survived and was discharged.  
+B) The patient had stable vital signs throughout and survived.  
+C) The patient died in the hospital.  
+D) The patient showed no signs of distress and survived.",C) The patient died in the hospital.
+152648,"Q2. Considering the early physiological data, what can be inferred about the in-hospital death outcome for patient 152648?","A) The patient had a high risk of in-hospital death.
+B) The patient showed signs of severe organ failure leading to death.
+C) The patient survived the hospital stay.
+D) The patient was discharged early due to recovery.",C) The patient survived the hospital stay.
+152351,"Q1. Based on the data from the first few hours of patient 152351's ICU stay, which statement is true regarding their in-hospital death outcome?","A) The patient had a consistently high heart rate, suggesting a high risk of in-hospital death.
+B) The patient's glucose levels were critically low, indicating they died in-hospital.
+C) The patient survived their hospital stay.
+D) The patient's blood pressure was extremely unstable, leading to in-hospital death.",C) The patient survived their hospital stay.
+143567,"Q1. Based on the data from the first 6 hours of ICU monitoring for patient 143567, what was the in-hospital death outcome?","A) 1: died in-hospital  
+B) The patient was transferred to another facility  
+C) The patient left against medical advice  
+D) 0: survivor",D) 0: survivor
+148029,"Q2. Considering patient 148029’s in-hospital outcome of survival, which observation from the first 6 hours supports this outcome?","A) The patient had consistently low diastolic blood pressure values.
+B) The patient's heart rate frequently exceeded 100 bpm.
+C) The patient maintained a relatively stable temperature without significant hypothermia or hyperthermia.
+D) The patient had high respiratory rates, indicating respiratory distress.",C) The patient maintained a relatively stable temperature without significant hypothermia or hyperthermia.
+144072,"Q2. Considering the in-hospital outcome for patient 144072, which statement is true?","A) The patient had a critically high temperature leading to death.
+B) The patient showed signs of recovery and survived.
+C) The patient had consistent hypotension leading to in-hospital death.
+D) The patient experienced rapid heart rate fluctuations leading to death.",B) The patient showed signs of recovery and survived.
+148987,"Q1. Based on the physiological data in the first few hours and the in-hospital outcome for patient 148987, what is the in-hospital death status for this patient?","A) The patient died in-hospital.
+B) The patient was transferred to another facility.
+C) The patient survived the hospital stay.
+D) The patient was discharged against medical advice.",C) The patient survived the hospital stay.
+152416,"Q1. Based on the physiological data of patient 152416 during the initial hours in the ICU, what is the in-hospital death outcome?","A) 1: Died in-hospital  
+B) Unknown  
+C) 2: Transferred to another facility  
+D) 0: Survived",D) 0: Survived
+144329,Q1. What is the in-hospital death outcome for patient 144329 based on the provided data?,"A) 1: The patient died in-hospital.
+B) 2: The patient was discharged but was in critical condition.
+C) 0: The patient survived and was discharged.
+D) 3: The patient was transferred to another facility.",C) 0: The patient survived and was discharged.
+143423,"Q1. Based on the initial ICU data recorded for patient 143423, what was the outcome regarding in-hospital death?","A) The patient died within 24 hours.
+B) The patient was discharged alive within 48 hours.
+C) The patient survived the hospital stay.
+D) The patient died after 48 hours.",C) The patient survived the hospital stay.
+148916,"Q2. Considering the early data from patient 148916, which parameter is most indicative of the patient's survival?","A) High systolic blood pressure values
+B) Consistently normal temperature readings
+C) Stable glucose levels
+D) The recorded in-hospital death outcome",D) The recorded in-hospital death outcome (0: survivor)
+149590,Q1. What was the in-hospital death outcome for patient 149590 based on the available data?,"A) The patient survived and was discharged.
+B) The patient was transferred to another facility.
+C) The patient died in-hospital.
+D) The patient experienced cardiac arrest but survived.",C) The patient died in-hospital.
+151336,"Q2. Considering the physiological data trends of patient 151336 in the first 12 hours, what was the likely in-hospital death outcome?","A) 0: survivor
+B) 1: died in-hospital
+C) 2: unknown
+D) 3: not applicable",B) 1: died in-hospital
+147089,"Q2. Considering the first few hours of patient 147089's ICU stay, which of the following best describes their in-hospital death outcome?","A) Patient died due to severe complications  
+B) Patient survived and was discharged  
+C) Patient's outcome is not recorded  
+D) Patient was transferred to another facility",B) Patient survived and was discharged
+145484,"Q1. Based on the early physiological data of patient 145484, what was the in-hospital death outcome?","A) 1: Died in-hospital  
+B) 2: Unknown  
+C) 0: Survivor  
+D) 3: Missing data",C) 0: Survivor
+142781,"Q2. Based on the first 6 hours of data for patient 142781, what is the most likely in-hospital death outcome?**","A) 1: Died in-hospital, likely due to severe hypotension  
+B) 0: Survivor, with stable glucose levels  
+C) 1: Died in-hospital, with persistent tachycardia  
+D) 0: Survivor, with controlled temperature and blood pressure","D) 0: Survivor, with controlled temperature and blood pressure"
+150486,"Q1. Based on the ICU parameters recorded for patient 150486 during the first few hours, what is the most likely in-hospital death outcome for this patient?","A) 1: died in-hospital  
+B) 2: transferred to another facility  
+C) 0: survivor  
+D) 1: discharged against medical advice",C) 0: survivor
+148609,"Q2. Considering the initial few hours of monitoring, what could be inferred about patient 148609’s likelihood of surviving the hospital stay?","A) High likelihood of in-hospital death due to deteriorating vital signs
+B) Low likelihood of survival due to consistently high glucose levels
+C) Likely survival as indicated by relatively stable vital signs
+D) Uncertain outcome due to fluctuating heart rate",C) Likely survival as indicated by relatively stable vital signs
+147490,"Q1. Based on the physiological data and outcomes for patient 147490, what was the in-hospital death outcome?","A) 1: Died in-hospital  
+B) 0: Survivor  
+C) 1: Died in-hospital, after 48 hours  
+D) 0: Survivor, after 48 hours",B) 0: Survivor
+147962,"Q2. Considering the initial 12 hours of ICU data for patient 147962, what outcome is expected for their in-hospital death status?","A) 1: died in-hospital  
+B) 2: unknown  
+C) 0: survivor  
+D) 3: not determinable",C) 0: survivor
+147003,"Q2. Considering the in-hospital death outcome of patient 147003, which of the following characteristics might be observed in the initial hours of ICU data?","A) Consistently low heart rate and normal blood pressure levels.  
+B) Significant fluctuations in vital signs, indicating instability.  
+C) Stable vital signs with no significant deviations.  
+D) Rapid improvement in all parameters within the first 6 hours.","B) Significant fluctuations in vital signs, indicating instability."
+150927,"Q2. Based on the initial physiological parameters recorded for patient 150927, what can be inferred about their in-hospital death outcome?","A) The patient died in-hospital due to high respiratory rate.
+B) The patient survived, as the initial heart rate was within a normal range.
+C) The patient survived, with a documented outcome of 0 for in-hospital death.
+D) The patient died in-hospital due to fluctuating glucose levels.","C) The patient survived, with a documented outcome of 0 for in-hospital death."
+150639,"Q2. Considering the first few hours of recorded physiological parameters for patient 150639, what is the in-hospital death status?","A) Patient survived with complications.
+B) Patient died in-hospital (In-hospital_death = 1).
+C) Patient showed signs of improvement.
+D) Patient was in stable condition throughout the stay.",B) Patient died in-hospital (In-hospital_death = 1).
+143375,"Q1. Based on the early physiological data of patient 143375, what is the in-hospital death outcome?","A) The patient survived the hospital stay.
+B) The patient was in a stable condition.
+C) The patient died in the hospital.
+D) The patient was discharged early.",C) The patient died in the hospital.
+144667,"Q1. Based on the early physiological data and the in-hospital death outcome for patient 144667, what was the patient's in-hospital mortality status?","A) Died in-hospital  
+B) Transferred to another facility  
+C) Survived to discharge  
+D) Unknown outcome",C) Survived to discharge
+148843,"Q2. Considering the physiological parameters of patient 148843 during the initial hours of ICU admission, what is the reported in-hospital death outcome?","A) 1: The patient died in-hospital.
+B) 0: The patient survived the hospitalization.  
+C) The outcome is undetermined from the data.
+D) The patient was transferred to another facility.",B) 0: The patient survived the hospitalization.
+147317,"Q2. Based on the first 6 hours of ICU data for patient 147317, what is the outcome regarding in-hospital mortality?","A) The patient died in-hospital due to low diastolic blood pressure.
+
+B) The patient survived, as indicated by consistent temperature readings.
+
+C) The patient died in-hospital, associated with high respiratory rates.
+
+D) The patient survived, due to normal glucose levels.","D) The patient survived, due to normal glucose levels."
+151202,"Q1. Based on the available data for patient 151202, what was the outcome regarding their in-hospital death status?","A) The patient died in-hospital (1)
+
+B) The patient survived but required extended ICU care (0)
+
+C) The patient survived and had a routine recovery (0)
+
+D) The patient was transferred to another facility (0)",C) The patient survived and had a routine recovery (0)
+148928,"Q1. Based on the first 12 hours of physiological data, what is the in-hospital death outcome for patient 148928?","A) 1: Died in-hospital  
+B) 0: Survivor  
+C) Uncertain  
+D) Data insufficiency",B) 0: Survivor
+148291,"Q1. Based on the initial 6 hours of physiological data, which of the following statements is true regarding the in-hospital death outcome for patient 148291?","A) The patient had consistently high glucose levels suggesting a high risk of in-hospital death.  
+B) The patient had a stable heart rate, indicating a decreased risk of in-hospital death.  
+C) The patient experienced frequent temperature fluctuations, indicating a high risk of in-hospital death.  
+D) The patient consistently had low diastolic blood pressure, indicating a high risk of in-hospital death.","B) The patient had a stable heart rate, indicating a decreased risk of in-hospital death. (In-hospital death outcome is 0)"
+151994,"Q2. Considering patient 151994's physiological data and outcomes, what is the recorded in-hospital death status?","A) 1 (died in-hospital due to critical vital signs)
+B) 1 (died in-hospital, possibly from organ failure)
+C) 0 (survived, as vital signs were within normal ranges)
+D) 0 (survived, despite severe fluctuations in blood pressure)","C) 0 (survived, as vital signs were within normal ranges)"
+145982,"Q1. Based on the initial 6 hours of data for patient 145982, what is the in-hospital death outcome?","A) 1: Died in-hospital  
+B) 1: Critical condition  
+C) 0: Discharged early  
+D) 0: Survivor",D) 0: Survivor
+146957,"Q2. Considering the initial physiological data, what is the in-hospital mortality status of patient 146957?","A) High risk of in-hospital death  
+B) Low risk, survivor  
+C) Status unknown  
+D) High chance of discharge","B) Low risk, survivor"
+149365,"Q1. Based on the first 12 hours of ICU data for patient 149365, what is the in-hospital death outcome?","A) 1: died in-hospital  
+B) 0: survivor  
+C) Unable to determine  
+D) Data insufficient",B) 0: survivor
+150913,"Q1. Based on the early physiological data of patient 150913, what was the outcome regarding in-hospital death?","A) The patient died within the first 24 hours  
+B) The patient had a cardiac arrest but survived  
+C) The patient survived the hospital stay  
+D) The patient was discharged against medical advice",C) The patient survived the hospital stay (In-hospital death outcome is 0)
+143062,"Q2. Considering the in-hospital death outcome for patient 143062, what can be inferred from their initial ICU stay?","A) The patient had severe organ failure and died.
+B) The patient remained stable and survived.
+C) The patient experienced a cardiac arrest and died.
+D) The patient was re-admitted due to complications.",B) The patient remained stable and survived (In-hospital_death outcome is 0).
+148657,Q1. What is the in-hospital death outcome for patient 148657 based on their physiological data in the ICU?,"A) 0: Survivor  
+B) 0: Discharged  
+C) 1: Died in-hospital  
+D) 1: Transferred",C) 1: Died in-hospital
+145098,"Q2. Considering the physiological data trends of patient 145098 during the first 12 hours, which of the following is true about the patient's in-hospital outcome?","A) The patient was transferred to another facility  
+B) The patient experienced a stable recovery  
+C) The patient died in-hospital  
+D) The patient was discharged alive",C) The patient died in-hospital
+143007,"Q1. Based on the initial 6 hours of ICU data for patient 143007, what is the predicted in-hospital death outcome?","A) 1: The patient died in-hospital
+B) 0: The patient survived the hospital stay
+C) 1: The patient was readmitted
+D) 0: The patient was transferred to another facility",B) 0: The patient survived the hospital stay
+150389,"Q1. Based on the early physiological data of patient 150389, what was the in-hospital death outcome?","A) 1: Died in-hospital  
+B) 2: Unknown outcome  
+C) 0: Survivor  
+D) 1: Survivor",C) 0: Survivor
+150768,"Q2. Considering the first few hours of data for patient 150768, what is the likelihood of in-hospital survival?","A) High likelihood of death due to unstable vital signs.
+B) Patient is at moderate risk of dying in-hospital.
+C) Patient is likely to survive and be discharged.
+D) Insufficient data to determine outcome.",C) Patient is likely to survive and be discharged.
+144574,"Q2. Considering the early ICU parameters of patient 144574, what can be inferred about their in-hospital survival outcome?","A) The patient showed significant recovery and was discharged.
+B) The patient experienced complications but survived.
+C) The patient unfortunately did not survive the hospital stay.
+D) The patient left the hospital against medical advice.",C) The patient unfortunately did not survive the hospital stay.
+147006,"Q1. Based on the initial data from patient 147006's ICU stay, what was the patient's in-hospital death outcome?","A) The patient died in-hospital (1)
+B) The patient was transferred to another facility
+C) The patient survived (0)
+D) The patient was discharged against medical advice",C) The patient survived (0)
+143595,"Q2. Considering the early vital signs of patient 143595, what was the recorded in-hospital death status?","A) 0: The patient survived and was discharged
+B) 1: The patient died in-hospital
+C) 0: The patient required transfer to another facility
+D) 1: The patient survived but with long-term complications",B) 1: The patient died in-hospital
+144063,"Q1. Based on the early data from patient 144063, which of the following best describes the in-hospital death outcome for this patient?","A) The patient had a high risk of in-hospital death due to elevated heart rate.
+B) The patient did not survive the hospital stay.
+C) The patient survived the hospital stay.
+D) The patient had a moderate risk of in-hospital death due to abnormal glucose levels.",C) The patient survived the hospital stay.
+150096,"Q1. Based on the first 12 hours of ICU data for patient 150096, what can be inferred about their in-hospital survival outcome?","A) The patient had consistently high glucose levels, indicating a poor prognosis.
+B) The patient had fluctuating heart rates, suggesting a high mortality risk.
+C) The patient survived the hospital stay, as indicated by an in-hospital death outcome of 0.
+D) The patient had consistently low diastolic blood pressure, indicating a high mortality risk.","C) The patient survived the hospital stay, as indicated by an in-hospital death outcome of 0."
+148029,"Q1. Based on the early physiological data and the in-hospital death outcome for patient 148029, what can be inferred about their status during their ICU stay?","A) The patient had significant fluctuations in glucose levels, indicating a high risk of in-hospital death.
+B) The patient experienced severe hypotension, which is typically associated with high mortality.
+C) The patient maintained stable vital signs within normal ranges, suggesting a likelihood of survival.
+D) The patient had persistent tachycardia, which is often linked with poor outcomes.","C) The patient maintained stable vital signs within normal ranges, suggesting a likelihood of survival."
+147235,Q1. What is the in-hospital death outcome for patient 147235 based on the initial physiological data collected in the ICU?,"A) Survivor
+B) Unknown
+C) Died in-hospital
+D) Transferred to another facility",C) Died in-hospital
+150570,"Q2. Considering the early physiological data recorded for patient 150570, what was the outcome of the hospital stay?","A) 0: Patient was discharged alive.
+B) 1: Patient died in-hospital.
+C) 0: Patient was transferred to a rehabilitation center.
+D) 1: Patient was discharged but died soon after.",B) 1: Patient died in-hospital.
+144080,"Q1. Based on the initial physiological data provided for patient 144080, what is the outcome of their hospital stay?","A) 1: died in-hospital
+B) 2: condition unknown
+C) 0: survivor
+D) 3: transferred to another facility",C) 0: survivor
+147777,Q1. What was the in-hospital death outcome for patient 147777 based on their ICU time-series data?,"A) 1: Died in-hospital
+B) 2: Transferred to another facility
+C) 3: Discharged home with support
+D) 0: Survivor",D) 0: Survivor
+144910,"Q2. Considering patient 144910's first 6 hours of data, which of the following is a reason to predict the in-hospital death outcome as a survivor?","A) The patient had a significantly low respiratory rate throughout.  
+B) The patient's temperature remained consistently above 39°C.  
+C) The patient's heart rate did not exceed 110 bpm in the first 6 hours.  
+D) The patient's glucose level dropped drastically within the first 6 hours.",C) The patient's heart rate did not exceed 110 bpm in the first 6 hours.
+145172,Q1. What is the in-hospital death outcome for patient 145172 based on the provided data?,"A) 0: Survivor
+B) 1: Died in-hospital
+C) 2: Unknown
+D) 3: Not applicable",B) 1: Died in-hospital
+151202,"Q2. Considering the early physiological data of patient 151202, what is the most likely outcome of their in-hospital death status?","A) The patient experienced multiple organ failure and did not survive (1)
+
+B) The patient survived the hospital stay (0)
+
+C) The patient was discharged against medical advice before a conclusion could be reached (0)
+
+D) The patient’s outcome was not recorded (0)",B) The patient survived the hospital stay (0)
+142993,"Q1. Based on the initial hours of data for patient 142993, what is the in-hospital death outcome?","A) 3
+B) 2
+C) 1
+D) 0",D) 0
+147092,"Q2. Considering the patient's physiological data, which outcome is most likely for patient 147092?","A) In-hospital death due to persistent high heart rate  
+B) Survival with stable systolic blood pressure  
+C) In-hospital death due to respiratory complications  
+D) Survival despite fluctuating glucose levels",B) Survival with stable systolic blood pressure
+148175,"Q1. Based on the physiological data recorded within the first 6 hours, what is the in-hospital death outcome for patient 148175?","A) 1: died in-hospital  
+B) 1: died in-hospital due to high HR  
+C) 0: survivor  
+D) 0: survivor due to stable Temp",C) 0: survivor
+147051,Q1. What is the in-hospital outcome for patient 147051 based on the first 12 hours of ICU data?,"A) The patient died in-hospital.
+B) The patient was transferred to another facility.
+C) The patient survived the hospital stay.
+D) The patient was discharged against medical advice.",C) The patient survived the hospital stay.
+149882,"Q1. Based on the early physiological data of patient 149882, what is the likely in-hospital death outcome?","A) 0: The patient survived the hospital stay.
+B) 0: The patient was discharged to home.
+C) 1: The patient died in-hospital.
+D) 0: The patient was transferred to another facility.",C) 1: The patient died in-hospital.
+144485,"Q2. Considering the first 12 hours of data for patient 144485, which outcome is consistent with the recorded physiological parameters?","A) 1: died in-hospital
+B) 0: survived with complications
+C) 0: survivor
+D) 1: died in-hospital due to infection",C) 0: survivor
+145518,"Q2. Given the initial 12-hour trend of heart rate and blood pressure for patient 145518, what is the outcome concerning in-hospital survival?","A) Patient likely died due to fluctuating vital signs  
+B) Patient experienced in-hospital death  
+C) Patient survived, as indicated by consistent vital signs  
+D) Patient's outcome is uncertain based on available data","C) Patient survived, as indicated by consistent vital signs"
+150107,"Q2. Given the physiological data for patient 150107 during the first 12 hours, what was the in-hospital death status?","A) Patient survived the hospital stay  
+B) Patient transferred to another facility  
+C) In-hospital death occurred  
+D) Outcome not recorded",C) In-hospital death occurred
+148413,"Q1. Based on the physiological data gathered in the first 6 hours, what is the most likely in-hospital death outcome for patient 148413?","A) 1: Died in-hospital
+B) 0: Survivor
+C) Uncertain
+D) Data insufficient",B) 0: Survivor
+150629,"Q2. Based on the first 6 hours of data for patient 150629, what is the most likely in-hospital death outcome?","A) 1: The patient died in-hospital due to significantly low blood pressure.
+B) 0: The patient survived, as the vital signs were relatively stable.
+C) The patient was discharged early, hence the outcome is unknown.
+D) The patient was transferred to another facility, so outcome details are not available.","B) 0: The patient survived, as the vital signs were relatively stable."
+144158,"Q1. Based on patient 144158's in-hospital outcome, which statement accurately reflects their status?","A) The patient passed away due to complications within the ICU.
+B) The patient survived their ICU stay and was discharged.
+C) The in-hospital death outcome for the patient was recorded as 0.
+D) The patient had a critical condition, leading to in-hospital death.",C) The in-hospital death outcome for the patient was recorded as 0.
+150562,Q2. Which of the following best describes the in-hospital outcome for patient 150562 based on the provided data?,"A) The patient died within the first 24 hours.
+B) The patient survived the hospital stay.
+C) The patient died after discharge.
+D) The patient was transferred to another facility.",B) The patient survived the hospital stay.
+148444,"Q2. Considering the physiological data from the first 12 hours, what can be inferred about patient 148444's in-hospital death outcome?","A) The patient showed critical deterioration leading to death.
+B) The patient exhibited stable vital signs, surviving the hospital stay.
+C) The patient had fluctuating parameters indicating imminent death.
+D) The patient was transferred to another facility and outcome is unknown.","B) The patient exhibited stable vital signs, surviving the hospital stay."
+142906,"Q2. Given the initial values of HR, DiasABP, and SysABP for patient 142906, what is the most likely in-hospital death outcome?","A) 1: died in-hospital
+B) The patient was transferred to another facility.
+C) 0: survivor
+D) The outcome cannot be determined from the data provided.",C) 0: survivor
+142702,"Q2. Considering the in-hospital mortality data, what outcome would you expect for patient 142702?","A) The patient experienced cardiac arrest.
+B) The patient was discharged alive from the hospital.
+C) The patient died within the first 48 hours.
+D) The patient was in critical condition until death.",B) The patient was discharged alive from the hospital.
+149423,"Q2. Considering the early trends in blood pressure and heart rate, what is the likely in-hospital death outcome for patient 149423?**","A) 1: Died in-hospital  
+B) 0: Survivor  
+C) The patient was transferred to another facility  
+D) The data is inconclusive",B) 0: Survivor
+145675,"Q1. Based on the initial data from patient 145675, what was the outcome regarding in-hospital death?","A) The patient died within the first 24 hours.
+
+B) The patient was transferred to another facility.
+
+C) The patient survived the hospital stay.
+
+D) The patient died after 48 hours.",C) The patient survived the hospital stay.
+146639,"Q1. Based on the initial physiological data and the outcome from ""Outcomes-a.csv"", what was the in-hospital death outcome for patient 146639?","A) 1: died in-hospital  
+B) 1: died in-hospital after 12 hours  
+C) 0: survivor  
+D) 0: survivor with complications",C) 0: survivor
+148067,"Q1. Based on the initial physiological data of patient 148067, what was the in-hospital death outcome?","A) The patient survived the hospital stay.
+B) The patient was transferred to another facility.
+C) The patient died in-hospital.
+D) The patient was discharged in stable condition.",C) The patient died in-hospital.
+146263,Q1. What is the in-hospital death outcome for patient 146263 based on the initial ICU data?**,"A) The patient died in-hospital after 48 hours.
+
+B) The patient survived without complications.
+
+C) The patient was discharged early due to improvement.
+
+D) The patient survived the hospital stay.",D) The patient survived the hospital stay (In-hospital death outcome is 0).
+146701,"Q2. Considering the first few hours of physiological data for patient 146701, what is the 'In-hospital_death' status of this patient?","A) The patient died in-hospital, as suggested by the initial low temperature.
+B) The patient survived, with a 'In-hospital_death' outcome of 0.
+C) The patient died in-hospital, as indicated by fluctuating heart rates.
+D) The patient survived due to normal diastolic blood pressure.","B) The patient survived, with a 'In-hospital_death' outcome of 0."
+143607,"Q2. From the first 12 hours of patient 143607's data, what trend might suggest their survival in the hospital?","A) Consistently high heart rate  
+B) Stable blood glucose levels  
+C) Abnormally low body temperature  
+D) Rapidly fluctuating respiratory rate",B) Stable blood glucose levels
+142836,"Q1. Based on the physiological data and outcomes for patient 142836, what is the in-hospital death status?","A) 1: Died in-hospital  
+B) The patient had no data recorded in the ICU  
+C) 0: Survivor  
+D) The patient was discharged against medical advice",C) 0: Survivor
+145559,"Q1. Based on the parameters recorded during the initial hours in the ICU for patient 145559, what is the in-hospital death outcome for this patient?","A) The patient survived the hospital stay.
+B) The patient was discharged in a stable condition.
+C) The patient died in-hospital.
+D) The patient was transferred to another facility.",C) The patient died in-hospital.
+148290,"Q1. Based on the first 6–12 hours of ICU data for patient 148290, what can be inferred about the in-hospital death outcome?","A) The patient had a high risk of in-hospital death due to consistently high glucose levels.
+B) The patient survived since the vital signs were relatively stable.
+C) The patient died in-hospital as indicated by fluctuating blood pressure.
+D) The patient survived due to a consistently normal temperature range.",B) The patient survived since the vital signs were relatively stable.
+146496,"Q2. Considering patient 146496's first few hours of ICU data, what was the in-hospital death status?","A) Patient died in-hospital (1)
+B) Patient survived and was discharged (0)
+C) Patient's outcome was uncertain (?)
+D) Patient was in critical condition leading to death (1)",B) Patient survived and was discharged (0)
+143310,"Q1. Based on the early physiological data for patient 143310, what is the in-hospital death outcome for this patient?","A) 1: Died in-hospital  
+B) 0: Survivor  
+C) Uncertain  
+D) Not applicable",B) 0: Survivor
+148256,"Q1. Based on the physiological data from the first 12 hours, what is the in-hospital death outcome for patient 148256?","A) 1: The patient demonstrated severe hypotension.  
+B) 1: High glucose levels indicate poor prognosis.  
+C) 0: The patient survived the hospital stay.  
+D) 0: The patient had a stable heart rate throughout.",C) 0: The patient survived the hospital stay.
+150119,"Q2. Considering the early ICU parameters for patient 150119, which statement best reflects the in-hospital death outcome?","A) The patient died in the hospital due to severe hypotension  
+B) The patient survived, with stable glucose and temperature levels  
+C) The patient died, indicated by an unstable respiratory rate  
+D) The patient survived due to critical interventions early on","B) The patient survived, with stable glucose and temperature levels (In-hospital death outcome is 0)."
+152649,"Q2. Given the early physiological data trends for patient 152649, what was their in-hospital death status?","A) The patient survived, evidenced by normal respiratory rates.
+B) The patient died in-hospital, confirmed by the outcome data.
+C) The patient survived, as glucose levels were controlled.
+D) The patient died in-hospital due to irregular heart rate patterns.","B) The patient died in-hospital, confirmed by the outcome data."
+150863,"Q1. Based on the in-hospital death outcome for patient 150863, what was the patient's survival outcome?","A) The patient died in-hospital.
+B) The patient had a prolonged hospital stay.
+C) The patient survived the hospital stay.
+D) The patient was transferred to another facility.",C) The patient survived the hospital stay.
+145115,"Q2. Considering the early ICU data recorded for patient 145115, what was the in-hospital outcome for this patient?","A) The patient did not survive due to persistent hypotension.
+B) The patient survived, indicating effective management of vital signs.
+C) The patient died due to severe hyperglycemia.
+D) The patient survived despite having fever and tachycardia.","B) The patient survived, indicating effective management of vital signs."
+152014,"Q2. Based on the in-hospital death outcome, what was the fate of patient 152014?","A) The patient was discharged alive.
+B) The patient died within the first week.
+C) The patient was transferred to another facility.
+D) The patient was lost to follow-up.",A) The patient was discharged alive.
+145580,"Q2. Considering the early ICU parameters for patient 145580, which of the following best describes the in-hospital outcome?","A) The patient experienced cardiac arrest and died in-hospital.
+B) The patient was readmitted within 30 days and then died.
+C) The patient survived the hospitalization.
+D) The patient was discharged against medical advice and later died.",C) The patient survived the hospitalization.
+146013,"Q2. Based on the initial physiological data, what is the in-hospital death outcome for patient 146013 during their ICU stay?","A) The patient experienced a critical event leading to death
+B) 1
+C) The patient survived and was discharged
+D) The patient was placed on palliative care",C) The patient survived and was discharged
+146816,"Q1. Based on the initial physiological data of patient 146816, what was the in-hospital death outcome?","A) 1: died in-hospital
+B) 2: unknown
+C) 0: survivor
+D) 3: discharged to another facility",C) 0: survivor
+146107,"Q2. Considering the early physiological data for patient 146107, which of the following statements best describes the likelihood of in-hospital death for this patient?","A) Stable vital signs suggest a low likelihood of in-hospital death.  
+B) Early elevated heart rates and temperature fluctuations indicate a higher risk of in-hospital death.  
+C) Normal glucose levels ensure survival.  
+D) Consistent diastolic blood pressure indicates full recovery.",B) Early elevated heart rates and temperature fluctuations indicate a higher risk of in-hospital death.
+145952,"Q1. Based on the initial 12 hours of ICU data for patient 145952, what is the likely in-hospital death outcome?","A) 1: died in-hospital  
+B) 2: transferred to another unit  
+C) 3: discharged home  
+D) 0: survivor",D) 0: survivor
+146073,"Q2. Considering the first several hours of ICU data, predict the in-hospital death outcome for patient 146073.","A) 0: survivor
+B) 1: survivor with complications
+C) 1: died in-hospital
+D) 0: died in-hospital",C) 1: died in-hospital.
+150927,Q1. What is the most likely outcome for patient 150927 in terms of in-hospital death based on the available data?,"A) The patient died in-hospital due to critically high heart rate.
+B) The patient survived, as indicated by stable glucose levels.
+C) The patient survived, as indicated by the in-hospital death outcome.
+D) The patient died in-hospital due to low temperature readings.","C) The patient survived, as indicated by the in-hospital death outcome."
+143306,Q1. What is the in-hospital death outcome for patient 143306 based on the initial hours of ICU data?,"A) The patient died in the hospital.
+B) The patient survived but was discharged with complications.
+C) The patient survived and was discharged without complications.
+D) The patient was transferred to another facility.",C) The patient survived and was discharged without complications. (In-hospital death outcome is 0)
+144370,"Q2. Considering the first 6 hours of ICU data for patient 144370, what does the in-hospital death outcome indicate?","A) The patient died within 24 hours  
+B) The patient survived the hospital stay  
+C) The patient experienced cardiac arrest  
+D) Data is insufficient to determine outcome",B) The patient survived the hospital stay
+147909,"Q1. Based on the physiological data recorded for patient 147909 in the ICU, what was the patient's in-hospital death outcome?","A) 1 (died in-hospital)
+B) 2 (unknown outcome)
+C) 0 (survivor)
+D) 3 (transferred to another facility)",C) 0 (survivor)
+150900,"Q2. Considering patient 150900's physiological parameters like HR, DiasABP, and SysABP, what can be inferred about the in-hospital death outcome during their first 12 hours in the ICU?","A) The patient died in-hospital due to consistently high HR.
+B) The patient survived (0), as none of the parameters indicate critical conditions.
+C) The patient died in-hospital due to low glucose levels.
+D) The patient survived due to low respiratory rate.","B) The patient survived (0), as none of the parameters indicate critical conditions."
+148020,Q1. What was the in-hospital death outcome for patient 148020?,"A) 1 
+B) Discharged to home
+C) 0
+D) Transferred to another facility",C) 0
+151175,"Q2. Analyzing the first few hours of ICU data for patient 151175, what is the most likely outcome regarding in-hospital death?","A) 1: The patient died in-hospital due to unstable vital signs.
+B) 0: The patient survived, with stable early vital signs.
+C) 1: The patient died in-hospital, indicated by high glucose levels.
+D) 0: The patient was discharged, despite fluctuating respiratory rates.","B) 0: The patient survived, with stable early vital signs."
+145365,"Q2. Considering the first 12 hours of data, which trend is indicative of the patient's in-hospital death outcome?","A) Consistently high glucose levels predicting survival.
+B) Stable vital signs suggesting a discharge.
+C) Irregular respiratory rates and fluctuating blood pressure.
+D) Normal temperature and heart rate predicting survival.",C) Irregular respiratory rates and fluctuating blood pressure.
+151131,"Q2. Considering the early physiological data of patient 151131, which statement correctly reflects their survival status?","A) The patient was at high risk of death due to elevated body temperature.
+B) The patient survived, supported by the in-hospital death outcome of 0.
+C) The patient's high respiratory rate suggested a poor outcome.
+D) The patient died, as suggested by the low blood pressure readings.","B) The patient survived, supported by the in-hospital death outcome of 0."
+149630,"Q1. Based on the physiological data from patient 149630, what was the patient's in-hospital death outcome?","A) 0: Survivor  
+B) 1: Died in-hospital  
+C) Discharged in stable condition  
+D) Transferred to another facility",B) 1: Died in-hospital
+152414,"Q2. Considering patient 152414's first 12 hours of data, what does the in-hospital death outcome indicate about the patient's condition?","A) The patient was stable and discharged
+B) The patient experienced severe complications and survived
+C) The patient died in-hospital
+D) The patient was transferred to another facility",C) The patient died in-hospital
+150514,"Q1. Based on the early physiological data of patient 150514, what is the in-hospital death outcome for this patient?","A) The patient survived with no complications.
+B) The patient survived but required prolonged ICU care.
+C) The patient died in-hospital.
+D) The patient was discharged early.",C) The patient died in-hospital.
+151410,"Q2. Considering the early physiological data of patient 151410, what can be inferred about their in-hospital survival?","A) The patient had a high risk of death.
+B) The patient required emergency surgery.
+C) The patient was discharged alive.
+D) The patient required prolonged ICU stay.",C) The patient was discharged alive (In-hospital death outcome: 0).
+150784,"Q1. Based on the initial 6-hour summary statistics for patient 150784, which outcome is most likely predicted for in-hospital death?","A) 1: died in-hospital, due to unstable blood pressure
+B) 1: died in-hospital, due to high glucose levels
+C) 0: survivor, given relatively stable vital signs
+D) 0: survivor, due to consistently low heart rate","C) 0: survivor, given relatively stable vital signs"
+149365,"Q2. What is the most likely in-hospital death outcome for patient 149365, given their stable physiological parameters in the first 12 hours?","A) 1: died in-hospital  
+B) 0: survivor  
+C) 2: unknown  
+D) 3: data error",B) 0: survivor
+149804,"Q1. Based on the first few hours of physiological data for patient 149804, what was the in-hospital death outcome?","A) Survived
+B) Unknown
+C) Died in-hospital
+D) Transferred",C) Died in-hospital
+144820,"Q1. Based on the first few hours of the physiological data for patient 144820, what is the in-hospital death outcome for this patient?","A) 1: died in-hospital
+B) Patient was discharged against medical advice
+C) Patient was transferred to another facility
+D) 0: survivor",D) 0: survivor
+147006,"Q2. Considering the first few hours of ICU data for patient 147006, what can be inferred about the patient's in-hospital outcome?","A) The patient experienced cardiac arrest
+B) The patient survived the hospital stay (0)
+C) The patient was readmitted to the ICU
+D) The patient required long-term care",B) The patient survived the hospital stay (0)
+150430,"Q2. What was the in-hospital death outcome for patient 150430, as indicated by the 'In-hospital_death' outcome in the dataset?","A) 1: Died in-hospital
+B) 2: Discharged to hospice
+C) 0: Survivor
+D) 3: Unknown outcome",C) 0: Survivor
+150658,Q1. What was the in-hospital death outcome for patient 150658 based on the provided data?,"A) The patient experienced in-hospital death.
+B) The patient survived the initial 24-hour period.
+C) The patient survived and was discharged.
+D) The patient was transferred to another facility.",C) The patient survived and was discharged. (In-hospital death outcome: 0)
+149814,"Q2. Considering the trends in HR and blood pressure parameters in the early hours of ICU admission for patient 149814, what is the most likely in-hospital death outcome?","A) 0: Survivor
+B) 1: Died in-hospital
+C) Data Inconclusive
+D) 2: Unknown",B) 1: Died in-hospital
+144518,"Q1. Based on the early physiological data of patient 144518, what was the in-hospital death outcome for this patient?","A) 1: The patient died within the first week of hospitalization.
+
+B) 1: The patient died after the first week of hospitalization.
+
+C) 0: The patient survived the hospital stay.
+
+D) 1: The patient was transferred and later died in a different facility.",C) 0: The patient survived the hospital stay.
+149704,"Q2. Based on the trends observed in patient 149704's parameters such as HR, SysABP, and Temp during the first 6 hours, which outcome is most reflective of their eventual in-hospital status?","A) The patient had a significantly elevated heart rate, indicating in-hospital death.  
+B) The patient had stable blood pressure readings, indicating survival.  
+C) The patient's temperature was consistently high, indicating in-hospital death.  
+D) The patient experienced severe respiratory distress, indicating in-hospital death.","B) The patient had stable blood pressure readings, indicating survival."
+149795,"Q1. Based on the initial 12 hours of ICU time-series data for patient 149795, what was the outcome regarding in-hospital death?","A) The patient died in hospital after 24 hours.  
+B) The patient showed signs of severe deterioration early on.  
+C) The patient survived the hospital stay.  
+D) The patient was transferred to another facility before a final outcome was recorded.",C) The patient survived the hospital stay.
+150063,"Q2. Considering the early physiological data of patient 150063, which of the following is true regarding their in-hospital survival status?","A) The patient was readmitted and survived the second admission.  
+B) The patient survived the initial ICU stay.  
+C) The patient experienced complications and passed away.  
+D) Data is inconclusive about the patient's outcome.",B) The patient survived the initial ICU stay.
+143416,"Q2. Considering the physiological parameters from the first 6 hours, what is the in-hospital death status of patient 143416?","A) 1: The patient died in-hospital.
+B) 0: The patient survived the hospital stay.
+C) 2: The patient was lost to follow-up.
+D) 3: The data is inconclusive.",B) 0: The patient survived the hospital stay.
+145662,"Q2. Considering patient 145662's vital signs in the first 12 hours, what is the likelihood of their survival during the hospital stay?","A) Likely to die due to erratic heart rate  
+B) Likely to survive, given stable vital signs and no major deviations  
+C) Likely to die due to high glucose levels  
+D) Likely to survive, but with minor complications","B) Likely to survive, given stable vital signs and no major deviations"
+145522,"Q2. Based on the early ICU data for patient 145522, what was the in-hospital death outcome?","A) The patient had a critical outcome.
+B) The patient did not survive the hospital stay.
+C) The patient survived the hospital stay.
+D) The patient required extended ICU support.",C) The patient survived the hospital stay.
+150944,"Q2. Considering the physiological data recorded in the initial hours for patient 150944, what was the in-hospital death outcome?","A) 1: Died in-hospital  
+B) 0: Survivor  
+C) 2: Complications occurred  
+D) 3: Discharged",B) 0: Survivor
+145533,"Q2. Considering the initial 6 hours of data for patient 145533, which of the following outcomes is correct regarding their in-hospital death status?","A) The patient experienced cardiac arrest (1).
+B) The patient was transferred to another facility (0).
+C) The patient survived the hospital stay (0).
+D) The patient succumbed to complications (1).",C) The patient survived the hospital stay (0).
+146049,"Q1. Based on patient 146049's early physiological data, what is the predicted outcome for in-hospital death?","A) 1: Died in-hospital due to low glucose levels
+B) 1: Died in-hospital due to high heart rate
+C) 0: Survivor, indicating stable vital signs
+D) 0: Survivor, with fluctuations in temperature","C) 0: Survivor, indicating stable vital signs"
+148184,"Q2. Given the physiological data trends observed for patient 148184, what is the likely in-hospital death outcome?","A) 0: Survivor, due to stable vital signs  
+B) 1: Died in-hospital, indicating potential severe condition  
+C) 0: Survivor, given the normal glucose levels  
+D) 0: Survivor, because of normal temperature","B) 1: Died in-hospital, indicating potential severe condition"
+146262,Q1. What is the in-hospital death outcome for patient 146262 based on the first 6–12 hours of ICU data?,"A) 0: Survivor  
+B) 1: Died in-hospital  
+C) Unable to determine from the data  
+D) Requires more patient history",B) 1: Died in-hospital
+148370,"Q2. Considering the physiological data trends in the first 6 hours, what can be inferred about patient 148370's in-hospital death status?","A) The patient likely died due to elevated glucose levels  
+B) The patient likely died due to sustained high heart rate  
+C) The patient survived as indicated by stable vital signs  
+D) The patient likely died due to fluctuating blood pressure",C) The patient survived as indicated by stable vital signs
+150147,Q1. What is the in-hospital death outcome for patient 150147 based on the early ICU data provided?,"A) 1: died in-hospital  
+B) 2: outcome unknown  
+C) 0: survivor  
+D) 3: discharged",C) 0: survivor
+148179,"Q1. Based on the initial physiological parameters observed for patient 148179, what was the in-hospital death outcome?","A) 1: Died in-hospital  
+B) 2: Unknown outcome  
+C) 0: Survivor  
+D) 3: Transferred to another facility",C) 0: Survivor
+152239,"Q2. Based on the first 6 hours of ICU data, what conclusion can be drawn about the in-hospital death outcome for patient 152239?","A) The patient had a high risk of in-hospital death.
+B) The patient showed signs of severe deterioration.
+C) The patient survived the hospital stay.
+D) The patient required immediate resuscitation.",C) The patient survived the hospital stay.
+146263,Q2. Which of the following best describes the in-hospital outcome for patient 146263?**,"A) The patient was transferred to another facility.
+
+B) The patient died during the hospital stay.
+
+C) The patient was admitted to long-term care.
+
+D) The patient survived the hospital stay.",D) The patient survived the hospital stay (In-hospital death outcome is 0).
+145143,"Q1. Based on the early physiological data and the in-hospital death outcome for patient 145143, what was the patient's outcome?","A) The patient died in-hospital.
+B) The patient survived but was readmitted within 30 days.
+C) The patient survived and was not readmitted within 30 days.
+D) The patient died after being discharged.",C) The patient survived and was not readmitted within 30 days.
+144578,"Q2. Considering the initial physiological data of patient 144578, which in-hospital death outcome is most consistent with the recorded values?","A) The patient experienced a critical event leading to in-hospital death.
+B) The patient was discharged in stable condition.
+C) The patient survived the hospital stay.
+D) The patient's outcome is inconclusive based on the data provided.",C) The patient survived the hospital stay.
+151905,"Q1. Based on the early physiological data and the outcome in <""Outcomes-a.csv"">, what was the in-hospital death outcome for patient 151905?","A) 1: died in-hospital  
+B) Cannot be determined  
+C) 0: survivor  
+D) 1: died in-hospital, with late complication",C) 0: survivor
+149029,"Q1. Based on the physiological data and outcomes for patient 149029, what was the in-hospital death outcome for this patient?","A) 1: Patient died in-hospital  
+B) 0: Patient survived with complications  
+C) 1: Patient was transferred to another facility  
+D) 0: Patient survived without complications",D) 0: Patient survived without complications
+146822,"Q2. Considering the time series data within the first 12 hours for patient 146822, which outcome is most probable?","A) The patient likely survived.
+B) The patient likely had a non-critical condition.
+C) The patient died in-hospital.
+D) The patient was discharged early.",C) The patient died in-hospital.
+144554,"Q1. Based on the early physiological data trends of patient 144554, what was the in-hospital death outcome?","A) 1: died in-hospital
+B) Not enough information to determine
+C) 0: survivor
+D) Patient transferred to another facility",C) 0: survivor
+150867,Q1. What is the likely outcome for patient 150867 based on early physiological data and the outcome record?,"A) The patient was discharged from the hospital in stable condition.
+B) The patient was transferred to another facility.
+C) The patient died in-hospital.
+D) The patient survived with minor complications.",C) The patient died in-hospital.
+142841,"Q1. Based on the physiological data from the first 6 hours in the ICU for patient 142841, what is the in-hospital death outcome?","A) 1: The patient died in-hospital due to high glucose levels.
+B) 1: The patient died in-hospital due to low systolic blood pressure.
+C) 0: The patient survived their hospital stay.
+D) 1: The patient died in-hospital due to high respiratory rate.",C) 0: The patient survived their hospital stay.
+150676,"Q1. Based on the early ICU data for patient 150676, what was the outcome of their hospital stay?","A) They died in-hospital.
+B) They were transferred to another facility.
+C) They survived the hospital stay.
+D) They were discharged against medical advice.",C) They survived the hospital stay.
+152254,"Q2. Considering patient 152254's physiological data in the initial hours, what can be inferred about their in-hospital survival outcome?","A) The patient died in-hospital
+B) The patient survived in-hospital
+C) The patient was discharged early
+D) The patient's outcome is unknown",B) The patient survived in-hospital
+149423,"Q1. Based on the initial hours of physiological data for patient 149423, what is the in-hospital death status?**","A) 1: Died in-hospital  
+B) 0: Survivor  
+C) Cannot be determined from the data  
+D) The patient was discharged early",B) 0: Survivor
+146107,"Q1. Based on the in-hospital death outcome data for patient 146107, what is the recorded outcome?","A) 0: survivor  
+B) 2: discharged  
+C) 1: died in-hospital  
+D) 3: transferred",C) 1: died in-hospital
+142692,"Q2. Considering the first 12 hours of ICU data for patient 142692, what can be inferred about their in-hospital death outcome?","A) The patient likely died in-hospital due to fluctuating heart rates.
+
+B) The patient likely survived, as there is no extreme deviation in glucose levels.
+
+C) The patient likely died in-hospital due to elevated systolic blood pressure.
+
+D) The patient likely survived because of consistent body temperature.","B) The patient likely survived, as there is no extreme deviation in glucose levels."
+149717,"Q1. Based on the physiological parameters recorded in the first few hours for patient 149717, what was the in-hospital death outcome for this patient?","A) 1: Died in-hospital
+B) 0: Survivor
+C) 1: Died in-hospital due to cardiac arrest
+D) 1: Died in-hospital due to sepsis",B) 0: Survivor
+151128,"Q1. Based on the early ICU data and the in-hospital death outcome for patient 151128, which of the following is true about the patient's status?","A) The patient survived and was discharged in stable condition.
+B) The patient died in-hospital due to cardiac arrest.
+C) The patient died in-hospital.
+D) The patient survived but was transferred to another unit.",C) The patient died in-hospital.
+149639,"Q1. Based on the initial physiological data and the in-hospital death outcome for patient 149639, what was the in-hospital death outcome for this patient?","A) 0: Survivor  
+B) 1: Died in-hospital  
+C) Unable to determine  
+D) 2: Discharged before determination",B) 1: Died in-hospital
+149221,"Q2. Given the in-hospital death outcome for patient 149221, which statement is true about the patient's survival status during their ICU stay?","A) The patient died within the first 24 hours
+B) The patient had critical SOFA scores indicating high mortality
+C) The patient was discharged alive from the hospital (Correct Answer)
+D) The patient's outcome is not recorded",C) The patient was discharged alive from the hospital
+147207,Q1. What was the in-hospital death outcome for patient 147207 based on their ICU stay data?,"A) The patient died in-hospital.
+B) The patient was transferred to another facility.
+C) The patient survived the hospital stay.
+D) The patient was discharged early due to improvement.",C) The patient survived the hospital stay.
+143047,"Q1. Based on the early physiological data and outcomes for patient 143047, what was the in-hospital death outcome?","A) The patient died in-hospital.
+B) The patient survived but was readmitted.
+C) The patient was transferred to another facility.
+D) The patient survived and was discharged.",D) The patient survived and was discharged. (In-hospital death outcome is 0)
+144204,"Q2. Considering the early physiological data of patient 144204, what is the in-hospital death outcome for this patient?","A) 1: died in-hospital, likely due to abnormal respiratory rate.
+B) 0: survivor, indicated by normal temperature readings.
+C) 1: died in-hospital, due to fluctuating glucose levels.
+D) 0: survivor, as there are no critical alarms in the initial hours.","D) 0: survivor, as there are no critical alarms in the initial hours."
+148759,"Q2. Considering the summary statistics from patient 148759's early ICU data, what can be inferred about the in-hospital death outcome?","A) High variability in glucose levels led to in-hospital death
+B) Consistent normal ranges across parameters indicated survival
+C) Low blood pressure suggested high mortality risk
+D) Abnormal respiratory rate indicated adverse outcome",B) Consistent normal ranges across parameters indicated survival
+144182,"Q1. Based on the initial 12 hours of ICU data, what can be inferred about the in-hospital death outcome for patient 144182?","A) The patient likely survived due to stable HR and RespRate.
+B) The patient likely survived due to consistent blood pressure readings.
+C) The patient died in-hospital, supported by the recorded outcome.
+D) The patient likely survived due to normal glucose levels.","C) The patient died in-hospital, supported by the recorded outcome."
+151529,Q2. Which of the following characteristics in patient 151529's ICU data could suggest a risk of in-hospital death?,"A) Consistent normal heart rate throughout  
+B) Extremely low temperature readings in the early hours  
+C) Stable blood glucose levels  
+D) Regular respiratory rates without fluctuation",B) Extremely low temperature readings in the early hours
+144997,Q1. What is the in-hospital death outcome for patient 144997 based on the provided data?,"A) Patient survived the hospital stay (outcome 0)
+B) Unknown outcome due to insufficient data
+C) Patient died in-hospital (outcome 1)
+D) Patient discharged to another facility",C) Patient died in-hospital (outcome 1)
+151989,"Q1. Based on the initial data and outcomes for patient 151989, what was the in-hospital death outcome?","A) The patient died within the first 24 hours.
+B) The patient was transferred to another facility.
+C) The patient survived the hospital stay.
+D) The patient died after 48 hours.",C) The patient survived the hospital stay.
+149691,"Q1. Based on the available physiological data for patient 149691, what was the in-hospital death outcome?","A) 2: Unknown outcome  
+B) 1: Died in-hospital  
+C) 3: Discharged to another facility  
+D) 0: Survivor",D) 0: Survivor
+145422,"Q1. Based on the physiological data recorded for patient 145422, what was the in-hospital death outcome?","A) 0: Survivor  
+B) 1: Died in-hospital  
+C) Unable to determine  
+D) 2: Transferred",B) 1: Died in-hospital
+150108,"Q2. Considering patient 150108's physiological parameters in the first 6 hours, which characteristic is most aligned with the in-hospital death outcome?","A) Persistently high glucose levels indicating poor prognosis
+B) Fluctuating heart rate suggesting instability
+C) Stable vital signs suggesting survival
+D) Critically high respiratory rates predicting deterioration",C) Stable vital signs suggesting survival
+143725,"Q2. Considering the in-hospital death outcome for patient 143725, which statement is correct?","A) Patient 143725 died due to cardiac arrest.
+B) Patient 143725 survived the hospital stay.
+C) Patient 143725 showed signs of severe organ failure.
+D) Patient 143725 required mechanical ventilation and died.",B) Patient 143725 survived the hospital stay.
+144502,"Q2. Based on the data available for patient 144502, what is the in-hospital death outcome?","A) 1: Died in-hospital  
+B) 2: Discharged to hospice  
+C) 0: Survivor  
+D) 3: Unknown outcome",C) 0: Survivor
+142700,"Q2. Based on the first few hours of monitoring, what is the likely in-hospital death outcome for patient 142700, and which parameter provides a strong indication?","A) 0: survivor; steady respiratory rate
+B) 1: died in-hospital; elevated glucose levels
+C) 0: survivor; stable diastolic blood pressure
+D) 1: died in-hospital; increased heart rate variability",D) 1: died in-hospital; increased heart rate variability
+152370,"Q1. Based on the initial 6-hour physiological data for patient 152370, what is the likely in-hospital death outcome?","A) 1: Died in-hospital
+B) 0: Survivor
+C) Inconclusive based on data
+D) 1: Died after discharge",B) 0: Survivor
+145498,"Q2. Considering the time-series data from the first 6 hours for patient 145498, what is the outcome regarding in-hospital death?","A) The patient was transferred to another facility.  
+B) The patient died due to complications.  
+C) The patient survived the hospitalization.  
+D) The patient was in critical condition and died shortly after.",C) The patient survived the hospitalization.
+150119,"Q1. Based on patient 150119's physiological data in the first 6 hours, what is the likelihood of in-hospital death?","A) High, due to consistently elevated heart rate  
+B) Moderate, considering fluctuating blood glucose levels  
+C) Low, based on stable vital signs and the recorded outcome  
+D) Unknown, as the available data is insufficient to determine","C) Low, based on stable vital signs and the recorded outcome (In-hospital death outcome is 0, indicating survival)."
+147256,Q2. What is the likely outcome for patient 147256 given their physiological data in the first 12 hours?,"A) Patient died in-hospital due to high glucose levels.
+B) Patient survived as indicated by stable vital signs.
+C) Patient died in-hospital due to low respiratory rate.
+D) Patient's outcome is unknown.",B) Patient survived as indicated by stable vital signs.
+146013,Q1. What is the in-hospital death outcome for patient 146013?,"A) 1
+B) The patient was discharged to a long-term care facility
+C) 0
+D) The patient was transferred to another hospital",C) 0
+144631,"Q1. Based on patient 144631's initial physiological data, what was their in-hospital outcome?","A) Survived the hospital stay  
+B) Transferred to another facility  
+C) Died in-hospital  
+D) Discharged against medical advice",C) Died in-hospital
+148444,"Q1. Based on the early data from patient 148444, what was the in-hospital death outcome?","A) The patient died within the first 24 hours.
+B) The patient was discharged alive but readmitted within 48 hours.
+C) The patient survived the hospital stay.
+D) The patient died after 48 hours of ICU admission.",C) The patient survived the hospital stay.
+145584,"Q1. What is the in-hospital death outcome for patient 145584, based on the recorded data?","A) The patient died within the first 24 hours.
+B) The patient survived the ICU stay.
+C) The patient was discharged but died later.
+D) The patient died after 48 hours.",B) The patient survived the ICU stay.
+151947,"Q2. Considering the in-hospital death outcome for patient 151947, which statement is true about their survival status?","A) The patient had no critical events and survived.
+B) The patient experienced a critical condition leading to death.
+C) The patient was transferred to another facility before the outcome.
+D) The patient was discharged with full recovery.",B) The patient experienced a critical condition leading to death.
+147909,"Q2. Reviewing the ICU parameters for patient 147909, which outcome is indicated by the data?","A) The patient died in-hospital.
+B) The patient had an unknown survival status.
+C) The patient survived the hospital stay.
+D) The patient was discharged against medical advice.",C) The patient survived the hospital stay.
+147200,"Q2. Considering the first 6 hours of ICU data for patient 147200, what can be inferred about the patient's in-hospital outcome?","A) The patient likely died in-hospital due to high initial heart rates.  
+B) The patient survived, as indicated by stable temperature and glucose levels.  
+C) The patient died in-hospital due to consistently low diastolic blood pressure.  
+D) The outcome is indeterminate from the data provided.","B) The patient survived, as indicated by stable temperature and glucose levels."
+150412,"Q1. Based on the early physiological data of patient 150412, what was the observed in-hospital death outcome?","A) 0: Survivor  
+B) 1: Died in-hospital  
+C) Unknown  
+D) Discharged successfully",B) 1: Died in-hospital
+144869,"Q1.** Based on the physiological data from the first 12 hours, what was the in-hospital death outcome for patient 144869?","A) The patient died in-hospital (1)  
+B) The patient was discharged alive (0)  
+C) The patient was transferred to another facility and survived (0)  
+D) The patient was discharged against medical advice (0)",B) The patient was discharged alive (0)
+144080,"Q2. Considering the early health parameters of patient 144080, what was the in-hospital death outcome?","A) Patient showed signs of multiple organ failure
+B) Patient died due to cardiac arrest
+C) Patient survived the hospital stay
+D) Patient was discharged against medical advice",C) Patient survived the hospital stay
+147199,"Q2. Considering patient 147199's in-hospital death outcome, which characteristic from the first few hours best supports this outcome?","A) Persistent tachycardia indicating deterioration
+B) Stable vital signs indicating survival
+C) Unstable glucose levels indicating high risk
+D) Consistently high respiratory rates indicating deterioration",B) Stable vital signs indicating survival
+145276,"Q1. Based on the early physiological data of patient 145276, what was the outcome regarding in-hospital death?","A) The patient had a high risk of in-hospital death.
+B) The patient died within the first 24 hours in the hospital.
+C) The patient survived the hospital stay.
+D) The patient was transferred to another facility.",C) The patient survived the hospital stay.
+148916,"Q1. Based on the initial physiological parameters recorded for patient 148916, what is the likelihood of in-hospital death?","A) High likelihood due to elevated glucose levels
+B) Low likelihood due to stable heart rate
+C) Low likelihood as indicated by the in-hospital death outcome
+D) High likelihood due to irregular respiratory rate",C) Low likelihood as indicated by the in-hospital death outcome (0: survivor)
+147279,"Q1. Based on the initial physiological data of patient 147279, what was the outcome regarding in-hospital death?","A) The patient survived and was discharged.
+B) The patient was transferred to another facility.
+C) The patient died in-hospital.
+D) The patient left against medical advice.",C) The patient died in-hospital.
+143799,"Q1. Based on the initial few hours of physiological data, what was the in-hospital death outcome for patient 143799?","A) 0: Survivor
+B) 0: Survivor with complications
+C) 1: Died in-hospital
+D) 1: Discharged against medical advice",C) 1: Died in-hospital
+150570,"Q1. Based on the first 12 hours of ICU data for patient 150570, what is the predicted outcome regarding in-hospital death?","A) The patient survived in-hospital.
+B) The patient died after discharge.
+C) The patient died in-hospital.
+D) The patient was transferred to another facility and survived.",C) The patient died in-hospital.
+151615,"Q1. Based on the ICU data of patient 151615 within the first 12 hours, what is the in-hospital death outcome for this patient?","A) 1: Died in-hospital  
+B) 0: Survivor  
+C) Unable to determine  
+D) 2: Transferred to another facility",B) 0: Survivor
+149484,Q1. What was the in-hospital death outcome for patient 149484 based on their ICU stay?,"A) 1: died in-hospital  
+B) 2: unknown outcome  
+C) 0: survivor  
+D) 3: data not available",C) 0: survivor
+145498,"Q1. Based on the initial 12 hours of physiological data for patient 145498, what was the in-hospital death outcome?","A) The patient died within the first 24 hours.  
+B) The patient survived the hospitalization.  
+C) The patient died after 48 hours but before discharge.  
+D) The patient was discharged in stable condition.",B) The patient survived the hospitalization.
+144995,"Q1. Based on patient 144995's physiological data during the first few hours, what is the most likely prediction for their in-hospital death outcome?","A) 1: Died in-hospital  
+B) 0: Survivor  
+C) 1: Died in-hospital due to low heart rate  
+D) 1: Died in-hospital due to high glucose levels",B) 0: Survivor
+143663,"Q2. Based on the in-hospital death outcome for patient 143663, which of the following is true?","A) The patient died in the ICU
+B) The patient was transferred to another facility
+C) The patient survived their ICU stay
+D) The patient left against medical advice",C (The patient survived their ICU stay)
+147379,"Q2. With reference to the initial ICU parameters recorded for patient 147379, what is the in-hospital death outcome?","A) 1: The patient died in-hospital.
+B) 0: The patient survived with minor complications.
+C) 1: The patient experienced cardiac arrest.
+D) 0: The patient survived in-hospital.",D) 0: The patient survived in-hospital.
+146098,"Q1. Based on patient 146098's physiological data in the ICU, what was the in-hospital death outcome for this patient?","A) 1: died in-hospital
+B) 0: survivor
+C) Unable to determine from data
+D) Patient transferred to another facility",B) 0: survivor
+150100,"Q1. Based on the early physiological data for patient 150100, what is the outcome of the in-hospital death indicator?","A) The patient had a cardiac arrest and died.
+B) The patient was transferred to another hospital.
+C) The patient survived and was discharged.
+D) The patient died due to respiratory failure.",C) The patient survived and was discharged.
+142850,"Q2. Given the physiological data from the initial 12 hours for patient 142850, which outcome is most likely for this patient?","A) Patient was discharged  
+B) Patient died from acute respiratory failure  
+C) Patient survived the hospital stay  
+D) Patient died from cardiac arrest",C) Patient survived the hospital stay
+143320,"Q2. Based on the in-hospital death outcome, what can be inferred about the survival status of patient 143320?**","A) Patient 143320 died within 48 hours  
+B) Patient 143320 did not survive the hospital stay  
+C) Patient 143320 was a survivor of the hospital stay  
+D) Patient 143320's outcome is unknown",C) Patient 143320 was a survivor of the hospital stay
+149644,Q1. What is the in-hospital death outcome for patient 149644 based on the early ICU data and outcome records?,"A) The patient died within the first 24 hours.
+B) The patient showed severe symptoms and died later in the hospital.
+C) The patient survived and was discharged from the hospital.
+D) The patient's outcome is unknown.",C) The patient survived and was discharged from the hospital.
+144678,"Q1. Based on the initial physiological data of patient 144678, what is the in-hospital death outcome for this patient?","A) The patient died in-hospital.
+B) The patient survived but required extended ICU stay.
+C) The patient survived and was discharged without complications.
+D) The patient was transferred to another facility.",C) The patient survived and was discharged without complications.
+144809,"Q1. Based on the physiological data of patient 144809 during the initial hours, what is the recorded in-hospital death outcome for this patient?","A) 1: Died in-hospital
+B) 2: Unknown
+C) 0: Survivor
+D) 1: Transferred to another facility",C) 0: Survivor
+150531,"Q2. Considering the early vital signs of patient 150531, what is the in-hospital death outcome for this patient?","A) 1: The patient died in-hospital due to high respiratory rates.
+B) 0: The patient survived, aligning with stable blood pressure measurements.
+C) 1: The patient died in-hospital due to low temperature.
+D) 0: The patient survived, as the outcome indicates survival.","D) 0: The patient survived, as the outcome indicates survival."
+151286,"Q1. Based on the early physiological data of patient 151286, what is the in-hospital death outcome?","A) 1: Died in-hospital  
+B) 1: Critical condition  
+C) 0: Survivor  
+D) 0: Discharged early",C) 0: Survivor
+143471,"Q2. Considering the physiological trends in the first 6 hours for patient 143471, what was their in-hospital death outcome?","A) 1: died in-hospital  
+B) 2: transferred  
+C) 0: survivor  
+D) 3: unknown",C) 0: survivor
+149454,"Q1. Based on the initial vital signs for patient 149454, what is the in-hospital death outcome?","A) 1: died in-hospital  
+B) 0: survivor  
+C) Cannot be determined from the data  
+D) 1: died within 24 hours",B) 0: survivor
+144329,"Q2. Considering the provided first few hours of data for patient 144329, which of the following is true regarding their in-hospital status?","A) The patient experienced multiple cardiac arrests.
+B) The patient showed stable vital signs and survived.
+C) The patient had a significant drop in blood pressure and did not survive.
+D) The patient required emergency surgical intervention and died.",B) The patient showed stable vital signs and survived.
+142700,"Q1. What is the in-hospital death outcome for patient 142700, and what characteristic of the patient’s early vital signs might correlate with this outcome?","A) 0: survivor; consistently normal glucose levels
+B) 0: survivor; consistently normal heart rate
+C) 1: died in-hospital; fluctuating heart rate
+D) 1: died in-hospital; stable temperature",C) 1: died in-hospital; fluctuating heart rate
+145112,"Q2. Considering the physiological data of patient 145112 during the initial hours of ICU admission, which statement accurately describes the in-hospital death outcome?","A) The patient died in-hospital because of unstable respiratory rates.
+B) The patient survived, as indicated by the stable heart rate and temperature.
+C) The patient died in-hospital due to fluctuating diastolic blood pressure.
+D) The patient survived due to consistent glucose levels.","B) The patient survived, as indicated by the stable heart rate and temperature."
+148260,"Q1. Based on the early ICU physiological data of patient 148260, what was the in-hospital death outcome for this patient?","A) 1: Died in-hospital  
+B) 2: Unknown outcome  
+C) 3: Patient discharged  
+D) 0: Survivor",D) 0: Survivor
+146467,"Q2. Given the physiological data from patient 146467, what is the in-hospital mortality status?","A) The patient died in-hospital
+B) The patient survived the hospital stay
+C) The patient was transferred to another facility
+D) The data does not specify the outcome",B) The patient survived the hospital stay
+148602,"Q2. Considering patient 148602's first 6 hours of ICU data, which characteristic might suggest a lower risk of in-hospital death?","A) Consistently elevated glucose levels.
+B) Normal temperature throughout the period.
+C) Fluctuating heart rate.
+D) High respiratory rate.",B) Normal temperature throughout the period.
+151529,Q1. What is the in-hospital death outcome for patient 151529 based on the ICU data provided?,"A) 0: Survivor  
+B) 1: Died in-hospital  
+C) Not enough data to determine  
+D) Outcome pending",B) 1: Died in-hospital
+145072,"Q1. Based on the first 6 hours of ICU data for patient 145072, what is the in-hospital death outcome?**","A) 1: Patient died in-hospital  
+B) Data insufficient to predict  
+C) 0: Patient survived  
+D) 1: Patient was discharged but died later",C) 0: Patient survived
+145958,"Q2. Based on the initial few hours of data for patient 145958, what is the in-hospital death outcome?","A) 1: died in-hospital
+B) 0: survivor
+C) 1: died after 24 hours
+D) Not Applicable",B) 0: survivor
+149762,"Q2. Considering the physiological data patterns of patient 149762, which outcome is most consistent with the in-hospital death status?","A) The patient had a high risk of mortality and died.
+B) The patient had stable vital signs and survived.
+C) The patient experienced a sudden drop in vitals and died.
+D) The patient required immediate intervention but survived.",B) The patient had stable vital signs and survived.
+151739,Q2. What is the in-hospital death outcome for patient 151739 given the physiological data within the first 6 hours?,"A) 1: The patient died in-hospital.
+
+B) 0: The patient survived the hospitalization.
+
+C) The patient required emergency surgery.
+
+D) The patient was transferred to another hospital.",B) 0: The patient survived the hospitalization.
+143861,"Q2. Based on the first 6 hours of data, which parameter trend could indicate the possibility of an in-hospital death outcome for patient 143861?","A) Consistently low systolic blood pressure (e.g., SysABP < 100 mmHg)
+B) Increasing temperature above 38°C
+C) Increasing heart rate above 130 bpm
+D) Stable glucose levels around 100 mg/dL","A) Consistently low systolic blood pressure (e.g., SysABP < 100 mmHg)"
+147126,"Q1. Based on the early physiological data and outcomes for patient 147126, what is the in-hospital death status?","A) 1: Died in-hospital  
+B) Unknown  
+C) 1: In-hospital death likely due to high glucose levels  
+D) 0: Survivor",D) 0: Survivor
+149102,"Q1. Based on the ICU parameters recorded for patient 149102, what was the in-hospital death outcome for this patient?","A) 1: died in-hospital
+B) 2: transferred to another facility
+C) 3: discharged against medical advice
+D) 0: survivor",D) 0: survivor
+145365,"Q1. Based on the initial 6-hour physiological data, what is the in-hospital death outcome for patient 145365?","A) The patient survived and was discharged.
+B) The patient was transferred to another facility.
+C) The patient died in-hospital.
+D) The patient's outcome is unknown.",C) The patient died in-hospital.
+143093,"Q2. Considering the early physiological data of patient 143093, what is a likely outcome regarding in-hospital death?","A) Patient had a high likelihood of in-hospital death  
+B) The data suggests patient survived the hospital stay  
+C) In-hospital death is uncertain from the data  
+D) Patient's outcome is not recorded",B) The data suggests patient survived the hospital stay
+145093,"Q1. Based on the initial physiological data from patient 145093, what is the in-hospital death outcome?","A) The patient died after 48 hours.
+B) The patient was discharged after a week.
+C) The patient survived the hospital stay.
+D) The patient died within 24 hours.",C) The patient survived the hospital stay.
+143725,"Q1. Based on the early ICU data and patient outcomes, what is the in-hospital death status for patient 143725?","A) The patient died in-hospital.
+B) The patient survived but was readmitted within 30 days.
+C) The patient survived and was not readmitted within 30 days.
+D) The patient died within 24 hours.",C) The patient survived and was not readmitted within 30 days.
+152837,"Q1. Based on the physiological data from the first 6 hours, what was the in-hospital death outcome for patient 152837?","A) The patient survived the ICU stay.
+B) The patient had no significant complications.
+C) The patient died in-hospital.
+D) The patient was discharged in stable condition.",C) The patient died in-hospital.
+145729,"Q1. Based on the initial physiological data and outcomes for patient 145729, what was the in-hospital death outcome?","A) The patient died in-hospital due to respiratory failure.
+B) The patient survived and was discharged in stable condition.
+C) The patient survived the ICU stay (0: survivor).
+D) The patient was transferred to another facility and outcome is unknown.",C) The patient survived the ICU stay (0: survivor).
+147545,"Q2. By examining the early trends in the physiological parameters of patient 147545, what can be inferred about their in-hospital survival status?","A) The patient showed stable vital signs throughout and survived.
+B) The patient experienced severe fluctuations, indicating a likelihood of in-hospital death.
+C) The patient had a consistent improvement in vital signs, leading to survival.
+D) The patient had a brief period of instability but ultimately survived.","B) The patient experienced severe fluctuations, indicating a likelihood of in-hospital death."
+144595,"Q2. Based on the physiological parameters recorded in the first 12 hours for patient 144595, what is the in-hospital death outcome?","A) 1 (Died in-hospital)
+B) The outcome is not recorded.
+C) 0 (Survived in-hospital)
+D) The outcome is uncertain.",C) 0 (Survived in-hospital)
+144031,"Q1. Based on the initial hours of physiological data for patient 144031, what was the in-hospital death outcome for this patient?","A) 1: Died in-hospital
+B) 1: Died in-hospital due to high glucose levels
+C) 0: Survivor
+D) 0: Survivor but with severe complications",C) 0: Survivor
+145216,"Q2. Considering the early physiological data of patient 145216, which of the following best describes the in-hospital death outcome?","A) The outcome cannot be determined.
+B) The patient was discharged due to improvement.
+C) The patient survived the ICU stay.
+D) The patient required resuscitation.",C) The patient survived the ICU stay (In-hospital death outcome: 0).
+145533,"Q1. Based on the early ICU time-series data, what was the in-hospital death outcome for patient 145533?","A) The patient died in-hospital (1).
+B) The patient survived but was readmitted (0).
+C) The patient survived the hospital stay (0).
+D) The patient died after discharge (1).",C) The patient survived the hospital stay (0).
+148020,"Q2. Based on the early physiological data, what was the survival status of patient 148020 during their hospital stay?","A) Deceased in-hospital
+B) Died after discharge
+C) Survived the hospital stay
+D) Transferred before discharge",C) Survived the hospital stay
+144808,"Q2. Considering the outcome data for patient 144808, what can be inferred about their status by the end of the hospital stay?","A) The patient was transferred to another facility.
+B) The patient experienced a cardiac event leading to death.
+C) The patient survived and was discharged.
+D) The patient left against medical advice.",C) The patient survived and was discharged (In-hospital_death: 0).
+150300,"Q1. Based on the early vital signs data of patient 150300, what is the predicted in-hospital death outcome?","A) 1 (died in-hospital)
+B) 0 (survivor)
+C) 1 (died in-hospital)
+D) 1 (died in-hospital)",B (0 - survivor)
+143063,"Q2. Considering the initial 12 hours of ICU data for patient 143063, which of the following best describes the patient's survival status by the end of the hospital stay?","A) The patient was discharged after recovering
+B) The patient experienced a critical event but survived
+C) The patient died due to complications
+D) The patient was stable and survived",D) The patient was stable and survived
+142914,Q2. What does the 'In-hospital_death' outcome indicate for patient 142914?,"A) The patient died in the ICU.
+B) The patient survived the hospital admission.
+C) The patient was discharged to hospice care.
+D) The patient experienced a cardiac arrest.",B) The patient survived the hospital admission.
+152463,"Q2. Given the initial physiological data for patient 152463, what was the recorded in-hospital death status for this patient?","A) 1: died in-hospital due to complications  
+B) 0: survivor  
+C) 2: left against medical advice  
+D) 3: information not available",B) 0: survivor
+143362,Q1. What was the outcome of patient 143362 regarding in-hospital death?,"A) Patient died in-hospital
+B) Patient survived but was readmitted
+C) Patient survived the hospital stay
+D) Patient's outcome is unknown",C) Patient survived the hospital stay
+146630,"Q2. Based on the initial hours of data for patient 146630, what can be inferred about their in-hospital mortality risk?","A) High risk of in-hospital death  
+B) Moderate risk of in-hospital death  
+C) Low risk of in-hospital death, outcome: survivor  
+D) Cannot be determined","C) Low risk of in-hospital death, outcome: survivor"
+148904,"Q2. Considering the vital signs recorded in the first 6 hours for patient 148904, which of the following statements about the patient's survival is accurate?","A) The patient had consistently high blood pressure, indicating a poor prognosis.  
+B) The patient's heart rate was extremely irregular, suggesting a high risk of death.  
+C) The patient maintained stable vital signs, which is consistent with survival.  
+D) The patient experienced severe hypothermia, leading to in-hospital death.","C) The patient maintained stable vital signs, which is consistent with survival."
+148874,"Q2. Based on the information from the first 6 hours of ICU data for patient 148874, what is the patient's in-hospital death outcome?","A) Passed away in hospital
+B) Deteriorated significantly
+C) 0: Survivor
+D) Critical but stable",C) 0: Survivor
+144099,"Q1. Based on patient 144099's physiological data in the first few hours, what is the recorded in-hospital death outcome?","A) The patient died within 24 hours of ICU admission.
+B) The patient died after 48 hours in the ICU.
+C) The patient survived the hospital stay.
+D) The patient was discharged with a do-not-resuscitate order.",C) The patient survived the hospital stay.
+143306,"Q2. Considering the values of HR, DiasABP, SysABP, RespRate, Temp, and Glucose in the first few hours, what was the in-hospital outcome for patient 143306?","A) The patient was in critical condition and did not survive.
+B) The patient had a steady recovery and survived.
+C) The patient had fluctuating vitals and did not survive.
+D) The patient was stable but succumbed to an unrelated condition.",B) The patient had a steady recovery and survived. (In-hospital death outcome is 0)
+146876,Q1. What is the in-hospital death outcome for patient 146876 based on the ICU data provided?,"A) 1 (died in-hospital)
+B) 0 (survived)
+C) 2 (unknown outcome)
+D) 3 (transferred to another facility)",B (0 - survived)
+147531,"Q2. Considering the first 12 hours of data for patient 147531, which of the following outcomes best describes the patient's in-hospital status?","A) 1, as indicated by severe hypotension and organ failure.
+
+B) 0, indicating the patient survived the hospital stay.
+
+C) 1, due to persistent hyperthermia.
+
+D) 1, given the continuously high glucose levels.","B) 0, indicating the patient survived the hospital stay."
+151056,"Q1. Based on the initial physiological data, what is the predicted in-hospital death outcome for patient 151056?","A) Likely to die in-hospital due to critically low blood pressure.
+B) Likely to survive based on stable respiratory rate and temperature.
+C) Likely to die in-hospital due to unstable glucose levels.
+D) Likely to survive due to normal heart rate and blood pressure.",B) Likely to survive based on stable respiratory rate and temperature.
+147025,"Q2. Considering the early trends in the ICU parameters for patient 147025, what was the in-hospital death outcome for this patient?","A) 1: died in-hospital
+B) 0: survivor
+C) 2: outcome not recorded
+D) 3: fatal heart failure",B) 0: survivor
+145885,"Q1. Based on the initial physiological data for patient 145885, what is the in-hospital death outcome?","A) 1: Died in-hospital
+B) 2: Unknown
+C) 0: Survivor
+D) 3: Data not available",C) 0: Survivor
+144086,"Q2. Considering the ICU time-series data for patient 144086, what outcome was recorded regarding their in-hospital survival?","A) The patient survived the hospital stay.  
+B) The patient died in-hospital.  
+C) The outcome is not available.  
+D) The patient was transferred to another facility.",B) The patient died in-hospital.
+143362,"Q2. Based on the first 6 hours of data for patient 143362, which description best fits the patient's condition regarding in-hospital death?","A) High risk of in-hospital death due to unstable vital signs
+B) Moderate risk of in-hospital death due to fluctuating glucose levels
+C) Low risk of in-hospital death with stable vital signs
+D) Inconclusive risk of in-hospital death based on available data",C) Low risk of in-hospital death with stable vital signs
+151243,"Q2. Considering the first few hours of data for patient 151243, which of the following best describes the patient's in-hospital status?","A) The patient experienced multiple organ failure leading to death.
+B) The patient stabilized and was discharged alive.
+C) The patient required urgent surgery and died post-operatively.
+D) The patient was in a coma and did not survive.",B) The patient stabilized and was discharged alive (In-hospital death outcome is 0).
+145135,"Q1. Based on patient 145135's vital signs in the first 12 hours, what is the likely in-hospital outcome?","A) The patient survived due to stable glucose levels.
+B) The patient survived as the heart rate remained below 100 BPM.
+C) The patient died in-hospital due to fluctuating blood pressure.
+D) The patient died in-hospital because of a consistently low respiratory rate.",C) The patient died in-hospital due to fluctuating blood pressure.
+143607,"Q1. Based on patient 143607's physiological data and early indicators, what was their in-hospital death outcome?","A) 1: died in-hospital  
+B) 2: discharged and readmitted  
+C) 0: survivor  
+D) 3: transferred to another facility",C) 0: survivor
+143915,"Q2. Considering the first 6 hours of ICU data for patient 143915, which of the following best describes the in-hospital death outcome?","A) The patient had a high risk of in-hospital death.
+B) The patient survived the hospital stay.
+C) The patient died in the ICU.
+D) The patient was transferred to another facility.",B) The patient survived the hospital stay.
+150389,"Q2. Considering the recorded parameters of patient 150389 in the first few hours, what is the in-hospital death status?","A) 1: Died in-hospital  
+B) 0: Survivor  
+C) 1: Survivor  
+D) 2: Outcome not documented",B) 0: Survivor
+148467,"Q1. Based on the physiological data and the outcome file for patient 148467, what is the in-hospital death outcome?","A) The patient survived and was discharged.
+B) The patient was transferred to another facility.
+C) The patient died in-hospital.
+D) The patient is still in the ICU.",C) The patient died in-hospital.
+152416,"Q2. Considering the vital signs of patient 152416 recorded in the first few hours, which outcome is most likely according to the 'In-hospital_death' data?","A) The patient required immediate surgical intervention  
+B) The patient survived the hospital stay  
+C) The patient was discharged against medical advice  
+D) The patient succumbed to their condition",B) The patient survived the hospital stay
+146687,"Q1. What is the in-hospital death outcome for patient 146687, and which parameter's early value might suggest a critical condition?","A) 0: survivor; elevated Glucose
+B) 0: survivor; stable HR
+C) 1: died in-hospital; fluctuating HR
+D) 1: died in-hospital; normal Temp",C) 1: died in-hospital; fluctuating HR
+143879,"Q1. Based on the initial hours of data for patient 143879, what is the in-hospital death outcome?","A) The patient died in-hospital within 24 hours.
+B) The patient died in-hospital within 48 hours.
+C) The patient was discharged alive.
+D) The patient experienced cardiac arrest but survived.",C) The patient was discharged alive.
+142781,"Q1. What was the in-hospital death outcome for patient 142781, and what could be inferred from the early physiological data?**","A) 0: Survivor, with stable blood pressure readings  
+B) 1: Died in-hospital, with extremely low glucose levels  
+C) 0: Survivor, with consistent heart rate and temperature values  
+D) 1: Died in-hospital, with high respiratory rate fluctuations","C) 0: Survivor, with consistent heart rate and temperature values"
+149221,"Q1. Based on the initial physiological parameters and the outcome data for patient 149221, what was the in-hospital death outcome?","A) 1: Patient died in-hospital
+B) 0: Patient survived (Correct Answer)
+C) Cannot be determined from the given data
+D) Outcome data is missing",B) 0: Patient survived
+147110,Q1. What was the in-hospital death outcome for patient 147110 based on the first 12 hours of data?,"A) 1: died in-hospital  
+B) 0: survivor  
+C) 1: died in-hospital due to severe complications  
+D) 0: survivor, stable condition",B) 0: survivor
+152814,"Q2. Based on the physiological data of patient 152814 in the first 12 hours, what is the most likely in-hospital death outcome?","A) 1: Died in-hospital  
+B) 0: Survivor  
+C) 2: Left against medical advice  
+D) 3: Long-term care required",B) 0: Survivor
+146809,"Q1. Based on the initial 6 hours of physiological data for patient 146809, what is the likely in-hospital death outcome?","A) 0: survivor
+B) 1: died in-hospital
+C) 2: transferred to another facility
+D) 3: discharged home",B) 1: died in-hospital
+151410,"Q1. Based on the initial ICU data for patient 151410, what was the in-hospital death outcome for this patient?","A) The patient died in-hospital.
+B) The patient survived with complications.
+C) The patient survived without complications.
+D) The patient was transferred to another facility.",C) The patient survived without complications (In-hospital death outcome: 0).
+148458,"Q2. Considering the initial vital signs of patient 148458, what is the likelihood of their in-hospital mortality?","A) Unlikely, as the patient showed stable signs
+B) Very likely, as indicated by severe abnormalities
+C) Uncertain, due to insufficient data
+D) Likely, based on the provided outcome","D) Likely, based on the provided outcome"
+149613,"Q1. Based on the early physiological data and the outcome listed in <""Outcomes-a.csv"">, what is the in-hospital death status of patient 149613?","A) The patient died in the ICU.
+B) The patient survived the ICU stay.
+C) The patient was transferred to another unit.
+D) The outcome is unknown.",B) The patient survived the ICU stay.
+151948,"Q1. Based on the first 6 hours of ICU data for patient 151948, what is the in-hospital mortality outcome?","A) 1: Patient died in-hospital  
+B) 2: Unknown outcome  
+C) 0: Patient survived in-hospital  
+D) 3: Data insufficient to determine",C) 0: Patient survived in-hospital
+147802,"Q2. Considering the first 6 hours of physiological data, what is the likely in-hospital death outcome for patient 147802?","A) 1: Died in-hospital
+B) 0: Survivor
+C) Patient transferred
+D) Not applicable",B) 0: Survivor
+146510,"Q1. Based on the physiological data from the first few hours in the ICU, what was the in-hospital death outcome for patient 146510?","A) 1: died in-hospital  
+B) 0: survivor  
+C) Unable to determine  
+D) 1: died in-hospital, but after discharge",B) 0: survivor
+142860,"Q1. Based on the early ICU data, what was the in-hospital death outcome for patient 142860 during their stay?","A) 1: Died in-hospital  
+B) 2: Transferred to another facility  
+C) 0: Discharged home  
+D) 0: Survivor",D) 0: Survivor
+146256,"Q2. Based on the initial physiological data of patient 146256, what can be inferred about the possibility of in-hospital death?","A) The patient had severe hypotension, implying a high risk of in-hospital death  
+B) The patient had stable glucose levels, suggesting a lower probability of in-hospital death  
+C) The patient had persistent tachycardia, indicating imminent in-hospital death  
+D) The patient had abnormal temperature regulation, leading to in-hospital death","B) The patient had stable glucose levels, suggesting a lower probability of in-hospital death"
+150953,"Q2. Considering the first 12 hours of ICU data for patient 150953, what is the in-hospital death outcome?","A) 1: died in-hospital
+B) 3: transferred to another facility
+C) 2: outcome pending
+D) 0: survivor",D) 0: survivor
+144152,"Q2. Considering the trends in the first 12 hours for patient 144152, what can be inferred about their in-hospital death status?","A) The patient experienced significant hypertension, resulting in in-hospital death.
+B) The patient maintained stable heart rates and survived the hospital stay.
+C) The patient had abnormal respiratory rates leading to in-hospital death.
+D) The patient's glucose levels indicated poor prognosis and in-hospital death.",B) The patient maintained stable heart rates and survived the hospital stay.
+150504,"Q1. Based on the time series data for patient 150504, which of the following best describes the in-hospital death outcome?","A) The patient died in the hospital within 24 hours.
+B) The patient survived but developed a complication.
+C) The patient survived and was discharged from the ICU.
+D) The patient died after being transferred to another facility.",C) The patient survived and was discharged from the ICU.
+144031,"Q2. Considering the physiological data and the recorded in-hospital death outcome, which of the following best describes patient 144031's status?","A) The patient did not survive due to low HR and RespRate
+B) The patient survived despite having fluctuating Temp values
+C) The patient did not survive due to consistently high SysABP
+D) The patient survived with stable glucose levels",D) The patient survived with stable glucose levels
+148930,"Q1. Based on the initial 6 hours of ICU data for patient 148930, what is the in-hospital death outcome?","A) The patient died in-hospital.
+B) The patient survived but with severe complications.
+C) The patient was discharged in stable condition.
+D) The patient survived the in-hospital stay.",D) The patient survived the in-hospital stay.
+143357,Q2. What is the in-hospital death outcome for patient 143357 as indicated in the outcomes data?,"A) 1: The patient died in-hospital.
+B) 0: The patient survived the hospital stay.
+C) 2: The outcome is undetermined.
+D) 3: The patient was discharged early.",B) 0: The patient survived the hospital stay.
+149950,Q1. What is the in-hospital death outcome for patient 149950 based on the available data?,"A) 0: Survivor
+B) 1: Died in-hospital
+C) 0: Discharged with improvement
+D) 1: Transferred to another facility",B) 1: Died in-hospital
+145095,"Q1. Based on the physiological data recorded during the first few hours, what is the in-hospital death outcome for patient 145095?","A) The patient died in-hospital.
+
+B) The patient survived but was readmitted within 30 days.
+
+C) The patient survived and was discharged without complications.
+
+D) The patient was transferred to another facility after stabilizing.",C) The patient survived and was discharged without complications. (In-hospital death outcome is 0)
+145559,"Q2. Considering the early recorded data for patient 145559, which of the following best describes the in-hospital death status of the patient?","A) The patient was discharged without any complications.
+B) The patient experienced a full recovery.
+C) The patient experienced in-hospital death.
+D) The patient left against medical advice.",C) The patient experienced in-hospital death.
+143006,"Q1. Based on the initial 6 hours of ICU data for patient 143006, which of the following statements best predicts their in-hospital outcome?","A) The patient's consistently high glucose levels indicate a high risk of in-hospital death.
+B) The patient's stable temperature suggests they did not survive in-hospital.
+C) The patient's fluctuating heart rate indicates a likelihood of in-hospital death.
+D) The patient maintained relatively stable vital signs, suggesting they survived in-hospital.","D) The patient maintained relatively stable vital signs, suggesting they survived in-hospital."
+144622,"Q2. Given the initial 12 hours of data for patient 144622, what can be inferred about the patient's in-hospital mortality status?","A) The patient likely succumbed due to unstable vital signs.
+B) The patient survived the hospital stay.
+C) The mortality outcome cannot be determined from this data.
+D) The patient was discharged early due to improvement.",B) The patient survived the hospital stay.
+146923,"Q2. Considering the in-hospital death outcome for patient 146923, which of the following statements is true?","A) The patient survived the hospital stay.
+B) The patient had a prolonged recovery.
+C) The patient died in-hospital.
+D) The outcome was not recorded.",C) The patient died in-hospital.
+150555,"Q1. Based on the physiological data from the first 12 hours, what is the in-hospital death outcome for patient 150555?","A) The patient died within the hospital.
+B) The patient survived the hospital stay.
+C) The patient was discharged before dying in the hospital.
+D) The in-hospital death outcome is unknown.",B) The patient survived the hospital stay.
+152414,"Q1. Based on the early physiological data of patient 152414, what is the in-hospital death outcome?","A) 0: Survivor
+B) 1: Died in-hospital
+C) Unknown
+D) Discharged",B) 1: Died in-hospital
+151177,"Q2. Considering the initial physiological parameters recorded for patient 151177, what is the in-hospital death outcome?","A) 1: The patient died in-hospital.
+B) Unknown due to incomplete data.
+C) 0: The patient survived.
+D) The patient left against medical advice.",C) 0: The patient survived.
+145544,"Q1. Based on the ICU data from patient 145544 during the first few hours, what was the outcome of the in-hospital stay?","A) 0: Survivor
+B) 1: Died in-hospital
+C) 2: Transferred to another hospital
+D) 3: Discharged with home care",B) 1: Died in-hospital
+149716,"Q2. Considering the data trends for patient 149716 in the initial hours, what was the in-hospital mortality outcome?","A) 1: Died in-hospital  
+B) 0: Survivor  
+C) 1: Died in-hospital  
+D) 1: Died in-hospital",B) 0: Survivor
+149619,"Q1. Based on the early physiological data of patient 149619, what was the in-hospital death outcome?","A) 1: died in-hospital
+B) 0: survivor
+C) Unable to determine
+D) Data insufficient",B) 0: survivor
+148611,"Q2. Considering the early physiological data for patient 148611, what is the likelihood of in-hospital death?","A) Very high likelihood of death.
+B) Moderate likelihood of death.
+C) Low likelihood of death.
+D) Insufficient data to determine.",C) Low likelihood of death.
+152000,"Q2. Considering the first 12 hours of ICU data for patient 152000, what can be inferred about the likelihood of in-hospital death?","A) High likelihood due to unstable glucose levels  
+B) Low likelihood due to stable vital signs  
+C) High likelihood due to frequent hypotensive episodes  
+D) Indeterminate likelihood due to missing temperature data",B) Low likelihood due to stable vital signs (In-hospital death outcome: 0)
+145877,"Q1. Based on the early physiological data of patient 145877, what is the in-hospital death outcome for this patient?","A) The patient died in-hospital due to high glucose levels.
+B) The patient survived, as indicated by stable heart rate values.
+C) The patient survived, as shown by the in-hospital death outcome.
+D) The patient died in-hospital due to unstable blood pressure readings.","C) The patient survived, as shown by the in-hospital death outcome."
+149802,"Q1. Based on the initial 12 hours of data for patient 149802, can we determine the in-hospital death outcome?","A) Yes, the patient died in-hospital.  
+B) No, the patient was discharged early.  
+C) No, the patient survived the hospital stay.  
+D) Yes, the patient was transferred to another facility.","C) No, the patient survived the hospital stay (In-hospital death outcome: 0)."
+150202,"Q2. Looking at the initial 6 hours of data, which of the following outcomes is likely for patient 150202?","A) Patient discharged in stable condition  
+B) Patient died in-hospital  
+C) Patient transferred to another facility  
+D) Patient survived but with long-term complications",B) Patient died in-hospital
+144081,"Q2. Given the initial physiological data of patient 144081, how would you classify their in-hospital mortality risk?","A) High risk, likely to die in-hospital  
+B) Low risk, survived the hospital stay  
+C) Unable to determine from the data  
+D) Moderate risk, uncertain outcome","B) Low risk, survived the hospital stay"
+146602,"Q1. Based on patient 146602's physiological data, what is the outcome of their in-hospital stay?","A) The patient died in-hospital.
+B) The patient experienced severe complications but survived.
+C) The patient survived and was discharged.
+D) The patient was transferred to another facility.",C) The patient survived and was discharged.
+144516,"Q1. Based on the physiological data within the first 12 hours, what can be inferred about the in-hospital death outcome for patient 144516?","A) The patient had severe hypotension, suggesting a high risk of death.
+
+B) Consistent hypothermia was observed, indicating potential organ failure.
+
+C) The patient's glucose levels were consistently abnormal, leading to in-hospital death.
+
+D) The patient survived as indicated by the in-hospital death outcome.",D) The patient survived as indicated by the in-hospital death outcome.
+149040,"Q2. Considering the average heart rate and blood pressure values in the first 12 hours for patient 149040, what is the in-hospital death outcome?","A) 1: Died in-hospital  
+B) 1: Died in-hospital  
+C) 0: Survivor  
+D) 1: Died in-hospital",C) 0: Survivor
+149333,"Q2. Based on the initial hours of data from patient 149333, what is the most likely in-hospital death outcome?","A) 1: Died in-hospital
+B) 0: Survivor
+C) 2: Unknown
+D) 3: Not applicable",B) 0: Survivor
+150676,"Q2. Considering the ICU data for patient 150676, which statement accurately reflects their in-hospital death status?","A) The patient died within the first 48 hours.
+B) The patient had a prolonged ICU stay but survived.
+C) The patient survived the hospital stay.
+D) The patient experienced a cardiac arrest leading to death.",C) The patient survived the hospital stay.
+146466,"Q2.** Based on the initial data for patient 146466, which of the following is true regarding their in-hospital death outcome?","A) The patient survived the hospital stay  
+B) The patient had an unknown outcome  
+C) The patient died during the hospital stay  
+D) The outcome was not recorded",C) The patient died during the hospital stay
+150239,"Q1. Considering the first few hours of data for patient 150239, what is the in-hospital death outcome?","A) The patient died within the first 6 hours.
+B) The patient survived the hospitalization.
+C) The patient was discharged within 12 hours.
+D) The patient required emergency intervention within 6 hours.",B) The patient survived the hospitalization.
+147225,"Q2. Given the initial 6 hours of ICU data, what can be inferred about patient 147225's likelihood of in-hospital death?","A) The patient had bradycardia and survived.
+B) The patient had consistent hypertension and died.
+C) The patient maintained normal glucose levels and survived.
+D) The patient had hypothermia and died.",C) The patient maintained normal glucose levels and survived.
+143065,"Q2. Considering patient 143065's vital signs over the initial 12 hours, which of the following best describes their in-hospital death status?","A) Patient was in critical condition and died  
+B) Patient survived the hospital stay  
+C) Patient's condition was stable but later deteriorated  
+D) Patient had severe complications leading to death",B) Patient survived the hospital stay
+150591,"Q2. Given the initial data trends in the first 12 hours for patient 150591, what can be inferred about their in-hospital death outcome?","A) The patient showed elevated heart rates throughout and died in the hospital.
+B) The patient had stable temperature readings and survived the hospital stay.
+C) The patient exhibited low diastolic blood pressure and died in the hospital.
+D) The patient had variable respiratory rates and survived the hospital stay.",B) The patient had stable temperature readings and survived the hospital stay.
+142850,"Q1. Based on the initial 6 hours of data for patient 142850, what is the in-hospital death outcome for this patient?","A) 1: died in-hospital  
+B) 0: survivor  
+C) 1: died in-hospital due to heart failure  
+D) 1: died in-hospital due to sepsis",B) 0: survivor
+151243,"Q1. Based on the early ICU data of patient 151243, what is the recorded in-hospital death outcome?","A) The patient died in-hospital.
+B) The patient had a prolonged ICU stay but survived.
+C) The patient survived in-hospital.
+D) The patient was transferred to another facility and later died.",C) The patient survived in-hospital (In-hospital death outcome is 0).
+146492,Q2. What can be inferred about patient 146492's in-hospital death outcome given the first 6 hours of recorded parameters?,"A) The patient experienced a critical decline and died.
+
+B) The patient's vital signs were stable, indicating survival.
+
+C) The patient was not monitored appropriately, leading to death.
+
+D) The patient had fluctuating vitals, indicating a risk of death.","B) The patient's vital signs were stable, indicating survival."
+147802,"Q1. Based on the initial 12 hours of data for patient 147802, what is the in-hospital death outcome for this patient?","A) 1: Died in-hospital
+B) Uncertain
+C) 0: Survivor
+D) Data insufficient",C) 0: Survivor
+147456,"Q1. Based on patient 147456's physiological data within the first 12 hours, what is the most likely outcome regarding in-hospital death for this patient?","A) The patient died in the hospital.
+
+B) The patient survived the hospital stay and was discharged.
+
+C) The patient had a cardiac arrest during the hospital stay.
+
+D) The patient required mechanical ventilation support.",B) The patient survived the hospital stay and was discharged.
+146559,Q2. Which of the following statements best describes the in-hospital status of patient 146559?,"A) The patient died within the first 12 hours.
+B) The patient was discharged within 48 hours due to improvement.
+C) The patient survived the hospital stay.
+D) The patient's status is undetermined.",C) The patient survived the hospital stay.
+146910,"Q2. Considering the summary statistics of the parameters for patient 146910 in the first 6 hours, which of the following might indicate a higher risk for in-hospital death?","A) Consistently normal glucose levels.
+B) Stable diastolic blood pressure.
+C) Variations in respiratory rate and temperature.
+D) High systolic blood pressure.",C) Variations in respiratory rate and temperature.
+148413,"Q2. Considering the trends in heart rate and blood pressure within the first 12 hours, what can be inferred about the in-hospital mortality status of patient 148413?","A) High risk of in-hospital death
+B) Moderate risk of in-hospital death
+C) Low risk, survived the hospital stay
+D) Cannot determine","C) Low risk, survived the hospital stay"
+152647,"Q2. Considering the trends in heart rate and blood pressure during the initial hours, what is the likely in-hospital death outcome for patient 152647?","A) 1: Died in-hospital  
+B) 1: Still in critical condition  
+C) 2: Discharged early  
+D) 0: Survivor",D) 0: Survivor
+148759,"Q1. Based on the initial hours of ICU data for patient 148759, what is the in-hospital death outcome?","A) 1: died in-hospital
+B) 2: unknown
+C) 0: survivor
+D) 3: transferred",C) 0: survivor
+148816,Q1. What is the in-hospital death outcome for patient 148816 based on their ICU data?,"A) 1: The patient died in-hospital  
+B) 1: The patient died after discharge  
+C) 0: The patient survived the hospital stay  
+D) 0: The patient was transferred to another facility",C) 0: The patient survived the hospital stay
+148358,"Q2. Considering the early hours of monitoring for patient 148358, what is the reported in-hospital death outcome?","A) 1: Patient passed away after ICU stay
+
+B) 0: Patient stabilized and survived
+
+C) 1: Patient experienced severe organ failure
+
+D) 0: Patient showed no critical complications and survived",D) 0: Patient showed no critical complications and survived
+149691,Q2. Which of the following correctly describes the in-hospital death outcome for patient 149691?,"A) The patient was discharged alive but required readmission.  
+B) The patient died during the hospital stay.  
+C) The patient survived the hospital stay.  
+D) The patient was transferred to hospice care.",C) The patient survived the hospital stay.
+144673,"Q2. What is the in-hospital death status for patient 144673, and how might the early physiological data relate to this outcome?","A) 1: Died in-hospital, with stable early physiological data  
+B) 0: Survivor, with no significant early physiological abnormalities  
+C) 1: Died in-hospital, with critical early physiological abnormalities  
+D) 0: Survivor, with severe physiological instability","B) 0: Survivor, with no significant early physiological abnormalities"
+148904,"Q1. Based on the ICU time series data for patient 148904, what was the in-hospital death outcome for this patient?","A) The patient died within 24 hours.  
+B) The patient was transferred to another facility.  
+C) The patient survived the hospital stay.   
+D) The patient died after 48 hours.",C) The patient survived the hospital stay.
+150284,"Q1. Based on the initial physiological data of patient 150284, what is the predicted in-hospital death outcome?","A) 1: High risk of mortality due to elevated heart rate and low diastolic blood pressure
+B) 1: Likely outcome due to erratic breathing rate and temperature fluctuations
+C) 0: Survivor, considering stable glucose levels and moderate heart rate changes
+D) 1: Expected due to severe hypotension and high respiratory rate","C) 0: Survivor, considering stable glucose levels and moderate heart rate changes"
+144457,"Q1. Based on the initial physiological data recorded for patient 144457, what was the in-hospital death outcome?","A) 1: The patient died in-hospital
+B) 0: The patient survived the hospital stay
+C) The patient was discharged before an outcome was recorded
+D) The patient was transferred to another facility",B) 0: The patient survived the hospital stay
+146602,"Q2. Considering the first 6 hours of data for patient 146602, what is the likely in-hospital outcome?","A) The patient experienced a cardiac arrest.
+B) The patient survived with stable vital signs.
+C) The patient required emergency surgery.
+D) The patient died due to multi-organ failure.",B) The patient survived with stable vital signs.
+144502,Q1. Was patient 144502 an in-hospital survivor or did they die during their hospital stay?,"A) Survivor  
+B) Died in-hospital  
+C) Transferred to another facility  
+D) Unknown outcome",A) Survivor
+149001,Q1. What was the in-hospital death outcome for patient 149001 based on the first 12 hours of ICU data?,"A) 0: Survivor  
+B) The patient was discharged  
+C) 1: Died in-hospital  
+D) The patient's status was unknown",C) 1: Died in-hospital
+150207,"Q2. Based on the first few hours of data, which characteristic is most likely associated with the survival of patient 150207?","A) Consistently high heart rate (HR).
+B) Extremely low glucose levels.
+C) Moderate and stable vital signs.
+D) Rapid fluctuations in respiratory rate.",C) Moderate and stable vital signs.
+144156,"Q1. Based on the early physiological data of patient 144156, what is the likelihood of their in-hospital death outcome?","A) 0: survived - stable vital signs and early recovery trends  
+B) 0: survived - consistent normal blood pressure readings  
+C) 1: died in-hospital - significant early hypotension and variability in vitals  
+D) 1: died in-hospital - increased temperature and glucose levels",C) 1: died in-hospital - significant early hypotension and variability in vitals
+148896,Q1. What is the in-hospital death outcome for patient 148896 based on the data available?,"A) The patient survived hospitalization.
+B) The patient was discharged in stable condition.
+C) The patient died in-hospital.
+D) The patient was transferred to another facility.",C) The patient died in-hospital.
+148611,"Q1. Based on the initial physiological data and outcomes for patient 148611, what is the in-hospital death status of this patient?","A) The patient died in-hospital.
+B) The patient was transferred to another facility.
+C) The patient survived the hospital stay.
+D) The patient was discharged home early.",C) The patient survived the hospital stay.
+145095,"Q2. Considering the initial 6-hour period data, what is the likely in-hospital death outcome for patient 145095?","A) 1: The patient died in-hospital.
+
+B) 0: The patient survived.
+
+C) The outcome is inconclusive based on the data.
+
+D) The patient was transferred to another ward.",B) 0: The patient survived. (In-hospital death outcome is 0)
+144457,"Q2. Considering the first 6 hours of ICU data for patient 144457, which observation might correlate with the in-hospital death outcome?","A) Fluctuating glucose levels indicating poor glucose control
+B) Consistently elevated heart rate indicating cardiac distress
+C) Normal respiratory rate indicating stable respiratory function
+D) Low diastolic blood pressure suggesting potential hypotension",C) Normal respiratory rate indicating stable respiratory function
+151685,"Q2. Considering the initial few hours of ICU data, what is the most likely outcome for patient 151685 concerning in-hospital death?","A) 0: The patient was stable and survived the hospital stay.
+B) 1: The patient experienced complications and died in-hospital.
+C) 0: The patient was discharged without any issues.
+D) 1: The patient was transferred but did not survive the transfer.",B) 1: The patient experienced complications and died in-hospital.
+150867,"Q2. Based on the first few hours of ICU data for patient 150867, what is the recorded in-hospital death status?","A) 0: Survivor
+B) 1: Died in-hospital
+C) 2: Unknown status
+D) 3: Transferred to another unit",B) 1: Died in-hospital
+145439,"Q2. Given the time-series data of patient 145439, what does the in-hospital death outcome indicate about their condition during the ICU stay?","A) The patient had a critical deterioration and died  
+B) The patient's vital signs stabilized, leading to survival  
+C) The patient developed severe complications  
+D) The patient died due to respiratory failure","B) The patient's vital signs stabilized, leading to survival"
